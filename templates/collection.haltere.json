@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "172423067887329d98": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "17550869225cab2171": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Comandă haltere la preț bun pentru antrenamentele tale de forță. Ai parte de oferte avantajoase și o gamă variată de produse, pentru a te bucura de cel mai bun raport calitate-preț. Cu ajutorul unei haltere cu greutăți, faci exerciții variate pentru umeri, trapez, spate, picioare sau brațe, în funcție de specificul antrenamentului.<\/p><p>La Gorilla Sports găsești acum haltere și greutăți de haltere cu valori diferite, realizate din materiale ce protejează atât podeaua, cât și siguranța sportivului în timpul exercițiului. Află mai multe despre beneficiile oferite de antrenamentele cu un set de haltere, alături de alte informații utile pentru a realiza o achiziție corectă.<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile antrenamentelor cu haltere"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Spre deosebire de exercițiile cu <a href=\"https:\/\/www.gorillasports.ro\/collections\/gantere-si-greutati\"><span style=\"text-decoration:underline\"><strong>gantere si greutăți<\/strong><\/span><\/a> mai mici, cele realizate cu ajutorul halterelor generează o sumă proprie de beneficii. Antrenamentele respective au un impact diferit asupra dezvoltării masei musculare, deoarece poziția corpului și efortul depus în mișcare prezintă anumite particularități. <\/p><p>În plus, exercițiile cu haltere îmbunătățesc echilibrul și stabilitatea, caracteristici de bază ale oricărui practicant de fitness sau powerlifting. Cu toate acestea, anumite exerciții cu o dinamică specifică, așa cum sunt îndreptările românești, trebuie realizate cu centură lombară, pentru a se preveni accidentările nedorite. <\/p><p>Arderea caloriilor este un alt beneficiu major al exercițiilor cu haltere. Creșterea accelerată de masă musculară, ca urmare a efortului fizic ridicat, depus în timpul seriilor de repetări specifice, stimulează activitatea sistemelor metabolic și digestiv. Așadar, aceste greutăți sunt importante pentru cei care vor să se definească.<\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Alege de la noi cel mai bun set de haltere"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Îți punem la dispoziție o gamă variată de haltere și discuri pentru echiparea lor, dar și elemente pentru fixare. Cu ajutorul acestora, diversifici antrenamentele tale de forță pentru spate, trapez, umeri sau brațe, lucrând în siguranță fiecare serie de repetări. Alegerea acestora trebuie raportată la anumite criterii importante. <\/p><p>Pentru antrenamente de forță, optează pentru gantere fixe sau reglabile cu greutăți mari (peste 15 kg). Dacă faci antrenamente cardio sau sesiuni HIIT cu un caracter dinamic, vei avea de greutăți reglabile cu dimensiuni reduse (1-5 kg). Nivelul de experiență și starea ta de sănătate influențează, de asemenea, alegerile realizate. <\/p><p>Dacă ești începător, alege greutăți de haltere mici. Pe măsură ce progresezi, poți achiziționa discuri cu greutăți din ce în ce mai mari. Însă pentru a menține în spațiul de antrenamente ordinea pe care ți-o dorești, un <a href=\"https:\/\/www.gorillasports.ro\/collections\/suport-de-discuri\"><span style=\"text-decoration:underline\"><strong>suport de discuri<\/strong><\/span><\/a> poate fi necesar. Vezi ofertele noastre de azi și adaugă în coș echipamentele de care ai nevoie!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "172423067887329d98",
+    "collection-header",
+    "17550869225cab2171",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

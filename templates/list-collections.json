@@ -1,0 +1,125 @@
+{
+  "sections": {
+    "main": {
+      "type": "list-collections-template",
+      "blocks": {
+        "collection_BNNUEA": {
+          "type": "collection",
+          "settings": {
+            "collection": "trym"
+          }
+        },
+        "collection_G67CXj": {
+          "type": "collection",
+          "settings": {
+            "collection": "aparate-de-forta"
+          }
+        },
+        "collection_aGy3Fk": {
+          "type": "collection",
+          "settings": {
+            "collection": "gantere-si-greutati"
+          }
+        },
+        "collection_9mXHNp": {
+          "type": "collection",
+          "settings": {
+            "collection": "cardio"
+          }
+        },
+        "collection_PDj6F4": {
+          "type": "collection",
+          "settings": {
+            "collection": "aerobic-yoga"
+          }
+        },
+        "collection_pVYzKE": {
+          "type": "collection",
+          "settings": {
+            "collection": "echipament-de-box"
+          }
+        },
+        "collection_q8PaR7": {
+          "type": "collection",
+          "settings": {
+            "collection": "accesorii"
+          }
+        },
+        "collection_iU9BAd": {
+          "type": "collection",
+          "settings": {
+            "collection": "maxxus"
+          }
+        }
+      },
+      "block_order": [
+        "collection_BNNUEA",
+        "collection_G67CXj",
+        "collection_aGy3Fk",
+        "collection_9mXHNp",
+        "collection_PDj6F4",
+        "collection_pVYzKE",
+        "collection_q8PaR7",
+        "collection_iU9BAd"
+      ],
+      "settings": {
+        "title_enable": false,
+        "display_type": "selected",
+        "sort": "alphabetical",
+        "grid": "4"
+      }
+    },
+    "newsletter_K7dNHD": {
+      "type": "newsletter",
+      "blocks": {
+        "title_pKUqCP": {
+          "type": "title",
+          "settings": {
+            "title": "ABONEAZA-TE LA NEWSLETTER!",
+            "heading_size": "h2"
+          }
+        },
+        "text_Cp6aqP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>PRIMESTI 50 LEI LA URMATOAREA COMANDA SI FII MEREU LA CURENT.<\/p>"
+          }
+        },
+        "form_fjqRpp": {
+          "type": "form",
+          "settings": {}
+        },
+        "text_ThdnAz": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>(*) Voucherul de reducere de 50 lei poate fi folosita o singura data pentru comenzile cu produse in valoarea de peste 500 lei<\/h2>"
+          }
+        }
+      },
+      "block_order": [
+        "title_pKUqCP",
+        "text_Cp6aqP",
+        "form_fjqRpp",
+        "text_ThdnAz"
+      ],
+      "custom_css": [
+        "h2 {font-size: 10px;}"
+      ],
+      "settings": {
+        "align_text": "left",
+        "image": "shopify:\/\/shop_images\/gorilla_sports_email_11_0c4d11a1-582c-4b87-a60e-ab712d337bac.png",
+        "image_width": "50",
+        "image_mask": "none",
+        "image_position": "left",
+        "color_background": "#cecece",
+        "color_text": "#1c1d1d",
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "newsletter_K7dNHD"
+  ]
+}

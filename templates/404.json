@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-404",
+      "settings": {}
+    },
+    "featured_collection_6VVJbU": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Noutati",
+        "home_featured_products": "nou",
+        "per_row": 5,
+        "rows": 2,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_collection_6VVJbU"
+  ]
+}

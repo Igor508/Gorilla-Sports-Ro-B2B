@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "1724230798d74c6a92": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_BVd637": {
+      "type": "rich-text",
+      "blocks": {
+        "text_c7gKVe": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Vezi gama de suporturi pentru gantere și alege o soluție practică pentru depozitarea greutăților cu care lucrezi. Dacă faci antrenamente acasă, un astfel de suport este ideal pentru tine, mai ales când spațiul respectiv măsoară o suprafață redusă. Dispunerea pe verticală a unui suport de gantere poate rezolva în același timp o mulțime de probleme.<\/p><p>Tu știi cum trebuie să alegi un astfel de produs? Anumite caracteristici sau elemente ale structurii sale asigură niveluri ridicate de confort și accesibilitate, atunci când faci exerciții cu gantere. Află chiar acum mai multe despre acest tip de suport pentru greutăți și comandă-l apoi online de la Gorilla Sports, la un preț foarte avantajos!<\/p>"
+          }
+        },
+        "heading_mWgPLY": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile unui suport de gantere"
+          }
+        },
+        "text_NE7rRq": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Când ai în sală gantere cu suport stabil pentru depozitarea lor, lucrurile se pot simplifica foarte mult. În primul rând, câștigi mai mult spațiu, dar ai și acces la cele mai bune greutăți pentru condiția ta fizică sau tipul exercițiului. Rastelurile acestui echipament îți permit să ordonezi ganterele în funcție de greutate, pentru mai multă accesibilitate.<\/p><p>Te antrenezi acasă? Alege un suport pentru gantere astfel încât pardoseala să nu sufere deteriorări, atunci când lași greutățile pe suprafața sa. De cele mai multe ori, ganterele sunt lăsate să cadă de la o distanță de aproximativ 5-10 cm pe suprafața solului. Sub impactul acestui șoc mecanic, o suprafață acoperită cu gresie sau parchet poate ceda.<\/p><p>Simplitatea cu care comanzi și primești la adresa dorită acest corp voluminos este un alt beneficiu important. Citești cu atenție informațiile echipamentului de care ești interesat și afli dacă oferă ceea ce cauți. Îl comanzi apoi online, printr-un proces de comandă online intuitiv, iar noul tău suport pentru gantere ajunge rapid acolo unde tu îți dorești.<\/p>"
+          }
+        },
+        "heading_h3JVaD": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi un suport pentru gantere?"
+          }
+        },
+        "text_3JG4Nk": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Dacă lucrezi cu gantere grele, suportul trebuie să fie robust și suficient de rezistent pentru a le putea susține. De asemenea, dimensiunile acestora sunt la fel de importante, pentru a te asigura că se vor potrivi pe suport. De aceea, este bine cauți cât mai multe informații despre modelele de gantere și greutăți pe care vrei să le comanzi.<\/p><p>Suportul de gantere va trebui să se încadreze perfect în spațiul disponibil. Îți recomandăm să măsori cu atenție suprafața respectivă și să compari valorile distanțelor măsurate cu dimensiunile produsului pe care vrei să îl achiziționezi. Un suport mult prea voluminos va bloca întregul spațiu pentru antrenamente tale de acasă.<\/p><p>Dacă dispui de un anumit buget, este simplu să faci alături de noi cele mai bune alegeri. Utilizează filtrele din pagină pentru a găsi mult mai repede acele soluții cu un preț adaptat nevoilor tale. Economisești astfel bani și timp, atunci când ești în căutarea unor aparate și echipamente de forță sau cardio pentru programul tău de antrenamente.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_c7gKVe",
+        "heading_mWgPLY",
+        "text_NE7rRq",
+        "heading_h3JVaD",
+        "text_3JG4Nk"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230798d74c6a92",
+    "collection-header",
+    "main-collection",
+    "rich_text_BVd637"
+  ]
+}

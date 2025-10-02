@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "17242307396d959b49": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1755087198746e0525": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Dacă vrei să te bucuri de adaptabilitatea unui echipament de forță power rack, descoperă cum poți alege o soluție potrivită pentru tine. Achizițiile inspirate asigură o mulțime de beneficii, care au legătură cu obiectivele tale de fitness, modul în care gândești organizarea spațiului de exerciții de acasă sau bugetul disponibil pentru o astfel de investiție. <br\/>Aparatele power rack îți permit să efectuezi cu ajutorul aceluiași echipament o varietate de exerciții pentru musculatura întregului corp. Având o structură din material robust, asigură stabilitatea de care ai nevoie, atunci când incluzi în program: genuflexiuni cu haltere, presă pe bancă, flotări la paralele, tracțiuni la bară sau serii pentru biceps. <br\/><\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile utilizării unor power racks"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Unul dintre cele mai mari beneficii ale utilizării acestor <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\" title=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\">aparate de forță<\/a> este siguranța. Suporturile reglabile pe înălțime pot prelua bara în cazul unei repetări eșuate, prevenind  astfel riscul unei accidentări care ar putea afecta programul tău de antrenamente. Acest lucru este deosebit de important dacă ridici greutăți mari sau dacă te antrenezi singur.<br\/><\/p><p>Echipamentele power rack îți permit să execuți numeroase exerciții. Datorită suporturilor reglabile și a diferitelor elemente ce pot fi montate pe cadru, ai posibilitatea de a construi un program intens de antrenamente, ce poate varia de la o sesiune la alta. Practic, un singur aparat de forță te ajută să atingi orice obiectiv de fitness ai seta. <br\/><\/p><p>Cele mai utile power racks sunt ideale pentru suprafețe de doar câțiva metri pătrați, așa cum sunt cele de acasă. Comandă online de la Gorilla Sports o astfel de soluție, ce poate înlocui mai multe echipamente individuale, cum ar fi presa pentru picioare, banca Scott sau un aparat pentru squats. Vezi cele mai noi oferte și alege inspirat! <br\/><\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cele mai bune power racks? "
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Dacă te antrenezi acasă și trebuie să te raportezi la spațiul disponibil, măsoară cu atenție suprafață respectivă și comandă online un power rack ce are dimensiunile potrivite. Ești interesat și de alte aparate de forță, pentru a amenaja o mini sală de antrenamente acasă? <a href=\"https:\/\/www.gorillasports.ro\/collections\/bare-de-tractiuni\" target=\"_blank\" title=\"https:\/\/www.gorillasports.ro\/collections\/bare-de-tractiuni\">Bara de tracțiuni <\/a>sau mânerele pentru push ups sunt alte recomandări inspirate!<\/p><p><br\/>Gândește-te la tipul de antrenament pe care vrei să realizezi cu ajutorul unui power rack. Dacă te concentrezi pe exerciții cu haltera, vei avea nevoie de un model cu suporturi robuste pentru bara de greutăți. Dacă vrei să realizezi exerciții cu greutatea corpului, asigură-te că echipamentul permite suficient spațiu pentru flotări sau genuflexiuni.<\/p><p><br\/>Anumite modele de power racks dispun de caracteristici suplimentare, cum ar fi scripeții pentru exerciții de forță, sisteme pentru depozitarea discurilor și a altor tipuri de greutate sau bare suplimentare. Tu știi cel mai bine dacă ai sau nu nevoie de aceste funcții suplimentare, astfel încât să te bucuri la final de cel mai bun raport calitate-preț. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242307396d959b49",
+    "collection-header",
+    "1755087198746e0525",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

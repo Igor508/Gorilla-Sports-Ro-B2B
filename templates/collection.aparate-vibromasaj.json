@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "17242304478b857cdf": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Comandă online de la noi cel mai bun aparat de vibromasaj pentru nevoile tale, cu dimensiuni adaptate spațiului de acasă și funcții ce îți permit să îl utilizezi cu simplitate. Gama este actualizată periodic, pentru că ne dorim să ai acces la echipamente de ultimă generație, la prețuri adaptate oricărui tip de buget. <\/p><p>Dacă ești interesat să afli mai multe despre funcționalitatea sa, continuă să citești. Găsești mai jos o serie de informații cheie pentru a înțelege importanța unui aparat de vibromasaj profesional pe lista de echipamente pentru antrenamentele de acasă. La final, achiziționezi de la Gorilla Sports soluțiile optime pentru tine!<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Ce este un aparat de vibromasaj?"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Aparatul de vibromasaj este un dispozitiv electronic folosit pentru a aplica masajul prin vibrații asupra diferitelor zone ale corpului. Aceste vibrații pot ajuta la: relaxarea mușchilor tensionați, ameliorarea durerilor posibil cauzate de utilizarea altor <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\"><span style=\"text-decoration:underline\"><strong>aparate de forță<\/strong><\/span><\/a> sau îmbunătățirea circulației sângelui.<\/p><p>De asemenea, un astfel de echipament poate contribui la estomparea urmelor vizibile de celulită. Forma sa ergonomică îl face ideal pentru o utilizare în spațiul locuinței, iar tehnologiile de ultimă generație asigură simplitate în setarea comenzilor și un consum redus de curent electric, important dacă te antrenezi acasă. <\/p><p>Avem disponibile diferite tipuri de aparate pentru vibromasaj, cu platforme stabile pe care te poți urca. Soluțiile pot veni în același pachet pe care îl comanzi de la noi cu diferite accesorii (ex: capete pentru anumite forme de masaj) sau atașamente, ce fi folosite pentru a viza zone specifice ale corpului.<\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi un aparat fitness de vibromasaj? "
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Alegerea aparatului potrivit de vibromasaj ține de nevoile tale specifice. Dacă vrei să te relaxezi după o zi lungă sau să calmezi durerile musculare, caută un aparat portabil cu intensitate reglabilă și diferite capete de masaj. Pentru reducerea celulitei, alege un echipament ce poate acționa izolat asupra anumitor zone.<\/p><p>După antrenamentul la <a href=\"https:\/\/www.gorillasports.ro\/collections\/statii-de-forta\"><span style=\"text-decoration:underline\"><strong>stația de forță<\/strong><\/span><\/a> și vrei să te relaxezi, alege o sesiune de masaj cu ajutorul unui aparat de vibromasaj profesional. Un model ce dispune de timer îți permite să ajustezi cu simplitate durata intervalului de timp în care funcționează pe modul setat. Pentru acasă, un motor de 250 W este suficient.   <\/p><p>Alege un aparat cu mai multe niveluri de intensitate pentru a personaliza masajul. Optează pentru echipament al unui brand celebru (vezi modelele MAXXUS din oferta Gorilla Sports) și află mai multe informații despre perioada de garanție. Nu ezita să ne ceri ajutorul, pentru a comanda online aparatul de vibromasaj ideal. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242304478b857cdf",
+    "collection-header",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

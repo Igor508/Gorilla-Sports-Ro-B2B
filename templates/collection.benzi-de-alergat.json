@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "1724230536e5ae0639": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "175508548008818611": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Ai o mulțime de motive să comanzi din magazinul nostru online o bandă de alergat pentru casa ta, sau chiar mai multe, dacă administrezi o sală de fitness. Oferta diversificată și prețurile foarte avantajoase te conving rapid de faptul că ești în locul potrivit pentru o astfel de achiziție. La Gorilla Sports, te bucuri de cel mai bun raport calitate-preț!<\/p><p>Fiecare echipament din această categorie are caracteristici uimitoare, ce pot genera beneficii variate pe termen lung. Alergatul este un antrenament cardio extrem de important pentru cei care vor să se mențină în formă, indiferent de ce alte sporturi practică. Află tot ce trebuie să știi despre cele mai bune benzi de alergat, pentru o investiție inspirată!<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Cele mai bune benzi de alergat: beneficii"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Cauți bandă alergare la preț bun? Compară acum ofertele și alege acel model ce îți permite să atingi obiectivele de fitness propuse. Dacă vrei să ajungi la greutatea optimă, alergatul nu trebuie să lipsească din rutina de antrenamente. Cu ajutorul unei benzi de alergat, salvezi timp și spațiu, atunci când realizezi acest efort cardio eficient.<\/p><p>Mișcarea intensă pe care o poți realiza pe o bandă de alergare profesională stimulează activitatea sistemelor cardiovascular, respirator și metabolic. O pierdere optimă a caloriilor este esențială pentru a slăbi, iar irigarea corespunzătoare a mușchilor susține dezvoltarea și tonifierea lor. În plus, poți dobândi o rezistență la efort ridicată.<\/p><p>De ce să alergi pe banda de alergare? Pentru că, indiferent de vreme, continui antrenamentele! În plus, este mult mai simplu să îți faci loc în programul zilnic pentru o sesiune cardio, setând<\/p><p>așa cum îți dorești programul de alergare, cu ajutorul consolei digitale a noii tale benzi de alergare. Află cum trebuie să alegi corect acest echipament!<\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi o bandă de alergat profesională?"
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Alături de crosstrainer sau alte echipamente profesionale pentru antrenamente cardio, banda de alergare reprezintă soluția optimă pentru un spațiu redus. În mansardă, în garaj sau chiar pe balcon, poți amenaja o zonă pentru montarea sa. Măsoară cu atenție suprafața disponibilă și raporteaz-o apoi la dimensiunile echipamentului găsit pe site.<\/p><p>Specificul antrenamentului și condiția ta fizică sunt alte criterii importante în alegerea unei benzi de alergat. Informațiile din pagina produsului descriu în detaliu programele pe care le poți utiliza, sau alte caracteristici esențiale. De exemplu, un echipament cu design flexibil îți permite să ajustezi cum vrei înclinarea suprafeței sale de contact.<\/p><p>Durabilitatea materialelor unei benzi de alegat profesionale contează în alegerea pe care o realizezi, mai ales daca achiziționezi echipamente pentru o sală de fitness. Grosimea suprafeței de contact și calitatea rulmenților sunt factori esențiali pentru un nivel optim al rezistenței. Raportează-te la aceste sfaturi și comandă online banda de alergat ideală!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230536e5ae0639",
+    "collection-header",
+    "175508548008818611",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

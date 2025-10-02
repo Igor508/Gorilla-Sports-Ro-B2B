@@ -1,0 +1,237 @@
+{
+  "sections": {
+    "1724230852865a0843": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "complementary_products_f9g4b6": {
+          "type": "complementary_products",
+          "disabled": true,
+          "settings": {
+            "product_complementary_heading": "Adesea cumpărat\/ă împreună cu",
+            "complementary_count": 4,
+            "per_slide": 4,
+            "control_type": "dots",
+            "image_style": "default"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "bss_b2b_solution_te_7rtTpk": {
+          "type": "shopify:\/\/apps\/bss-b2b-solution\/blocks\/te\/451233f2-9631-4c49-8b6f-057e4ebcde7f",
+          "settings": {
+            "error_color": "#FF0000",
+            "success_color": "#00FF00",
+            "header_text_color": "#000",
+            "subtitle_color": "#000"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_labels": false,
+            "picker_type": "button",
+            "product_dynamic_variants_enable": true,
+            "color_swatches": false
+          }
+        },
+        "quantity_selector_xKD9Qa": {
+          "type": "quantity_selector",
+          "settings": {
+            "content": "<p>Nu mai puteți adăuga {{ product.title }} în coș.<\/p>"
+          }
+        },
+        "inventory_status": {
+          "type": "inventory_status",
+          "settings": {
+            "inventory_threshold": 5,
+            "inventory_transfers_enable": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "surface_pickup_enable": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_tab": true
+          }
+        },
+        "tab": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "title": "Costuri livrare",
+            "content": "",
+            "page": "livrare-retur"
+          }
+        },
+        "tab_QDCQQY": {
+          "type": "tab",
+          "settings": {
+            "title": "Pune o intrebare",
+            "content": "",
+            "page": "form"
+          }
+        }
+      },
+      "block_order": [
+        "complementary_products_f9g4b6",
+        "price",
+        "bss_b2b_solution_te_7rtTpk",
+        "variant_picker",
+        "quantity_selector_xKD9Qa",
+        "inventory_status",
+        "buy_buttons",
+        "description",
+        "tab",
+        "tab_QDCQQY"
+      ],
+      "custom_css": [
+        ".product__price.on-sale {color: #9f1a17;}",
+        ".product__price-savings {color: black;}",
+        ".variant-input-wrap {padding-top: 15px;}"
+      ],
+      "settings": {
+        "sku_enable": true,
+        "image_position": "left",
+        "image_size": "medium",
+        "product_zoom_enable": false,
+        "thumbnail_position": "beside",
+        "thumbnail_height": "flexible",
+        "thumbnail_arrows": true,
+        "mobile_layout": "full",
+        "enable_video_looping": false,
+        "product_video_style": "muted"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "product_recommendations_heading": "S-ar putea sa va placa si...",
+        "related_count": 5,
+        "products_per_row": 5
+      }
+    },
+    "174653920956fa015e": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "17089507110f54d20f": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "disabled": true,
+      "settings": {
+        "max_width": true
+      }
+    },
+    "174653923744e77c4f": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {
+        "recent_count": 5
+      }
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "settings": {}
+    },
+    "newsletter_fmDabJ": {
+      "type": "newsletter",
+      "blocks": {
+        "title_hJgTbL": {
+          "type": "title",
+          "settings": {
+            "title": "ABONEAZA-TE LA NEWSLETTER!",
+            "heading_size": "h2"
+          }
+        },
+        "text_RBdaYm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>PRIMESTI 50 LEI LA URMATOAREA COMANDA SI FII MEREU LA CURENT.<\/p>"
+          }
+        },
+        "form_dpg6mG": {
+          "type": "form",
+          "settings": {}
+        },
+        "text_mYjaVn": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>(*) Voucherul de reducere de 50 lei poate fi folosita o singura data pentru comenzile cu produse in valoarea de peste 500 lei<\/h2>"
+          }
+        }
+      },
+      "block_order": [
+        "title_hJgTbL",
+        "text_RBdaYm",
+        "form_dpg6mG",
+        "text_mYjaVn"
+      ],
+      "custom_css": [
+        "h2 {font-size: 10px;}"
+      ],
+      "settings": {
+        "align_text": "left",
+        "image": "shopify:\/\/shop_images\/gorilla_sports_email_11_0c4d11a1-582c-4b87-a60e-ab712d337bac.png",
+        "image_width": "50",
+        "image_mask": "none",
+        "image_position": "left",
+        "color_background": "#cecece",
+        "color_text": "#1c1d1d",
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "17465393215a84361d": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    }
+  },
+  "order": [
+    "1724230852865a0843",
+    "main",
+    "product-recommendations",
+    "174653920956fa015e",
+    "17089507110f54d20f",
+    "sub",
+    "174653923744e77c4f",
+    "recently-viewed",
+    "collection-return",
+    "newsletter_fmDabJ",
+    "17465393215a84361d"
+  ]
+}

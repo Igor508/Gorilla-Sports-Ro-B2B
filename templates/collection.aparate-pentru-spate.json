@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "17242304266dd2f785": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "175508501584c9287b": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Achiziționează acum de la noi cele mai potrivite aparate de spate pentru amenajarea unui spațiu de antrenamente. Actualizăm periodic oferta noastră cu noi modele de aparat, esențiale pentru a atinge obiectivele de fitness pe care le-ai setat. La Gorilla Sports investești în soluții ce asigură un raport calitate-preț foarte avantajos! <\/p><p>Descoperă cele mai importante beneficii ale antrenamentelor pentru mușchii spatelui și află cum poți realiza alegeri inspirate, ținând cont de criteriile pe care le analizăm puțin mai jos. Informează-te corect înainte de a începe să adaugi în coș, pentru a comanda online de pe site aparate adaptate nevoilor tale!<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile exercițiilor pentru mușchii spatelui"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Exercițiile pentru mușchi, realizate cu ajutorul unui aparat de spate, pot contribui la prevenirea bolilor cardiovasculare prin îmbunătățirea circulației sângelui și a sănătății inimii. De asemenea, pot crește capacitatea pulmonară, facilitând astfel respirația optimă și oxigenarea corpului. <\/p><p>Dezvoltarea și tonifierea musculaturii spatelui sunt alte avantaje ale acestor sesiuni de exerciții, pe care le poți alterna în timpul programului cu serii de repetări la <a href=\"https:\/\/www.gorillasports.ro\/collections\/bare-de-tractiuni\"><span style=\"text-decoration:underline\">bara de tracțiuni<\/span><\/a>. Mai multă forță în aceste grupe musculare, mai multă rezistență la efort. Astfel, poți realiza progrese observabile pe termen lung.<br\/><br\/>Exercițiile la un aparat fitness pentru spate pot reduce presiunea asupra coloanei vertebrale, minimizând astfel riscul de a dezvolta dureri lombare. De asemenea, pot îmbunătăți postura și flexibilitatea. Prin întărirea musculaturii spatelui și corectarea posturii, se pot preveni mult mai ușor leziunile asociate antrenamentului. <\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cele bune aparate pentru spate?"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Dacă ești începător, alege <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\"><span style=\"text-decoration:underline\">aparate de forță<\/span><\/a> pentru mușchii spatelui ce permit efectuarea unor serii de repetări cu greutate proprie. Dacă te afli deja la un nivel avansat al condiției fizice, ar trebui alegi un echipament ce poate izola anumite grupe musculare, în timpul repetărilor.Caracteristicile sunt un alt aspect important. Aparatele pentru spate vin cu o gamă variată de funcții, așa cum pot fi, de exemplu, cele pentru ajustarea nivelurilor de rezistență. Citește cu atenție informațiile din pagina produsului de care ești interesat, pentru că înțelegerea lor asigură atingerea potențialului maxim.<\/p><p>Compararea caracteristicilor diferitelor aparate te poate ajuta să obții cel mai bun raport calitate-preț, adaptat nevoilor și preferințelor tale. Fă-ți timp pentru a explora întreaga ofertă de produse și alege apoi un aparat de fitness pentru spate cu dimensiuni și funcții esențiale pentru dezvoltarea ta!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242304266dd2f785",
+    "collection-header",
+    "175508501584c9287b",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

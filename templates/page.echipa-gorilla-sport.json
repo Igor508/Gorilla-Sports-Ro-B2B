@@ -1,0 +1,35 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "text_and_image_89gVWR": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/A7304480.png",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/A7304391.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Despre Echipa Gorilla Sports",
+        "text": "<p>Suntem <strong>Echipa Gorilla Sports<\/strong>, pasionați de fitness și dedicați să oferim echipamente de calitate profesională la prețuri accesibile. Din 2005, misiunea noastră a fost clară: să eliminăm compromisurile dintre calitate și accesibilitate, astfel încât oricine să își poată construi propria sală de sport acasă.<\/p><p>Ce ne diferențiază? Vă oferim direct produsele noastre, fără intermediari, pentru a asigura cele mai bune prețuri și cea mai bună experiență de cumpărare. De la haltere și bănci de antrenament la accesorii esențiale, fiecare produs Gorilla Sports este gândit pentru performanță, durabilitate și confort.<\/p><p>Ne mândrim cu prezența noastră în <strong>22 de țări<\/strong> și cu o comunitate globală de pasionați de fitness care aleg Gorilla Sports pentru antrenamente eficiente, chiar la ei acasă. <strong>Calitatea, satisfacția clienților și sustenabilitatea<\/strong> sunt valorile care ne ghidează în tot ceea ce facem.<\/p><p>Alăturați-vă și voi mișcării #GorillaSports și transformați fiecare antrenament într-un pas spre obiectivele voastre! 💪<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "text_and_image_89gVWR"
+  ]
+}

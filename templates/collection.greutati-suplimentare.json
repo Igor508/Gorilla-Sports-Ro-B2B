@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "172423066315b7165a": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Greutățile suplimentare sporesc intensitatea antrenamentelor cardio sau de forță. Aplicând acest elemente de echipament pe diferite zone ale corpului, te asiguri că efortul fizic, necesar pentru realizarea corectă a seriilor de repetări, crește semnificativ. Beneficiile generate de această dinamică sunt cât se poate de variate. <\/p><p>Vrei să faci progrese și ai nevoie de mai multe greutăți pentru antrenamentele realizate acasă? Găsești aici soluțiile de care ai nevoie! Ergonomice și simplu de utilizat, rezolvă o mulțime de probleme cu care un sportiv se poate confrunta, atunci când își amenajează în locuință propria sală pentru sesiuni de mișcare.<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Greutăți suplimentare: principalele lor beneficii "
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Utilizează o <a href=\"https:\/\/www.gorillasports.ro\/collections\/veste-cu-greutati\"><span style=\"text-decoration:underline\"><strong>vestă cu greutăți<\/strong><\/span><\/a> la antrenamente, sau un alt tip de echipament din această categorie, pentru creșterea nivelurilor de forță și masă musculară. Acest beneficiu generează o creștere a capacității organismului de a ridica greutăți mai mari și de a efectua sarcini fizice mai solicitante, pe măsură ce progresezi.<\/p><p>Mai mult decât atât, antrenamentele cu greutăți suplimentare pentru mâini și picioare, sau pentru zona trunchiului, stimulează arderile calorice. De aceea, aceste echipamente sunt recomandate celor care își concentrează efortul fizic asupra unor obiective de fitness precum pierderea în greutate sau tonifierea musculaturii. <\/p><p>La fel de important este impactul pe care îl generează aceste greutăți asupra tonusului psihic. Utilizarea lor contribuie la reducerea nivelului de stres, precum și la menținerea unei stări de bine. În plus, datorită caracterului ergonomic, sunt ideale pentru sesiunile de antrenament pe care le organizezi în spațiul casei.   <\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Comandă cele mai potrivite greutăți suplimentare "
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Condiția ta fizică este un criteriu de bază, pentru a alege cele mai bune <a href=\"https:\/\/www.gorillasports.ro\/collections\/greutati-pentru-maini-si-picioare\"><span style=\"text-decoration:underline\"><strong>greutăți pentru mâini și picioare<\/strong><\/span><\/a>, sau alte tipuri de greutate suplimentară. În mod normal, ai nevoie de aceste echipamente dacă vrei să progresezi, prin creșterea nivelului de intensitate. Însă le poți utiliza și dacă ești începător, în funcție de greutatea lor.<\/p><p>Tipul de antrenament și obiectivele tale de fitness sunt alți factori la care trebuie să te raportezi, atunci când vrei să comanzi online greutăți suplimentare. Există modele adaptate perfect pe dinamica unor serii de exerciții sau sesiuni de mișcare, precum antrenamentele HIIT sau antrenamentele de forță cu greutate proprie.<\/p><p>Elementele de fixare, dimensiunile lor și materialul din care sunt făcute aceste greutăți contează la fel de mult. Comandă online produsele cu dimensiuni adaptate corpului tău, ce se fixează perfect pe diferite zone. Optează pentru greutăți acoperite cu neopren, material flexibil, impermeabil și extrem de rezistent.  <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "172423066315b7165a",
+    "collection-header",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

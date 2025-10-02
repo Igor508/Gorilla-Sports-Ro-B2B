@@ -1,0 +1,247 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_a8Qzjc": {
+      "type": "slideshow",
+      "blocks": {
+        "image_wALG4L": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Ghid de\nCadouri Fitness",
+            "title_size": 80,
+            "subheading": "Fitness de Sarbatori: Cadouri pentru Performanta si Sanatate",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/Untitled_design_61.png",
+            "image_mobile": "shopify:\/\/shop_images\/image_32.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_wALG4L"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_bFxe8a": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4pWX8f": {
+          "type": "heading",
+          "settings": {
+            "title": "Cadouri de Fitness care Inspira"
+          }
+        },
+        "text_wrDNEy": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Fie ca alegi un cadou pentru un incepator sau un pasionat de fitness, avem solutia perfecta pentru a-i pune in miscare in noul an!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4pWX8f",
+        "text_wrDNEy"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "featured_collections_JwkzJV": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_d4Q7i6": {
+          "type": "collection",
+          "settings": {
+            "collection": "cadouri-sub-500-ron",
+            "title": "Start Perfect pentru Antrenamente",
+            "focal_point": "center center"
+          }
+        },
+        "collection_YRyKxU": {
+          "type": "collection",
+          "settings": {
+            "collection": "cadouri-intre-500-1000-ron",
+            "title": "Antrenamente fara Limite",
+            "focal_point": "center center"
+          }
+        },
+        "collection_kcXmCR": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "cadouri-peste-1000-ron",
+            "title": "Antrenamente Fara Limite",
+            "focal_point": "center center"
+          }
+        }
+      },
+      "block_order": [
+        "collection_d4Q7i6",
+        "collection_YRyKxU",
+        "collection_kcXmCR"
+      ],
+      "settings": {
+        "title": "",
+        "divider": false,
+        "per_row": 2,
+        "enable_gutter": true
+      }
+    },
+    "featured_collection_EafBE4": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Featured collection",
+        "home_featured_products": "",
+        "per_row": 4,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "countdown_V4Uxk8": {
+      "type": "countdown",
+      "blocks": {
+        "content_Kcrghm": {
+          "type": "content",
+          "settings": {
+            "heading": "🎁 Primeste cadoul inainte de Craciun",
+            "heading_size": "h2",
+            "text": "<p>Plaseaza comanda inainte de <strong>15 decembrie <\/strong>si noi ne asiguram ca ajunge la tine pentru sarbatori!<\/p>",
+            "content_alignment": "left"
+          }
+        },
+        "timer_rhe748": {
+          "type": "timer",
+          "settings": {
+            "year": "2024",
+            "month": "12",
+            "day": "15",
+            "hour": "23",
+            "minute": "59",
+            "hide_timer": false,
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Kcrghm",
+        "timer_rhe748"
+      ],
+      "settings": {
+        "layout": "banner",
+        "full_width": false,
+        "text_color": "#000000",
+        "background_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "lazyload_images": true
+      }
+    },
+    "featured_collection_dfUdC8": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Echipamente pentru Cresterea Masei Musculare",
+        "home_featured_products": "echipament-de-fitness",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "featured_collection_mLXFmt": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Echipamente pentru Antrenamente Cardio",
+        "home_featured_products": "cardio",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "featured_collection_qxHmMJ": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Echipamente pentru Yoga & Aerobic",
+        "home_featured_products": "aerobic-yoga",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "faq_GTgHN9": {
+      "type": "faq",
+      "blocks": {
+        "question_6n689m": {
+          "type": "question",
+          "settings": {
+            "title": "Ce garantie au produsele?",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o garanție de 2 ani a producătorului. În cazul puțin probabil în care un articol pe care l-ați cumpărat de la noi are o problema în termen de 2 ani de la data cumpărării, pur și simplu contactați-ne pe <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> spunandu-ne numărul dvs. de confirmare a comenzii și vom organiza o reparație sau înlocuire.<\/p>"
+          }
+        },
+        "question_yzYz8E": {
+          "type": "question",
+          "settings": {
+            "title": "Care este ultima zi in care pot comanda pentru a primi produsele inainte de Craciun?",
+            "text": "<p>Ultima zi de plasare a comenzilor cu livrare garantata inainte de Craciun este 15 decembrie. Toate comenzile plasate pana atunci vor fi livrate pana pe 23 decembrie.<br\/><\/p>"
+          }
+        },
+        "question_8e6gGw": {
+          "type": "question",
+          "settings": {
+            "title": "Pot face retur produselor?",
+            "text": "<p>Beneficiati de un termen de solicitare retur de 14 zile calendaristice valabil de la data cand ati intrat in posesia produsului comandat online, aceasta prevedere aplicandu-se doar persoanelor fizice.<br\/>Produsele trebuie returnate in starea in care au fost primite, de preferat in ambalajul original si insotite de toate accesoriile si documentele originale. In cazul in care produsele returnate sunt deteriorate, prezinta urme vizibile de uzura ce nu mai permit revinderea acestora, Furnizorul poate refuza returul produselor respective.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_6n689m",
+        "question_yzYz8E",
+        "question_8e6gGw"
+      ],
+      "settings": {
+        "title": "Intrebari frecvente"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_a8Qzjc",
+    "rich_text_bFxe8a",
+    "featured_collections_JwkzJV",
+    "featured_collection_EafBE4",
+    "countdown_V4Uxk8",
+    "featured_collection_dfUdC8",
+    "featured_collection_mLXFmt",
+    "featured_collection_qxHmMJ",
+    "faq_GTgHN9"
+  ]
+}

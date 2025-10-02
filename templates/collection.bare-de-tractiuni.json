@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "1724230507c36850c0": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1755085211c7d60a54": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>La Gorilla Sports găsești bare de tracțiuni cu montare pe tavan, perete și ușă, bare cu diferite tipuri de priză, dar și cu accesorii variate pentru diversificarea antrenamentelor. Exercițiile realizate la bara de tracțiuni sunt de dificultate medie spre ridicată și contribuie la dezvoltarea mușchilor din zona superioară a corpului. <\/p><p>Dacă vrei să comanzi online o bară de tracțiuni pentru antrenamentele de acasă, continuă să citești! Am pregătit o serie de recomandări și sfaturi, pentru ca orice căutare pe care o realizezi aici să-ți ofere ceea ce-ți dorești. De asemenea, vei găsi mai jos și principalele beneficii generate de utilizarea acestui echipament.  <\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "De ce să utilizezi la antrenamente bara de tracțiuni?"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Bara de tracțiuni îți permite să lucrezi doar cu greutatea proprie în cadrul seriilor de repetări, dinamică pe care o mai poți întâlni și în cazul unui <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-pentru-abdomen\"><span style=\"text-decoration:underline\">aparat pentru abdomen<\/span><\/a>. De aceea, unul dintre cele mai mari beneficii asociate cu utilizarea acestui echipament este creșterea semnificativă a nivelurilor de forță și rezistență.<\/p><p>În plus, folosirea acestea în cadrul unui antrenament săptămânal poate contribui la îmbunătățirea posturii. Dacă petreci ore întregi la birou, poți acuza cu timpul dureri la nivelul zonei lombare și formarea unei posturi greșite. Tracțiunile stimulează mușchii spatelui și ai umerilor, esențiali pentru corectarea posturii.<br\/><br\/>De asemenea, exercițiile la această bară pot asigura o îmbunătățire a flexibilității. Tracțiunile solicită o serie de grupe de mușchi și, în consecință, contribuie la îmbunătățirea mobilității articulare și la prevenirea rigidității musculare. Vrei sa te bucuri de toate aceste beneficii? Alege o bară de tracțiuni de la Gorilla Sports!<\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cea mai bună bară de tracțiuni pentru tine?"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Cele mai bune aparate de forță din această categorie sunt realizate din materiale rezistente și durabile, precum oțelul. Acest material poate suporta greutăți mari, ceea ce îl face ideal pentru acest tip de echipament. Totuși, este important să te asiguri că bara este acoperită cu un strat de protecție împotriva coroziunii.<br\/><br\/>Un alt criteriu important de selecție este greutatea pe care bara de tracțiuni, comandată online de pe site-ul nostru, o poate suporta. Acest lucru depinde în mare parte de designul și construcția echipamentului. În general, barele de tracțiuni pot suporta sarcini cu valori cuprinse între 100 și 200 de kilograme. <\/p><p>Alege o bară tracțiuni ce poate suporta greutatea ta, dar și un eventual surplus de kilograme, pentru a lua în considerare creșterea masei musculare, pe măsură ce progresezi. Dacă ai un spațiu limitat, alege bara de tracțiuni de perete sau bara de tracțiuni pentru ușă, simplu de montat cu uneltele și accesoriile potrivite.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230507c36850c0",
+    "collection-header",
+    "1755085211c7d60a54",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

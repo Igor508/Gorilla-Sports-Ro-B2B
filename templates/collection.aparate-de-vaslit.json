@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "172423034339d8e177": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1755084803a9cfb520": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_jCYXHk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_eAzfNT": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Te afli în locul potrivit, dacă ai de gând să comanzi online un aparat de vâslit pentru acasă. Cu un design ergonomic, funcții ajustabile în funcție de obiectivele setate și o dinamică ce necesită depunerea unui efort fizic mediu spre moderat, acest tip echipament te va ajuta să combini forța cu mișcarea, pentru rezultate uimitoare.<\/p><p>Aparatele de vâslit cu apă sau magnetice sunt uimitoare, pentru că oferă cadrul ideal pentru un antrenament unic. Mișcarea pe care o realizezi într-un spațiu indoor al casei este foarte asemănătoare cu cea pe care ai realiza-o dacă te-a afla într-o barcă propulsată cu ajutorul vâslelor. Află mai multe despre aceste echipamente și alege apoi soluția ideală!<\/p>"
+          }
+        },
+        "heading_fJGTfh": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile unui aparat de vâslit"
+          }
+        },
+        "text_FCeRXN": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Aparatul de vâslit este foarte apreciat de comunitatea practicanților de fitness, pentru că oferă o modalitate eficientă de a îmbunătăți sănătatea fizică și starea generală de bine. Vâslitul poate oferi beneficii semnificative pentru sănătatea unor sisteme esențiale în buna funcționare a organismului: cardiovascular, respirator, metabolic sau digestiv.<\/p><p>Utilizat în programul unei săptămâni de exerciții moderate sau intense, alături de alte aparate de forță și echipamente cardio, un aparat de vâslit profesional dezvoltă și tonifică musculatura întregului organism. În efortul depus pentru executarea corectă a mișcării ce reproduce vâslitul, sunt solicitați mușchii brațelor, ai picioarelor, abdomenul și spatele.<\/p><p>Creșterea rezistenței la efort și dezvoltarea mușchilor principali ai corpului sunt beneficii cu impact semnificativ și pentru alte activități pe care le poți realiza într-o zi obișnuită. Un corp pregătit să ridice, să împingă, să se aplece sau să își schimbe centrul de greutate cu mai multă simplitate este un corp pe care te poți baza, atunci când ai nevoie.<\/p>"
+          }
+        },
+        "heading_GUE36j": {
+          "type": "heading",
+          "settings": {
+            "title": "Alege aparate de vâslit profesionale"
+          }
+        },
+        "text_JhwKBB": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Cu ajutorul unui aparat de vâslit poți atinge diferite obiective: îmbunătățirea sănătății cardiovasculare, pierderea în greutate, creșterea rezistenței la efort sau tonifierea musculaturii. Așadar, alegerea unui aparat cu anumite funcții și dimensiuni, din portofoliul unui brand de renume precum MAXXUS, trebuie raportată la aceste obiective.<\/p><p>În ceea ce privește caracteristicile aparatului de vâslit, acestea pot varia semnificativ. La fel ca în cazul unei benzi de alergat, sistemul de rezistență este o caracteristică importantă a sa. Un aparat de vâslit poate avea inclus în structură o rezistență pe bază de aer, o rezistență magnetică sau una pe bază de apă, fiecare cu propriile beneficii.<\/p><p>De exemplu, rezistența pe bază de apă poate oferi o experiență de vâslit mai realistă, potrivită pentru cei care doresc să se pregătească pentru vâslitul în aer liber. Alte funcții importante: monitorizarea performanței, designul scaunului și robustețea aparatului. Înainte de a finaliza comanda online, descoperă și gama noastră de ergometre!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_eAzfNT",
+        "heading_fJGTfh",
+        "text_FCeRXN",
+        "heading_GUE36j",
+        "text_JhwKBB"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "172423034339d8e177",
+    "collection-header",
+    "1755084803a9cfb520",
+    "main-collection",
+    "rich_text_jCYXHk"
+  ]
+}

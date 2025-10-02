@@ -1,0 +1,686 @@
+{
+  "store": {
+    "id": 57650315369,
+    "plan": "plus",
+    "theme": "Impulse + AQ 06.05",
+    "primaryLocale": "ro",
+    "adminMode": false,
+    "headless": false,
+    "storefrontRootDomain": "",
+    "checkoutRootDomain": "",
+    "storefrontAccessToken": ""
+  },
+  "tsPublished": 1746539856,
+  "declaration": {
+    "showPurpose": false,
+    "showProvider": false,
+    "declIntroText": "Folosim cookie-uri pentru a optimiza funcționalitatea site-ului web, pentru a analiza performanța și pentru a vă oferi o experiență personalizată. Unele cookie-uri sunt esențiale pentru ca site-ul să funcționeze și să funcționeze corect. Aceste cookie-uri nu pot fi dezactivate. În această fereastră vă puteți gestiona preferințele de cookie-uri.",
+    "showDateGenerated": true
+  },
+  "language": {
+    "unpublished": [],
+    "languageMode": "Single",
+    "fallbackLanguage": "ro",
+    "languageDetection": "browser",
+    "languagesSupported": []
+  },
+  "texts": {
+    "managed": {
+      "headerText": {
+        "ro": "Vă respectăm confidențialitatea"
+      },
+      "consentText": {
+        "ro": "Acest site web folosește cookie-uri pentru a vă asigura cea mai bună experiență."
+      },
+      "linkText": {
+        "ro": "Află mai multe"
+      },
+      "imprintText": {
+        "ro": "Imprima"
+      },
+      "googleLinkText": {
+        "ro": "Termenii de confidențialitate Google"
+      },
+      "allowButtonText": {
+        "ro": "Accept"
+      },
+      "denyButtonText": {
+        "ro": "Refuz"
+      },
+      "dismissButtonText": {
+        "ro": "Bine"
+      },
+      "leaveSiteButtonText": {
+        "ro": "Părăsiți acest site"
+      },
+      "preferencesButtonText": {
+        "ro": "Preferințe"
+      },
+      "cookiePolicyText": {
+        "ro": "Politica privind cookie-urile"
+      },
+      "preferencesPopupTitleText": {
+        "ro": "Gestionați preferințele de consimțământ"
+      },
+      "preferencesPopupIntroText": {
+        "ro": "Folosim cookie-uri pentru a optimiza funcționalitatea site-ului web, a analiza performanța și a vă oferi experiență personalizată. Unele cookie-uri sunt esențiale pentru ca site-ul web să funcționeze și să funcționeze corect. Aceste cookie-uri nu pot fi dezactivate. În această fereastră puteți gestiona preferința dvs. pentru cookie-uri."
+      },
+      "preferencesPopupSaveButtonText": {
+        "ro": "Salvați preferințele"
+      },
+      "preferencesPopupCloseButtonText": {
+        "ro": "Închide"
+      },
+      "preferencesPopupAcceptAllButtonText": {
+        "ro": "Accepta toate"
+      },
+      "preferencesPopupRejectAllButtonText": {
+        "ro": "Respingeți toate"
+      },
+      "cookiesDetailsText": {
+        "ro": "Detalii despre cookie-uri"
+      },
+      "preferencesPopupAlwaysAllowedText": {
+        "ro": "Mereu permis"
+      },
+      "accessSectionParagraphText": {
+        "ro": "Aveți dreptul de a vă putea accesa datele în orice moment."
+      },
+      "accessSectionTitleText": {
+        "ro": "Portabilitatea datelor"
+      },
+      "accessSectionAccountInfoActionText": {
+        "ro": "Date personale"
+      },
+      "accessSectionDownloadReportActionText": {
+        "ro": "Descarca toate"
+      },
+      "accessSectionGDPRRequestsActionText": {
+        "ro": "Solicitări ale persoanei vizate"
+      },
+      "accessSectionOrdersRecordsActionText": {
+        "ro": "Comenzi"
+      },
+      "rectificationSectionParagraphText": {
+        "ro": "Aveți dreptul de a solicita actualizarea datelor dvs. ori de câte ori credeți că este adecvat."
+      },
+      "rectificationSectionTitleText": {
+        "ro": "Rectificarea datelor"
+      },
+      "rectificationCommentPlaceholder": {
+        "ro": "Descrieți ce doriți să fiți actualizat"
+      },
+      "rectificationCommentValidationError": {
+        "ro": "Comentariul este obligatoriu"
+      },
+      "rectificationSectionEditAccountActionText": {
+        "ro": "Solicitați o actualizare"
+      },
+      "erasureSectionTitleText": {
+        "ro": "Dreptul de a fi uitat"
+      },
+      "erasureSectionParagraphText": {
+        "ro": "Aveți dreptul să solicitați ștergerea tuturor datelor dvs. După aceea, nu veți mai putea accesa contul dvs."
+      },
+      "erasureSectionRequestDeletionActionText": {
+        "ro": "Solicitați ștergerea datelor cu caracter personal"
+      },
+      "consentDate": {
+        "ro": "Data consimțământului"
+      },
+      "consentId": {
+        "ro": "ID de consimțământ"
+      },
+      "consentSectionChangeConsentActionText": {
+        "ro": "Schimbați preferința de consimțământ"
+      },
+      "consentSectionConsentedText": {
+        "ro": "Ați fost de acord cu politica de cookie-uri a acestui site web pe"
+      },
+      "consentSectionNoConsentText": {
+        "ro": "Nu ați consimțit politica de cookie-uri a acestui site web."
+      },
+      "consentSectionTitleText": {
+        "ro": "Consimțământul dumneavoastră pentru cookie-uri"
+      },
+      "consentStatus": {
+        "ro": "Preferință de consimțământ"
+      },
+      "confirmationFailureMessage": {
+        "ro": "Solicitarea dvs. nu a fost confirmată. Încercați din nou și dacă problema persistă, contactați proprietarul magazinului pentru asistență"
+      },
+      "confirmationFailureTitle": {
+        "ro": "A apărut o problemă"
+      },
+      "confirmationSuccessMessage": {
+        "ro": "Vom reveni în curând la cererea dvs."
+      },
+      "confirmationSuccessTitle": {
+        "ro": "Solicitarea dvs. este confirmată"
+      },
+      "guestsSupportEmailFailureMessage": {
+        "ro": "Solicitarea dvs. nu a fost trimisă. Încercați din nou și dacă problema persistă, contactați proprietarul magazinului pentru asistență."
+      },
+      "guestsSupportEmailFailureTitle": {
+        "ro": "A apărut o problemă"
+      },
+      "guestsSupportEmailPlaceholder": {
+        "ro": "Adresa de e-mail"
+      },
+      "guestsSupportEmailSuccessMessage": {
+        "ro": "Dacă sunteți înregistrat ca client al acestui magazin, în curând veți primi un e-mail cu instrucțiuni despre cum să procedați."
+      },
+      "guestsSupportEmailSuccessTitle": {
+        "ro": "Vă mulțumim pentru cererea dvs"
+      },
+      "guestsSupportEmailValidationError": {
+        "ro": "E-mailul nu este valid"
+      },
+      "guestsSupportInfoText": {
+        "ro": "Vă rugăm să vă conectați cu contul dvs. de client pentru a continua."
+      },
+      "submitButton": {
+        "ro": "Trimite"
+      },
+      "submittingButton": {
+        "ro": "Se trimite ..."
+      },
+      "cancelButton": {
+        "ro": "Anulare"
+      },
+      "declIntroText": {
+        "ro": "Folosim cookie-uri pentru a optimiza funcționalitatea site-ului web, pentru a analiza performanța și pentru a vă oferi o experiență personalizată. Unele cookie-uri sunt esențiale pentru ca site-ul să funcționeze și să funcționeze corect. Aceste cookie-uri nu pot fi dezactivate. În această fereastră vă puteți gestiona preferințele de cookie-uri."
+      },
+      "declName": {
+        "ro": "Nume"
+      },
+      "declPurpose": {
+        "ro": "Scop"
+      },
+      "declType": {
+        "ro": "Tip"
+      },
+      "declRetention": {
+        "ro": "Retenţie"
+      },
+      "declProvider": {
+        "ro": "Furnizor"
+      },
+      "declFirstParty": {
+        "ro": "First-party"
+      },
+      "declThirdParty": {
+        "ro": "Terț"
+      },
+      "declSeconds": {
+        "ro": "secunde"
+      },
+      "declMinutes": {
+        "ro": "minute"
+      },
+      "declHours": {
+        "ro": "ore"
+      },
+      "declDays": {
+        "ro": "zile"
+      },
+      "declMonths": {
+        "ro": "luni"
+      },
+      "declYears": {
+        "ro": "ani"
+      },
+      "declSession": {
+        "ro": "Sesiune"
+      },
+      "declDomain": {
+        "ro": "Domeniu"
+      },
+      "declPath": {
+        "ro": "cale"
+      }
+    },
+    "categories": {
+      "strictlyNecessaryCookiesTitleText": {
+        "ro": "Cookie-uri strict necesare"
+      },
+      "strictlyNecessaryCookiesDescriptionText": {
+        "ro": "Aceste cookie-uri sunt esențiale pentru a vă permite să vă deplasați pe site-ul web și să utilizați caracteristicile acestuia, cum ar fi accesarea zonelor securizate ale site-ului web. Site-ul web nu poate funcționa corect fără aceste cookie-uri."
+      },
+      "functionalityCookiesTitleText": {
+        "ro": "Cookie-uri funcționale"
+      },
+      "functionalityCookiesDescriptionText": {
+        "ro": "Aceste cookie-uri permit site-ului să ofere funcționalități și personalizare îmbunătățite. Acestea pot fi setate de noi sau de furnizori terți ale căror servicii le-am adăugat pe paginile noastre. Dacă nu permiteți aceste cookie-uri, este posibil ca unele sau toate aceste servicii să nu funcționeze corect."
+      },
+      "performanceCookiesTitleText": {
+        "ro": "Cookie-uri de performanță"
+      },
+      "performanceCookiesDescriptionText": {
+        "ro": "Aceste cookie-uri ne permit să monitorizăm și să îmbunătățim performanța site-ului nostru web. De exemplu, acestea ne permit să numărăm vizitele, să identificăm sursele de trafic și să vedem ce părți ale site-ului sunt cele mai populare."
+      },
+      "targetingCookiesTitleText": {
+        "ro": "Cookie-uri de direcționare"
+      },
+      "targetingCookiesDescriptionText": {
+        "ro": "Aceste cookie-uri pot fi setate prin intermediul site-ului nostru de către partenerii noștri publicitari. Acestea pot fi utilizate de acele companii pentru a-ți construi un profil al intereselor și pentru a-ți arăta reclame relevante pe alte site-uri. Nu stochează în mod direct informații personale, ci se bazează pe identificarea unică a browserului și a dispozitivului dvs. de internet. Dacă nu permiteți aceste cookie-uri, veți experimenta publicitate mai puțin direcționată."
+      },
+      "unclassifiedCookiesTitleText": {
+        "ro": "Cookie-uri neclasificate"
+      },
+      "unclassifiedCookiesDescriptionText": {
+        "ro": "Cookie-urile neclasificate sunt cookie-uri pe care suntem în curs de clasificare, împreună cu furnizorii de cookie-uri individuale."
+      }
+    },
+    "auto": {}
+  },
+  "library": {
+    "previewMode": false,
+    "fadeInTimeout": 0,
+    "defaultBlocked": 7,
+    "showLink": true,
+    "showImprintLink": false,
+    "showGoogleLink": false,
+    "enabled": true,
+    "cookie": {
+      "expiryDays": 365,
+      "secure": true,
+      "domain": ""
+    },
+    "dismissOnScroll": false,
+    "dismissOnWindowClick": false,
+    "dismissOnTimeout": false,
+    "palette": {
+      "popup": {
+        "background": "#FFFFFF",
+        "backgroundForCalculations": {
+          "a": 1,
+          "b": 255,
+          "g": 255,
+          "r": 255
+        },
+        "text": "#000000"
+      },
+      "button": {
+        "background": "transparent",
+        "backgroundForCalculations": {
+          "a": 1,
+          "b": 255,
+          "g": 255,
+          "r": 255
+        },
+        "text": "#000000",
+        "textForCalculation": {
+          "a": 1,
+          "b": 0,
+          "g": 0,
+          "r": 0
+        },
+        "border": "#000000"
+      }
+    },
+    "content": {
+      "href": "https:\/\/gorilla-sports-ro.myshopify.com\/policies\/privacy-policy",
+      "imprintHref": "\/",
+      "close": "&#10005;",
+      "target": "_blank",
+      "logo": ""
+    },
+    "window": "<div role=\"dialog\" aria-live=\"polite\" aria-label=\"cookieconsent\" aria-describedby=\"cookieconsent:desc\" id=\"pandectes-banner\" class=\"cc-window-wrapper cc-top-wrapper\"><div class=\"pd-cookie-banner-window cc-window {{classes}}\"><!--googleoff: all-->{{children}}<!--googleon: all--><\/div><\/div>",
+    "compliance": {
+      "opt-both": "<div class=\"cc-compliance cc-highlight\">{{deny}}{{allow}}<\/div>"
+    },
+    "type": "opt-both",
+    "layouts": {
+      "basic": "{{messagelink}}{{compliance}}{{close}}"
+    },
+    "position": "top",
+    "theme": "wired",
+    "revokable": false,
+    "animateRevokable": false,
+    "revokableReset": false,
+    "revokableLogoUrl": "https:\/\/cdn.shopify.com\/s\/files\/1\/0576\/5031\/5369\/t\/39\/assets\/pandectes-reopen-logo.png?v=1746538657",
+    "revokablePlacement": "bottom-left",
+    "revokableMarginHorizontal": 15,
+    "revokableMarginVertical": 15,
+    "static": false,
+    "autoAttach": true,
+    "hasTransition": true,
+    "blacklistPage": [
+      ""
+    ],
+    "elements": {
+      "close": "<button aria-label=\"dismiss cookie message\" type=\"button\" tabindex=\"0\" class=\"cc-close\">{{close}}<\/button>",
+      "dismiss": "<button aria-label=\"dismiss cookie message\" type=\"button\" tabindex=\"0\" class=\"cc-btn cc-btn-decision cc-dismiss\">{{dismiss}}<\/button>",
+      "allow": "<button aria-label=\"allow cookies\" type=\"button\" tabindex=\"0\" class=\"cc-btn cc-btn-decision cc-allow\">{{allow}}<\/button>",
+      "deny": "<button aria-label=\"deny cookies\" type=\"button\" tabindex=\"0\" class=\"cc-btn cc-btn-decision cc-deny\">{{deny}}<\/button>",
+      "preferences": "<button aria-label=\"settings cookies\" tabindex=\"0\" type=\"button\" class=\"cc-btn cc-settings\" onclick=\"Pandectes.fn.openPreferences()\">{{preferences}}<\/button>"
+    }
+  },
+  "geolocation": {
+    "brOnly": false,
+    "caOnly": false,
+    "chOnly": false,
+    "euOnly": false,
+    "jpOnly": false,
+    "thOnly": false,
+    "zaOnly": false,
+    "canadaOnly": false,
+    "globalVisibility": true
+  },
+  "dsr": {
+    "guestsSupport": false,
+    "accessSectionDownloadReportAuto": false
+  },
+  "banner": {
+    "resetTs": 1709277834,
+    "extraCss": "        .cc-banner-logo {max-width: 24em!important;}    @media(min-width: 768px) {.cc-window.cc-floating{max-width: 24em!important;width: 24em!important;}}    .cc-message, .pd-cookie-banner-window .cc-header, .cc-logo {text-align: left}    .cc-window-wrapper{z-index: 2147483647;}    .cc-window{z-index: 2147483647;font-family: inherit;}    .pd-cookie-banner-window .cc-header{font-family: inherit;}    .pd-cp-ui{font-family: inherit; background-color: #FFFFFF;color:#000000;}    button.pd-cp-btn, a.pd-cp-btn{}    input + .pd-cp-preferences-slider{background-color: rgba(0, 0, 0, 0.3)}    .pd-cp-scrolling-section::-webkit-scrollbar{background-color: rgba(0, 0, 0, 0.3)}    input:checked + .pd-cp-preferences-slider{background-color: rgba(0, 0, 0, 1)}    .pd-cp-scrolling-section::-webkit-scrollbar-thumb {background-color: rgba(0, 0, 0, 1)}    .pd-cp-ui-close{color:#000000;}    .pd-cp-preferences-slider:before{background-color: #FFFFFF}    .pd-cp-title:before {border-color: #000000!important}    .pd-cp-preferences-slider{background-color:#000000}    .pd-cp-toggle{color:#000000!important}    @media(max-width:699px) {.pd-cp-ui-close-top svg {fill: #000000}}    .pd-cp-toggle:hover,.pd-cp-toggle:visited,.pd-cp-toggle:active{color:#000000!important}    .pd-cookie-banner-window {box-shadow: 0 0 18px rgb(0 0 0 \/ 20%);}  ",
+    "customJavascript": {},
+    "showPoweredBy": false,
+    "logoHeight": 40,
+    "revokableTrigger": false,
+    "hybridStrict": false,
+    "cookiesBlockedByDefault": "7",
+    "isActive": true,
+    "implicitSavePreferences": false,
+    "cookieIcon": false,
+    "blockBots": false,
+    "showCookiesDetails": false,
+    "hasTransition": true,
+    "blockingPage": false,
+    "showOnlyLandingPage": false,
+    "leaveSiteUrl": "https:\/\/www.google.com",
+    "linkRespectStoreLang": false
+  },
+  "cookies": {
+    "0": [
+      {
+        "name": "keep_alive",
+        "type": "http",
+        "domain": "gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "30 minute(s)",
+        "expires": 30,
+        "unit": "declMinutes",
+        "purpose": {
+          "ro": "Folosit în legătură cu localizarea cumpărătorului."
+        }
+      },
+      {
+        "name": "secure_customer_sig",
+        "type": "http",
+        "domain": "gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "1 year(s)",
+        "expires": 1,
+        "unit": "declYears",
+        "purpose": {
+          "ro": "Folosit în legătură cu autentificarea clientului."
+        }
+      },
+      {
+        "name": "localization",
+        "type": "http",
+        "domain": "gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "1 year(s)",
+        "expires": 1,
+        "unit": "declYears",
+        "purpose": {
+          "ro": "Localizarea magazinului Shopify"
+        }
+      },
+      {
+        "name": "_cmp_a",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "1 day(s)",
+        "expires": 1,
+        "unit": "declDays",
+        "purpose": {
+          "ro": "Folosit pentru gestionarea setărilor de confidențialitate ale clienților."
+        }
+      },
+      {
+        "name": "cart_currency",
+        "type": "http",
+        "domain": "gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "2 ",
+        "expires": 2,
+        "unit": "declSession",
+        "purpose": {
+          "ro": "Cookie-ul este necesar pentru funcția securizată de checkout și plată de pe site. Această funcție este oferită de shopify.com."
+        }
+      },
+      {
+        "name": "_tracking_consent",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "1 year(s)",
+        "expires": 1,
+        "unit": "declYears",
+        "purpose": {
+          "ro": "Preferințe de urmărire."
+        }
+      },
+      {
+        "name": "shopify_pay_redirect",
+        "type": "http",
+        "domain": "gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "1 hour(s)",
+        "expires": 1,
+        "unit": "declHours",
+        "purpose": {
+          "ro": "Cookie-ul este necesar pentru funcția securizată de checkout și plată de pe site. Această funcție este oferită de shopify.com."
+        }
+      }
+    ],
+    "1": [],
+    "2": [
+      {
+        "name": "_shopify_y",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "1 year(s)",
+        "expires": 1,
+        "unit": "declYears",
+        "purpose": {
+          "ro": "Analize Shopify."
+        }
+      },
+      {
+        "name": "_orig_referrer",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "2 ",
+        "expires": 2,
+        "unit": "declSession",
+        "purpose": {
+          "ro": "Urmărește paginile de destinație."
+        }
+      },
+      {
+        "name": "_shopify_s",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "30 minute(s)",
+        "expires": 30,
+        "unit": "declMinutes",
+        "purpose": {
+          "ro": "Analize Shopify."
+        }
+      },
+      {
+        "name": "_shopify_sa_t",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "30 minute(s)",
+        "expires": 30,
+        "unit": "declMinutes",
+        "purpose": {
+          "ro": "Analize Shopify legate de marketing și recomandări."
+        }
+      },
+      {
+        "name": "_shopify_sa_p",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "30 minute(s)",
+        "expires": 30,
+        "unit": "declMinutes",
+        "purpose": {
+          "ro": "Analize Shopify legate de marketing și recomandări."
+        }
+      },
+      {
+        "name": "_landing_page",
+        "type": "http",
+        "domain": ".gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "2 ",
+        "expires": 2,
+        "unit": "declSession",
+        "purpose": {
+          "ro": "Urmărește paginile de destinație."
+        }
+      }
+    ],
+    "4": [
+      {
+        "name": "wpm-domain-test",
+        "type": "http",
+        "domain": "com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": false,
+        "retention": "Session",
+        "expires": 1,
+        "unit": "declSeconds",
+        "purpose": {
+          "ro": "Folosit pentru a testa stocarea parametrilor despre produsele adăugate în coș sau moneda de plată"
+        }
+      },
+      {
+        "name": "wpm-domain-test",
+        "type": "http",
+        "domain": "gorilla-sports-ro.myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": true,
+        "retention": "Session",
+        "expires": 1,
+        "unit": "declSeconds",
+        "purpose": {
+          "ro": "Folosit pentru a testa stocarea parametrilor despre produsele adăugate în coș sau moneda de plată"
+        }
+      },
+      {
+        "name": "wpm-domain-test",
+        "type": "http",
+        "domain": "myshopify.com",
+        "path": "\/",
+        "provider": "Shopify",
+        "firstParty": false,
+        "retention": "Session",
+        "expires": 1,
+        "unit": "declSeconds",
+        "purpose": {
+          "ro": "Folosit pentru a testa stocarea parametrilor despre produsele adăugate în coș sau moneda de plată"
+        }
+      }
+    ],
+    "8": []
+  },
+  "blocker": {
+    "isActive": false,
+    "googleConsentMode": {
+      "id": "",
+      "analyticsId": "",
+      "adwordsId": "",
+      "isActive": true,
+      "adStorageCategory": 4,
+      "analyticsStorageCategory": 2,
+      "personalizationStorageCategory": 1,
+      "functionalityStorageCategory": 1,
+      "customEvent": false,
+      "securityStorageCategory": 0,
+      "redactData": true,
+      "urlPassthrough": false,
+      "dataLayerProperty": "dataLayer",
+      "waitForUpdate": 2000,
+      "useNativeChannel": true
+    },
+    "facebookPixel": {
+      "id": "",
+      "isActive": false,
+      "ldu": false
+    },
+    "microsoft": {},
+    "rakuten": {
+      "isActive": false,
+      "cmp": false,
+      "ccpa": false
+    },
+    "klaviyoIsActive": true,
+    "gpcIsActive": false,
+    "defaultBlocked": 7,
+    "patterns": {
+      "whiteList": [],
+      "blackList": {
+        "1": [],
+        "2": [],
+        "4": [],
+        "8": []
+      },
+      "iframesWhiteList": [],
+      "iframesBlackList": {
+        "1": [],
+        "2": [],
+        "4": [],
+        "8": []
+      },
+      "beaconsWhiteList": [],
+      "beaconsBlackList": {
+        "1": [],
+        "2": [],
+        "4": [],
+        "8": []
+      }
+    }
+  }
+}

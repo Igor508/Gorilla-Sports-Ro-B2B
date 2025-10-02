@@ -1,0 +1,300 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "form": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "title": "Contact",
+        "text": "<p>Va rugam completati toate campurile<\/p>",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    },
+    "slideshow_jQrUhg": {
+      "type": "slideshow",
+      "blocks": {
+        "image_FwbyMV": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/Gorilla-Tiers-2-v3tier-list-banner-1920x600_1.png",
+            "image_mobile": "shopify:\/\/shop_images\/Gorilla-Tiers-2-v3tier-list-banner-1280x1280-px_1.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_FwbyMV"
+      ],
+      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_nid8WA": {
+      "type": "rich-text",
+      "blocks": {
+        "text_dgzMeD": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h1><strong>Devino Partener Gorilla Sports<\/strong><\/h1>"
+          }
+        },
+        "text_hjxxfM": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Alatura-te programului nostru<strong> B2B<\/strong> si beneficiaza de<strong> oferte exclusive<\/strong> pentru afacerea ta! Ca partener Gorilla Sports, vei avea acces la preturi speciale si la cele mai bune echipamente de fitness.<\/p>"
+          }
+        },
+        "text_bH3iNL": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><br\/>Dacă faci achiziții frecvente sau în cantități mai mari, Gorilla B2B îți oferă avantaje clare:<br\/><br\/>✅ Reduceri în funcție de valoarea coșului – Cu cât comanzi mai mult, cu atât economisești<br\/>🚀 Asistență prioritară – Răspunsuri rapide și suport dedicat<br\/>🧠 Recomandări de produse personalizate – În funcție de nevoile afacerii tale<br\/>📰 Acces la un newsletter exclusiv B2B – Informații, tendințe și oferte<br\/>🔥 Acces prioritar la lichidări de stoc și promoții exclusive<br\/>📦 Prioritate la restocări – Primești produsele preferate imediat ce revin în stoc<br\/>🌟 Early access la produse noi – Fii mereu cu un pas înainte<br\/><br\/><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_dgzMeD",
+        "text_hjxxfM",
+        "text_bH3iNL"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "17516434036d809f26": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_f86d2a1_ffjKmp": {
+          "type": "ai_gen_block_f86d2a1",
+          "disabled": true,
+          "settings": {
+            "section_heading": "Beneficiile programului B2B",
+            "heading_size": 32,
+            "heading_color": "#000000",
+            "card_1_title": "",
+            "card_1_background": "#9f1a17",
+            "card_1_benefit_1": "Reduceri în funcție de valoarea coșului. Cu cât comanzi mai mult, cu atât economisești",
+            "card_1_benefit_2": "Asistență prioritară – Răspunsuri rapide și suport dedicat",
+            "card_1_benefit_3": "Recomandări de produse personalizate – În funcție de nevoile afacerii tale",
+            "card_1_benefit_4": "Early access la produse noi – Fii mereu cu un pas înainte",
+            "card_2_title": "",
+            "card_2_background": "#9f1a17",
+            "card_2_benefit_1": "Acces la un newsletter exclusiv B2B – Informații, tendințe și oferte",
+            "card_2_benefit_2": "Promoții exclusive",
+            "card_2_benefit_3": "Prioritate la restocări – Primești produsele preferate imediat ce revin în stoc, cu prioritate",
+            "card_2_benefit_4": "Acces prioritar la lichidări de stoc",
+            "card_title_size": 24,
+            "card_title_color": "#000000",
+            "benefit_text_size": 16,
+            "benefit_text_color": "#ffffff",
+            "benefit_icon_color": "#ffffff",
+            "border_radius": 12
+          },
+          "blocks": {}
+        },
+        "ai_gen_block_94d95bc_BN8KQL": {
+          "type": "ai_gen_block_94d95bc",
+          "settings": {
+            "heading": "Beneficiile programului B2B",
+            "heading_size": 36,
+            "heading_color": "#000000",
+            "section_bg_color": "#ffffff",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "border_radius": 8,
+            "card_title_size": 24,
+            "card_title_color": "#000000",
+            "benefit_text_size": 16,
+            "benefit_text_color": "#ffffff",
+            "benefit_icon_color": "#ffffff",
+            "card_1_title": "",
+            "card_1_bg_color": "#9f1a17",
+            "card_1_benefit_1": "Reduceri in functie de valoarea cosului. Cu cat comanzi mai mult, cu atat economisesti",
+            "card_1_benefit_2": "Asistenta prioritara – Răspunsuri rapide si suport dedicat",
+            "card_1_benefit_3": "Recomandari de produse personalizate – In functie de nevoile afacerii tale",
+            "card_1_benefit_4": "Early access la produse noi – Fii mereu cu un pas inainte",
+            "card_2_title": "",
+            "card_2_bg_color": "#9f1a17",
+            "card_2_benefit_1": "Acces la un newsletter exclusiv B2B – Informatii, tendinte si oferte",
+            "card_2_benefit_2": "Promotii exclusive",
+            "card_2_benefit_3": "Prioritate la restocari – Primesti produsele preferate imediat ce revin in stoc, cu prioritate",
+            "card_2_benefit_4": "Acces prioritar la lichidari de stoc"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_f86d2a1_ffjKmp",
+        "ai_gen_block_94d95bc_BN8KQL"
+      ],
+      "custom_css": [
+        ".ai-two-column-cards__heading-aag96wmx1wmr5mxmyvaigenblockf86d2a1ffjkmp {padding-top: 0px;}"
+      ],
+      "settings": {}
+    },
+    "rich_text_VYzA3h": {
+      "type": "rich-text",
+      "blocks": {
+        "text_XdBgwT": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h1>Devino Partener Gorilla Sports<\/h1>"
+          }
+        },
+        "text_zLeYbW": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Completează formularul de mai jos pentru a primi detalii despre discounturile comerciale disponibile pentru partenerii noștri.<\/p>"
+          }
+        },
+        "text_XtrNpW": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><br\/>Dacă faci achiziții frecvente sau în cantități mai mari, Gorilla B2B îți oferă avantaje clare:<br\/><br\/>✅ Reduceri în funcție de valoarea coșului – Cu cât comanzi mai mult, cu atât economisești<br\/>🚀 Asistență prioritară – Răspunsuri rapide și suport dedicat<br\/>🧠 Recomandări de produse personalizate – În funcție de nevoile afacerii tale<br\/>📰 Acces la un newsletter exclusiv B2B – Informații, tendințe și oferte<br\/>🔥 Acces prioritar la lichidări de stoc și promoții exclusive<br\/>📦 Prioritate la restocări – Primești produsele preferate imediat ce revin în stoc<br\/>🌟 Early access la produse noi – Fii mereu cu un pas înainte<br\/><br\/><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_XdBgwT",
+        "text_zLeYbW",
+        "text_XtrNpW"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "17126592943b038b7a": {
+      "type": "apps",
+      "blocks": {
+        "bss_b2b_solution_form_JH6zpp": {
+          "type": "shopify:\/\/apps\/bss-b2b-solution\/blocks\/form\/451233f2-9631-4c49-8b6f-057e4ebcde7f",
+          "settings": {
+            "form_id": "29087"
+          }
+        }
+      },
+      "block_order": [
+        "bss_b2b_solution_form_JH6zpp"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "rich_text_xCeLEB": {
+      "type": "rich-text",
+      "blocks": {
+        "text_adMrq9": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Ai deja cont? <a href=\"https:\/\/www.gorillasports.ro\/account\" title=\"https:\/\/www.gorillasports.ro\/account\">Conecteaza-te<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_adMrq9"
+      ],
+      "custom_css": [
+        "{margin-top: -40px;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_with_icons_Km3Biq": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_JcbiaP": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "Preturi mici garantate",
+            "text": "<p>Oferim echipamente de gimnastica de <strong>calitate profesionala<\/strong> la preturi incredibil de mici.<\/p>"
+          }
+        },
+        "text_block_EKezpB": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Transport rapid",
+            "text": "<p>Aproximativ<strong> 24-48H<\/strong> .Livram coletele rapid si in siguranta in toata tara prin Fan Curier.<\/p>"
+          }
+        },
+        "text_block_YYXg3G": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "1 an garantie",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o <strong>garantie de 1 an <\/strong>a producatorului.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_JcbiaP",
+        "text_block_EKezpB",
+        "text_block_YYXg3G"
+      ],
+      "custom_css": [
+        ".text-with-icons__title {font-weight: bold;}"
+      ],
+      "settings": {
+        "title": "De ce Gorilla Sports?",
+        "align_text": "center",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#9f1a17",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "form",
+    "slideshow_jQrUhg",
+    "rich_text_nid8WA",
+    "17516434036d809f26",
+    "rich_text_VYzA3h",
+    "17126592943b038b7a",
+    "rich_text_xCeLEB",
+    "text_with_icons_Km3Biq"
+  ]
+}

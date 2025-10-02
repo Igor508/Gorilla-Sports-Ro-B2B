@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "17242307652b392101": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Descoperă gama noastră de suporturi pentru discuri de forță și alege un produs ce îți permite să organizezi eficient greutățile cu care lucrezi. Avem modele variate, cu funcții și dimensiuni adaptate oricărui tip de spațiu, la prețuri cât se poate de atractive. Indiferent de nevoi sau preferințe, la Gorilla Sports găsești ceea ce cauți!<\/p><p>Materialele din care sunt realizate aceste echipamente pentru depozitare, simplitatea cu care se instalează și costurile minime pentru o întreținere optimă te conving rapid de utilitatea lor. Pentru sala de forță pe care o administrezi, sau pentru spațiul de exerciții din casă, un suport de discuri este mereu binevenit!<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Ce beneficii asigură un suport de discuri fitness?"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Cel mai bun suport de <a href=\"https:\/\/www.gorillasports.ro\/collections\/discuri\"><span style=\"text-decoration:underline\">discuri pentru gantere<\/span><\/a> generează o serie de beneficii cu impact asupra nivelurilor de confort și performanță. Utilizarea unui astfel de echipament contribuie la organizarea mai eficientă a spațiului în sala de fitness. Discurile pot fi astfel așezate într-un mod organizat, fără a ocupa prea mult loc. <\/p><p>De asemenea, prin menținerea lor într-un spațiu special conceput pentru depozitare, riscul de accidentare se reduce semnificativ. Mai mult decât, un suport de discuri ajută la protejarea echipamentului de fitness. Lăsate direct pe sol, discurile utilizate în exerciții de forță se pot deteriora cu o viteză mult mai mare. <\/p><p>Printr-un acces facil la discurile menținute pe un astfel de suport, nu mai este nevoie să te apleci pentru a le ridica de pe sol. În acest mod, se poate îmbunătăți fluxul antrenamentului, iar riscul de accidentare la nivelul zonei lombare se poate reduce considerabil.<\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi un suport pentru discuri cu greutăți?"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>La fel ca orice alt suport pentru <a href=\"https:\/\/www.gorillasports.ro\/collections\/gantere-si-greutati\"><span style=\"text-decoration:underline\">gantere și greutăți<\/span><\/a>, cel de discuri asigură o mulțime de beneficii pe termen scurt, mediu și lung, dacă este ales corect. În alegerea pe care o realizezi, ține cont de nevoile personale - nivelul tău de pregătire, intensitatea cu care te antrenezi și greutatea maximă pe care o poți ridica.<\/p><p>De asemenea, este esențial să ții cont de spațiul disponibil. Un suport de discuri fitness prea mare va bloca întreaga zonă de antrenamente, în timp ce un echipament de dimensiuni prea mici nu ar oferi necesarul de spațiu de care ai nevoie, pentru depozitarea în siguranță a greutăților. <br\/><br\/>Cele mai bune suporturi de discuri pentru forță sunt fabricate din oțel sau alte aliaje metalice, cu suporturi pentru bază antiderapante, ce permit stabilitate și o rezistență optimă, sub greutatea cumulată. Așadar, ține cont de toate aceste sfaturi și alege cel mai bun produs disponibil acum în oferta noastră! <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242307652b392101",
+    "collection-header",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

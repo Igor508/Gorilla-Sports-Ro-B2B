@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "172423060064535bc8": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1755085630d27c8177": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_DxhCDG": {
+      "type": "rich-text",
+      "blocks": {
+        "text_8JgJxK": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Cele mai bune echipamente cardio oferă beneficii variate. Comandă-le online pe toate din același loc și regândește modul în care faci antrenamente. Alături de exercițiile pentru forță, sesiunile de mișcare cardio îți permit să te simți mai bine în pielea ta și sunt foarte importante pentru sănătate. În plus, pot fi adaptate în funcție de condiția ta fizica.<\/p><p>Intri rapid în formă cu o bandă pentru alergare sau cu un aparat de vâslit, pe care le poți comanda online din oferta Gorilla Sports. Tehnologiile uimitoare ale acestor echipamente asigură un control total asupra tipului de antrenament, raportat la obiectivele setate și starea ta de sănătate. Află mai multe despre aceste produse!<\/p>"
+          }
+        },
+        "heading_XcNnNm": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile exercițiilor cardio"
+          }
+        },
+        "text_btPXir": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Exercițiile cardio sunt esențiale pentru menținerea unei sănătăți optime a corpului și a minții. Înainte de toate, impactul acestor sesiuni de mișcare asupra sănătății fizice este imens. Îți permit să construiești programe de antrenament pentru îmbunătățirea funcțiilor cardiovasculare, creșterea capacității pulmonare și gestionarea greutății corporale.<\/p><p>De asemenea, sunt extrem de benefice pentru tonusul psihic. O serie de 30-45 de minute de mișcare pe banda de alergaredeclanșează eliberarea endorfinelor, neurotransmițători cu rol esențial în reducerea nivelurilor de stres. În plus, menținerea unui program regulat de exerciții cardio poate îmbunătăți calitatea somnului.<\/p><p>Lista variată de opțiuni îți permite să construiești sesiuni de mișcare cardio pe cât de practice, pe atât de interesante. Niciodată nu te plictisești, atunci când realizezi acest tip de mișcare, indoor sau outdoor. Dacă utilizezi echipamente cardio cu display electronic, setările din consolă îți permit acces la programe și moduri de lucru cât se poate de variate.<\/p>"
+          }
+        },
+        "heading_KerxVX": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi echipamentele de antrenamente cardio?"
+          }
+        },
+        "text_qGDeBV": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Alegerea echipamentelor de antrenament cardio poate reprezenta o adevărată provocare, în special, dacă ești la începutul călătoriei tale în lumea fitnessului. Mai întâi de toate, este important să identifici nivelul condiției tale fizice, precum și limitările organismului, asociate unor factori precum vârsta, sexul sau istoricul tău medical.<\/p><p>Dacă te antrenezi acasă, spațiul dedicat amenajării unei săli cu echipamente cardio este un alt criteriu de alegere important. Ergometrul, bicicleta de fitness sau un aparat de vâslit sunt echipamente voluminoase, ce necesita o suprafață adaptată la dimensiunile lor, astfel încât să te poți antrena fără probleme într-un spațiu aerisit.<\/p><p>Click pe produsele de care ești interesat și află mai multe informații utile pentru alegerea ta. Raportează dimensiunile acestora la caracteristicile spațiului de acasă și vezi ce modele sunt potrivite pentru tine. Dacă bugetul este un alt factor esențial, sortează echipamentele cardio în funcție de preț și găsești mai repede ceea ce cauți.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_8JgJxK",
+        "heading_XcNnNm",
+        "text_btPXir",
+        "heading_KerxVX",
+        "text_qGDeBV"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "172423060064535bc8",
+    "collection-header",
+    "1755085630d27c8177",
+    "main-collection",
+    "rich_text_DxhCDG"
+  ]
+}

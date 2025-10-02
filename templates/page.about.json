@@ -1,0 +1,206 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Despre noi"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Gorilla Sports<\/strong> a fost înființată în 2005 cu un scop simplu: să ofere echipamente de gimnastică de calitate profesională la prețuri pe care oricine și le poate permite. Înainte să apară Gorilla, dacă ați fi căutat echipament pentru a vă pregăti sala de sport de acasă, ar fi trebuit să alegeți între echipamentele de ultimă generație, cu preturi pe masura , sau kitul ieftin și cu o calitate slabă a construcției . Dar, datorită configurării noastre unice, putem combina calitatea echipamentelor profesionale, cu <strong>prețurile<\/strong> pe care v-ați aștepta să le găsiți la un magazin cu reduceri.<\/p><p>Nu furnizăm produsele noastre către alte site-uri web sau comercianți cu amănuntul - toate produsele Gorilla Sports sunt vândute direct de noi către dvs., clienții noștri. Eliminând intermediarul, facem economii substanțiale și putem să vă transmitem aceste economii direct.<\/p><p> Satisfacția clienților, calitatea și sustenabilitatea au fost obiectivul nostru de la înființarea companiei. Cu acest obiectiv ambițios în combinație cu produsele noastre performante, cucerim sectorul internațional de fitness la domiciliu.<\/p><p> GORILLA SPORTS este reprezentat ca un brand sportiv online în <strong>22 de țări<\/strong> și oferă o gamă largă de produse la nivel Mondial . <\/p>"
+          }
+        },
+        "text_JKK4zV": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Deveniți partener Gorilla Sports<\/strong><\/p><p>Dacă conduceți o sală de gimnastică, un centru de fitness, o afacere de antrenament personal sau orice altă afacere cu clienți interesați de echipamente de fitness, de ce să nu luați legătura pentru a afla cum vă putem ajuta. Indiferent dacă aveți nevoie să vă echipați studioul sau să furnizați un kit clienților dvs., contactați-ne la +40 726 323 998 sau <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> pentru a discuta comisioanele noastre de vânzări și schemele de reduceri comerciale.<\/p><p><strong>De ce să cumpărați de la Gorilla Sports?<\/strong><\/p><p>Prețuri mici garantate<\/p><p>Datorită prezenței noastre internaționale și a modelului nostru de afaceri direct către public, putem oferi echipamente de gimnastică de calitate profesională la prețuri incredibil de mici. În cazul puțin probabil că veți găsi un produs competitiv de calitate comparabilă la un preț mai mic decât al nostru în altă parte pe internet, vom egala acel preț.<\/p><p>Transport Rapid – Aproximativ 24-48H<\/p>"
+          }
+        },
+        "text_DbiALh": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>2 ani garanție<\/strong><\/p><p>Toate produsele Gorilla Sports sunt acoperite de o garanție de 2 ani a producătorului. În cazul puțin probabil în care un articol pe care l-ați cumpărat de la noi are o problema în termen de 2 ani de la data cumpărării, pur și simplu contactați-ne pe <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> spunandu-ne numărul dvs. de confirmare a comenzii și vom organiza o reparație sau înlocuire.<\/p><p><strong>Securitate<\/strong><\/p><p>Puteți face cumpărături la www.gorillasports.ro cu o liniște absolută. Paginile noastre de plată sunt complet sigure dacă alegeți să plătiți cu contul dvs. PayPal, puteți fi siguri că securitatea datelor dvs. de plată este prioritatea noastră principală.<\/p><p><strong>Confidențialitate<\/strong><\/p><p>Nu împărtășim niciodată informațiile dvs. personale cu alte companii, astfel încât să puteți avea încredere că confidențialitatea dvs. va fi protejată atunci când faceți cumpărături cu Gorilla Sports. Pentru mai multe detalii despre politica noastră de confidențialitate.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_JKK4zV",
+        "text_DbiALh"
+      ],
+      "disabled": true,
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_and_image_9BKqpc": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/A7304480.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "text": "<p><strong>Gorilla Sports<\/strong> a fost înființată în 2005 cu un scop simplu: să ofere echipamente de gimnastică de calitate profesională la prețuri pe care oricine și le poate permite. Înainte să apară Gorilla, dacă ați fi căutat echipament pentru a vă pregăti sala de sport de acasă, ar fi trebuit să alegeți între echipamentele de ultimă generație, cu preturi pe masura , sau kitul ieftin și cu o calitate slabă a construcției . Dar, datorită configurării noastre unice, putem combina calitatea echipamentelor profesionale, cu <strong>prețurile<\/strong> pe care v-ați aștepta să le găsiți la un magazin cu reduceri.<\/p><p>Nu furnizăm produsele noastre către alte site-uri web sau comercianți cu amănuntul - toate produsele Gorilla Sports sunt vândute direct de noi către dvs., clienții noștri. Eliminând intermediarul, facem economii substanțiale și putem să vă transmitem aceste economii direct.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_7AdH6X": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/A7304391.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "text": "<p>Satisfacția clienților, calitatea și sustenabilitatea au fost obiectivul nostru de la înființarea companiei. Cu acest obiectiv ambițios în combinație cu produsele noastre performante, cucerim sectorul internațional de fitness la domiciliu.<\/p><p>GORILLA SPORTS este reprezentat ca un brand sportiv online în <strong>22 de țări<\/strong> și oferă o gamă largă de produse la nivel Mondial . <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_6axJNY": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/A7304475.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Deveniți partener Gorilla Sports",
+        "text": "<p>Dacă conduceți o sală de gimnastică, un centru de fitness, o afacere de antrenament personal sau orice altă afacere cu clienți interesați de echipamente de fitness, de ce să nu luați legătura pentru a afla cum vă putem ajuta. Indiferent dacă aveți nevoie să vă echipați studioul sau să furnizați un kit clienților dvs., contactați-ne la +40 726 323 998 sau <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> pentru a discuta comisioanele noastre de vânzări și schemele de reduceri comerciale.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_with_icons_qT7eAE": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_HJmY64": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "Prețuri mici garantate",
+            "text": "<p>Datorită prezenței noastre internaționale și a modelului nostru de afaceri direct către public, putem oferi echipamente de gimnastică de calitate profesională la prețuri incredibil de mici. <\/p>"
+          }
+        },
+        "text_block_G67nwQ": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Transport Rapid",
+            "text": "<p>Aproximativ 24-48H<\/p><p>Livram coletele rapid și în siguranță în toată țara prin DPD.<\/p>"
+          }
+        },
+        "text_block_Phj9B9": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "2 ani garanție",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o garanție de 2 ani a producătorului. În cazul puțin probabil în care un articol pe care l-ați cumpărat de la noi are o problema în termen de 2 ani de la data cumpărării, pur și simplu contactați-ne pe <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> spunandu-ne numărul dvs. de confirmare a comenzii și vom organiza o reparație sau înlocuire.<\/p>"
+          }
+        },
+        "text_block_yJFXEH": {
+          "type": "text_block",
+          "settings": {
+            "icon": "wallet",
+            "title": "Securitate",
+            "text": "<p>Puteți face cumpărături la www.gorillasports.ro cu o liniște absolută. Paginile noastre de plată sunt complet sigure, puteți fi siguri că securitatea datelor dvs. de plată este prioritatea noastră principală.<\/p>"
+          }
+        },
+        "text_block_XYUrWm": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "Confidențialitate",
+            "text": "<p>Nu împărtășim niciodată informațiile dvs. personale cu alte companii, astfel încât să puteți avea încredere că confidențialitatea dvs. va fi protejată atunci când faceți cumpărături cu Gorilla Sports. Pentru mai multe detalii despre politica noastră de confidențialitate.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_HJmY64",
+        "text_block_G67nwQ",
+        "text_block_Phj9B9",
+        "text_block_yJFXEH",
+        "text_block_XYUrWm"
+      ],
+      "settings": {
+        "title": "De ce să cumpărați de la Gorilla Sports?",
+        "align_text": "center",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#000000",
+        "button_label": "CUMPARA ACUM",
+        "button_link": "shopify:\/\/collections",
+        "divider": false
+      }
+    },
+    "advanced_content_X4X4Px": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_KfPamj": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script type=\"application\/ld+json\">\n{\n\"@context\": \"https:\/\/schema.org\",\n\"@type\": \"Organization\",\n\"name\": \"Gorilla Sports Romania\", \"url\": \"https:\/\/www.gorillasports.ro\/\", \"logo\": \"https:\/\/www.gorillasports.ro\/cdn\/shop\/files\/gorilla_logo.svg?v=1707822862&width=400\",\n\"contactPoint\": {\n\"@type\": \"ContactPoint\",\n\"telephone\": \" +40726323998\",\n\"contactType\": \"Customer Service\"\n}\n}\n<\/script>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_KfPamj"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text",
+    "text_and_image_9BKqpc",
+    "text_and_image_7AdH6X",
+    "text_and_image_6axJNY",
+    "text_with_icons_qT7eAE",
+    "advanced_content_X4X4Px"
+  ]
+}

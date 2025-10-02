@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "1724230463ac558c12": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "175508508138be6217": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Pe banca de fitness poți realiza o mulțime de exerciții pentru dezvoltarea și tonifierea musculaturii corpului. De aceea, se numără printre cele mai apreciate aparate dintr-o sală de antrenamente. Însă poți achiziționa de la noi și o astfel de soluție pentru acasă, dacă spațiul îți permite sau dacă ai în plan diversificarea listei tale de exerciții. <br\/><\/p><p>Explorează întreaga noastră ofertă și adaugă apoi în coșul de cumpărături o bancă fitness multifuncțională sau un produs cu o suprafață de contact fixă, pentru a-ți atinge cu simplitate obiectivele de fitness. Indiferent de nevoi sau preferințe, la Gorilla Sports găsești de fiecare dată lucrurile pe care le cauți, la prețuri așa cum îți dorești!<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile oferite de banca de exerciții"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Banca fitness este un aparat de forță versatil, utilizat de sportivi aflați la toate nivelurile de performanță. Pentru umeri, spate, brațe, picioare și chiar abdomen, această soluție oferă cadrul ideal pentru a fi productiv în timpul antrenamentelor. Poate fi utilizată individual sau în combinație cu alte echipamente, pentru a diversifica spectrul de exerciții.<br\/><\/p><p>Dacă ai de gând să lucrezi acasă, alegerea corectă a unei bănci fitness poate rezolva problema spațiului redus. Un produs cu design ergonomic, bazat pe caracterul pliabil al diferitelor sale elemente structurale, este fix ceea cauți. Din punct de vedere al confortului punctează la fel de bine, datorită materialelor calitative din care este realizată. <br\/><\/p><p>O bancă de fitness are o greutate relativ redusă și un design compact, spre deosebire de alte <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\" title=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\">aparate de forță<\/a>. În cazul unei amenajări a unui spațiu de exerciții fitness acasă, aceste beneficii sunt deosebit de importante. Muți cum vrei acest produs, din mansardă în living sau din dormitor pe verandă, fără a avea nevoie de ajutorul altcuiva. <\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cea mai bună bancă de fitness? "
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Vezi ofertele noastre și alege cea mai bună bancă de forță pentru nevoile și preferențele tale! Un produs cu structură fixă este ideal pentru exerciții de bază, precum flotările, ramatul cu gantere sau abdomenele. În schimb, o bancă reglabila fitness, cu spătar și scaun ajustabile, permite realizarea seriilor de repetări din înclinat și declinat.<\/p><p><br\/>Citește cu atenție informațiile disponibile în paginile de produs, pentru a alege o bancă fitness ce suportă atât greutatea corporală a celor care utilizează acest echipament, cât și greutățile cu care lucrează. O bancă robustă are o structură din oțel stabil. Stabilitatea este esențială în cazul antrenamentelor cu greutăți acasă, fără asistența unui coleg.<\/p><p><br\/>Măsoară spațiul unde intenționezi să amplasezi banca de exerciții și alege un model care se potrivește în acea zonă, ținând cont și de nevoia de a te mișca liber în jurul acesteia. Dacă spațiul nu reprezinta o problemă, poți comanda online din oferta Gorilla Sports o <a href=\"https:\/\/www.gorillasports.ro\/collections\/statii-de-forta\" title=\"https:\/\/www.gorillasports.ro\/collections\/statii-de-forta\">stație de forță<\/a>, echipament ce include atât banca fitness, cât și alte elemente de lucru. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230463ac558c12",
+    "collection-header",
+    "175508508138be6217",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

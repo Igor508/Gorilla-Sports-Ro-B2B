@@ -1,0 +1,105 @@
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "slideshow_LLNwh9": {
+      "type": "slideshow",
+      "blocks": {
+        "image_WRGkCN": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "CYBER\nWEEK",
+            "title_size": 100,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-right",
+            "image": "shopify:\/\/shop_images\/Untitled_design_13.png",
+            "image_mobile": "shopify:\/\/shop_images\/Untitled_600_x_600_px_3.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_WRGkCN"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "scrolling_text_rktm97": {
+      "type": "scrolling-text",
+      "settings": {
+        "text": "🦍  PANA LA 72% OFF 🦍 ",
+        "link": "",
+        "text_size": 28,
+        "text_spacing": true,
+        "direction": "left",
+        "speed": 300
+      }
+    },
+    "17242302581a6b32f9": {
+      "type": "apps",
+      "settings": {
+        "full_width": true,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "disabled": true,
+          "settings": {}
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": false,
+            "per_row": 5,
+            "rows_per_page": 5,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "slideshow_LLNwh9",
+    "scrolling_text_rktm97",
+    "17242302581a6b32f9",
+    "main-collection"
+  ]
+}

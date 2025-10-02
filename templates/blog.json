@@ -1,0 +1,77 @@
+{
+  "sections": {
+    "main": {
+      "type": "blog-template",
+      "settings": {
+        "blog_show_tag_filter": false,
+        "blog_show_rss": false,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "blog_show_excerpt": true,
+        "blog_image_size": "natural"
+      }
+    },
+    "blog_posts_JprcyC": {
+      "type": "blog-posts",
+      "disabled": true,
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "",
+        "title": "Echipamente si accesorii fitness",
+        "blog": "echipamente-si-accesorii-fitness",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    },
+    "blog_posts_Hpgnj4": {
+      "type": "blog-posts",
+      "disabled": true,
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "",
+        "title": "Antrenamente si exercitii fizice",
+        "blog": "antrenamente-si-exercitii-fizice",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    },
+    "blog_posts_HCFwmj": {
+      "type": "blog-posts",
+      "disabled": true,
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "",
+        "title": "Ghiduri si inspiratie pentru fitness",
+        "blog": "ghiduri-si-inspiratie-pentru-fitness",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "blog_posts_JprcyC",
+    "blog_posts_Hpgnj4",
+    "blog_posts_HCFwmj"
+  ]
+}

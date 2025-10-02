@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "17242307870794866b": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "175508728081d6bd8f": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Suportul pentru haltere este un element esențial pentru cei care lucrează cu astfel de greutăți, în sala de fitness sau în spațiu de antrenament personal. Structura sa este special concepută să ofere stabilitate optimă și un nivel de siguranță foarte ridicat. Dacă vrei să achiziționezi unul sau mai multe suporturi pentru haltere, ești în locul potrivit! <br\/><\/p><p>În oferta noastră includem modele variate pentru nevoi ce pot să difere de la un sportiv la altul. În funcție de nivelul experienței tale, înălțime, buget sau spațiul disponibil în spațiul pentru antrenamente, alegi echipamentul ideal și te bucuri apoi de beneficiile oferite. Află mai multe despre acest tip de suport, pentru a ști ce trebuie să comanzi!<br\/><\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "De ce să utilizezi un suport de halteră?"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Un suport de halteră oferă o suprafață stabilă pentru a depozita și ridica greutățile, reducând astfel riscul de accidentare. La fel ca alte <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\" title=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\">aparate de forță<\/a> cu același rol, precum suportul de gantere sau cel pentru discuri, suportul pentru haltere îți permite să ordonezi mult mai bine greutățile cu care lucrezi, pentru economii de spațiu importante. <br\/><\/p><p>Utilitatea unui suport pentru halteră se observă cel mai bine atunci când faci îndreptări românești sau alte exerciții cu ajutorul acestor greutăți. Structura sa cu dispunere pe verticală îți permite să nu mai pierzi timp așezând și ridicând greutățile de pe podea. Astfel, te poți concentra pe antrenamentul propriu-zis, maximizând eficiența exercițiilor.<br\/><\/p><p>Acest echipament pentru depozitarea unei haltere este disponibil într-o varietate de dimensiuni, astfel încât le poți găsi pe cele care se potrivesc cel mai bine în spațiul tău de sport. Este construit din materiale rezistente care pot suporta greutăți mari, asigurând o utilizare de lungă durată, indiferent de tipul antrenamentului realizat.<br\/><\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi un suport pentru halteră?"
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Dacă nu dispui de suficient spațiu în zona de antrenamente de acasă, poți alege un suport de halteră compact, dar cu o structură ce oferă un nivel optim al stabilității. Indiferent de suprafața amenajată, asigura-te că echipamentul este perfect adaptabil la dinamica antrenamentelor de forță pe care le integrezi în programul săptămânal. <br\/><\/p><p>Ca alternativă, ai putea alege un <a href=\"https:\/\/www.gorillasports.ro\/collections\/power-racks\" title=\"https:\/\/www.gorillasports.ro\/collections\/power-racks\">power rack<\/a>, atunci când dispui de mai mult loc, echipament versatil pentru exerciții de forță, ce îți permite să montezi și o bancă lângă suportul pentru halteră. Dacă te limitezi, însă, doar la un suport, asigură-te că materialul din care este realizat rezistă fără probleme sub forța greutăților cu care obișnuiești să lucrezi. <br\/><\/p><p>Echipamentul de care ești interesat este prevăzut cu suporturi de discuri? Acestea trebuie să fie suficient de mari, pentru a putea depozita unul sau mai multe greutăți, fără a exista riscul de a cădea pe suprafața solului. Ține cont de aceste informații și comandă acum aparatul suportul ideal pentru antrenamentele tale cu haltere!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242307870794866b",
+    "collection-header",
+    "175508728081d6bd8f",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

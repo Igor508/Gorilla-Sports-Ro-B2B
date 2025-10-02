@@ -1,0 +1,127 @@
+{
+  "sections": {
+    "form": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "title": "Contact",
+        "text": "<p>Va rugam completati toate campurile<\/p>",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    },
+    "background_image_text_8XBGEV": {
+      "type": "background-image-text",
+      "disabled": true,
+      "settings": {
+        "subtitle": "",
+        "title": "Devino partener Gorilla Sports",
+        "text": "<p>Completeaza formularul de mai jos pentru detalii despre comisioanele noastre de vanzari si schemele de reduceri comerciale<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/1.TRYM_Hauptseite_Raum-5-2.jpg",
+        "layout": "left",
+        "height": 550,
+        "framed": false,
+        "parallax": false,
+        "parallax_direction": "top",
+        "lazyload_images": true
+      }
+    },
+    "rich_text_nid8WA": {
+      "type": "rich-text",
+      "blocks": {
+        "text_dgzMeD": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h1>Devino Partener Gorilla Sports<\/h1>"
+          }
+        },
+        "text_hjxxfM": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Completeaza formularul de mai jos pentru detalii despre discounturile noastre de vanzari si schemele de reduceri comerciale.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_dgzMeD",
+        "text_hjxxfM"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [
+        ".section-header__title {display: none;}"
+      ],
+      "settings": {}
+    },
+    "17126592943b038b7a": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "text_with_icons_Km3Biq": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_JcbiaP": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "Preturi mici garantate",
+            "text": "<p>Datorita prezentei noastre internationale si a modelului nostru de afaceri direct catre public, putem oferi echipamente de gimnastica de calitate profesionala la preturi incredibil de mici<\/p>"
+          }
+        },
+        "text_block_EKezpB": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Transport rapid",
+            "text": "<p>Aproximativ 24-48H<\/p><p>Livram coletele rapid si in siguranta in toata tara prin DPD<\/p>"
+          }
+        },
+        "text_block_YYXg3G": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "2 ani garantie",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o garantie de 2 ani a producatorului<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_JcbiaP",
+        "text_block_EKezpB",
+        "text_block_YYXg3G"
+      ],
+      "settings": {
+        "title": "De ce Gorilla Sports?",
+        "align_text": "center",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#000000",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "form",
+    "background_image_text_8XBGEV",
+    "rich_text_nid8WA",
+    "main",
+    "17126592943b038b7a",
+    "text_with_icons_Km3Biq"
+  ]
+}

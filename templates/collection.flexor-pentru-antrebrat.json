@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "1724230632e5d50f94": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Alege un flexor pentru antebraț și organizează mai eficient rutina de antrenamente. Incluzi în programul tău săptămânal și exercițiile pentru această grupă musculară, astfel încât să te bucuri de o dezvoltare armonioasă a corpului. Este simplu de utilizat și implică în efort o zonă a corpului mai puțin solicitată.<\/p><p>Dacă te antrenezi acasă, un flexor de antebraț profesional este o soluție de care ai nevoie, datorită designului său ergonomic, adaptat unui spațiu relativ redus. Vezi ce alte beneficii mai oferă acest aparat de forță, dar și care sunt cele mai importante criterii la care să te raportezi, în această sesiune de cumpărături online!<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile utilizării unui flexor pentru antebraț"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Comandă online din oferta Gorilla Sports un flexor de antebraț reglabil, alături de alte<strong> <\/strong><a href=\"https:\/\/www.gorillasports.ro\/collections\/flexor-pentru-antrebrat\"><span style=\"text-decoration:underline\"><strong>aparate de forță<\/strong><\/span><\/a><strong> <\/strong>pentru brațe puternice. Găsești la noi cele mai bune opțiuni, la un raport calitate-preț pe care n-ai cum să-l ignori. Știi cât de multe beneficii oferă acest echipament simplu de utilizat? Iată doar câteva dintre acestea!<\/p><p>În primul rand, te ajută să-ți îmbunătățești forța de prindere, pentru că solicită izolat musculatura implicată în prinderea obiectelor. Ca o consecință a acestui beneficiu, poate crește si nivelul de performanță în sporturi ce necesită o priză fermă pe alte corpuri, precum tenisul, canotajul sau alpinismul.<br\/><br\/>Creșterea rezistenței antebrațului este un alt beneficiu major al utilizării acestui aparat. De exemplu, seriile de repetări cu un flexor de antebraț 100 kg pot avea un impact pozitiv asupra randamentului pe care îl ai, în cazul altor sporturi de rezistență. În plus, flexorul contribuie la îmbunătățirea flexibilității acestui mușchi. <\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum să alegi cel mai bun flexor pentru antebraț?"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Flexorul trebuie realizat dintr-un material durabil, pentru a rezista la o utilizare intensă. Rezistența acestui aparat de forță trebuie să fie suficient de mare, pentru a garanta un antrenament eficient, însă adaptată condiției tale fizice. Dacă valoarea acestui parametru este mult prea ridicată, va fi dificil de utilizat.<\/p><p>Află mai multe informații despre forma și dimensiunile sale, dacă dispui de un spațiu redus în casă pentru antrenamente. Alege un produs cu design ergonomic și vezi apoi ce alte soluții găsești pe site, pentru echiparea unei mini săli de forță. <a href=\"https:\/\/www.gorillasports.ro\/collections\/bare-de-tractiuni\"><span style=\"text-decoration:underline\"><strong>Bara de tracțiuni<\/strong><\/span><\/a> sau ganterele sunt doar două recomandări de la Gorilla Sports.<br\/><br\/>În funcție de condiția fizică sau starea ta de sănătate, ai putea avea nevoie de un flexor pentru antebraț cu anumite funcții. Dacă ești sportiv de performanță, alege un flexor cu o rezistență ridicată. Dacă te recuperezi după o accidentare, comandă online de la noi un produs cu dimensiuni reduse și o rezistență redusă mică.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230632e5d50f94",
+    "collection-header",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

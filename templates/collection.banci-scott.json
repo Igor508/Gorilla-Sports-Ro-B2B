@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "1724230483808c09b3": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Comandă online o bancă Scott din oferta noastră și îmbunătățește-ți programul de antrenamente pentru brațe. Acest aparat de forță are o structură specială, ce permite o izolare optimă a mușchilor biceps. Structura sa include o suprafață de suport, pe care flexezi și extinzi brațele la 45<em>°<\/em> față de sol, o bancă și un suport pentru greutate. <\/p><p>Există mai multe tipuri de bancă Scott - cele cu suport separat pentru bara Z cu greutăți și cele cu bara pentru brațe atașată. Primul model de bancă Scott impune un efort considerabil în timpul seriilor de repetări, fiind mult mai recomandat pentru sportivii cu experiență. Modelul cu greutate atașată structurii aparatului este unul mult mai sigur.<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile antrenamentului la banca Scott "
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Acest tip de echipament completează lista acelor <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\"><strong>aparate de forță<\/strong><\/a> concentrate exclusiv asupra musculaturii brațelor. Dinamica este gândită astfel încât să izoleze și să solicite intens mușchii biceps, în timpul seriilor de repetări. Spre deosebire de alte aparate, banca de biceps Scott nu oferă posibilitatea de a testa exerciții variate cu ajutorul său.<\/p><p>Exercițiile de izolare, precum cele efectuate pe o bancă Scott, pot duce la o creștere semnificativă a masei musculare și a forței. Pentru a obține astfel de rezultate, este important să integrezi acest exercițiu de forță în rutina săptămânală a<br\/>programului tău de antrenamente și să execuți în mod corect fiecare repetare, cu greutățile adecvate. <br\/><br\/><br\/><br\/>Datorită structurii specifice băncii, spatele este menținut drept, în timp ce pieptul stă perfect lipit de suprafața pentru suportul brațelor. Astfel, exercițiile pentru biceps realizate la banca Scott ajută la obținerea unei<br\/>posturi corecte. Aceasta este foarte importantă atât în cadrul altor exerciții de forță, cât și în cazul diferitelor activități de după sală. <\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cea mai bună banca Scott de biceps?"
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>La fel ca multe alte <a href=\"https:\/\/www.gorillasports.ro\/collections\/banci\"><strong>bănci pentru exerciții<\/strong><\/a> din ofertă, banca Scott permite ajustări ale dimensiunilor și traiectoriei în formă de semicerc, de-a lungul căreia urcă și coboară brațele tale. De aceea, este important să citești cu atenție informațiile din pagina produsului de care ești interesat, pentru a afla mai multe despre funcțiile sale ajustabile.<\/p><p>Analizează cu atenție calitatea materialelor din care este realizată banca. Un produs de top trebuie să fie construit din materiale durabile și rezistente, precum oțelul sau pielea sintetică. Acestea pot susține o greutate mare și pot rezista la uzură pe termen lung. Astfel, ai garanția că ai realizat o investiție inspirată pentru<br\/>sala ta de antrenamente.<\/p><p>Stabilitatea băncii Scott este un alt criteriu important de care trebuie să ții cont. Un echipament stabil previne accidentările și asigură un antrenament eficient. Este important să te asiguri că banca are picioare antiderapante, este perfect echilibrată și poate susține greutăți mari, fără a se mișca sau a se înclina în timpul seriilor de repetări efectuate. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230483808c09b3",
+    "collection-header",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "1724230522d5324435": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1755084604fc90b184": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections_LXRkFp": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 4
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections_LXRkFp",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Pentru antrenamente de forță intensive, vezi gama noastră actualizată de bare pentru gantere sau haltere. Poți comanda online de la noi principalele tipuri de bară pentru discuri, alături de elementele pentru fixarea sigură a greutăților adăugate, astfel încât să lucrezi acasă brațe, umeri, spate și alte grupe de mușchi. <\/p><p>Aceste elemente esențiale pentru antrenamente de forță au un caracter ergonomic, fiind simplu de depozitat pe verticală, după terminarea sesiunii de mișcare, pentru a economisi spațiu. În plus, sunt realizate din materiale ce susțin greutatea totală a discurilor și au o textură aderentă, pentru un risc redus de alunecare.<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Tipuri diferite de bare pentru exerciții de forță "
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Găsești la Gorilla Sports cele mai bune echipamente pentru antrenamente de forță, cu care îți poți amenaja un spațiu chiar acasă. Dacă vrei să lucrezi cu greutăți individuale, cele mai bune bare pentru exerciții îți permit să faci progrese semnificative, adăugând cu timpul pe același suport <a href=\"https:\/\/www.gorillasports.ro\/collections\/discuri\"><span style=\"text-decoration:underline\"><strong>discuri<\/strong><\/span><\/a> din ce în ce mai grele. <\/p><p>Adaugă în coș o bară olimpică, dacă vrei să lucrezi acasă exerciții pentru spate, așa cum sunt îndreptările românești, sau o bară de triceps, pentru antrenarea acestei grupe musculare a brațelor. Pentru serii de repetări ce pot stimula dezvoltarea umerilor, a spatelui sau a brațelor, barele pentru gantere reglabile sunt esențiale. <\/p><p>Bara SZ pentru antrenamente are o formă specială, ce favorizează o priză unică. Datorită acestei caracteristici, poți realiza exerciții ce izolează mult mai bine anumite grupe sau subgrupe de mușchi. Indiferent de alegerile pe care le realizezi, comandă online și elemente de fixare a discurilor, pentru mai multă siguranță.<\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Alege cea mai bună bară pentru greutăți"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Alegerea celor mai bune bare de greutăți pentru antrenamentele tale acasă depinde de mai mulți factori. Condiția fizică este unul dintre cei mai importanți. Optează pentru o bară olimpică sau una SZ, dacă ai deja experiență și lucrezi exerciții de dificultate ridicată. Dacă ești începător, cumpără o bară pentru gantere ajustabile. <\/p><p>În funcție de obiectivele tale, alegerile pot varia. Pentru creșterea masei musculare, o <a href=\"https:\/\/www.gorillasports.ro\/collections\/bare-olimpice\"><span style=\"text-decoration:underline\"><strong>bară olimpică<\/strong><\/span><\/a> este ideală pentru exerciții compuse, ce stimulează simultan mai multe grupe de mușchi. Dacă ai în plan, tonifierea musculaturii, comandă o bară de gantere pe care poți pune greutăți mici, pentru o intensitate redusă a seriilor. <\/p><p>Spațiul disponibil este un alt criteriu important de care să ții cont. Asigură-te că în mini sala de forță de acasă există suficient loc pentru a te mișca în siguranță, în timp ce folosești barele cu greutăți. O bară olimpică fixă necesită mai mult spațiu decât cele pentru gantere sau echipamentele dedicate seriilor pentru triceps.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230522d5324435",
+    "collection-header",
+    "1755084604fc90b184",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

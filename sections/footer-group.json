@@ -1,0 +1,134 @@
+{
+  "type": "footer",
+  "name": "t:sections.footer-group.name",
+  "sections": {
+    "footer-promotions": {
+      "type": "footer-promotions",
+      "blocks": {
+        "footer-promotions-1": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/ProductBOX3RO1_1_1.png",
+            "image_mask": "none",
+            "title": "Bănci cu până la 35% reducere",
+            "text": "",
+            "button_label": "CUMPĂRĂ ACUM",
+            "button_link": "shopify:\/\/collections\/banci"
+          }
+        },
+        "promotion_L7B3Mz": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/ProductBOX4RO1_1.png",
+            "image_mask": "none",
+            "title": "BARE CU PÂNĂ LA 32% REDUCERE",
+            "text": "",
+            "button_label": "CUMPĂRĂ ACUM",
+            "button_link": "shopify:\/\/collections\/bare"
+          }
+        },
+        "promotion_zw8Bpe": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/ProductBOX1RO1_1.png",
+            "image_mask": "none",
+            "title": "KETTLEBELLS CU PÂNĂ LA 54% REDUCERE",
+            "text": "",
+            "button_label": "CUMPĂRĂ ACUM",
+            "button_link": "shopify:\/\/collections\/kettlebell"
+          }
+        }
+      },
+      "block_order": [
+        "footer-promotions-1",
+        "promotion_L7B3Mz",
+        "promotion_zw8Bpe"
+      ],
+      "disabled": true,
+      "settings": {
+        "hide_homepage": false,
+        "image_size": "natural"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "footer2": {
+          "type": "newsletter",
+          "settings": {
+            "show_footer_title": true,
+            "title": "ABONEAZA-TE SI PRIMESTI 50 LEI LA URMATOAREA COMANDA",
+            "text": "<p>Voucherul de reducere de 50 lei poate fi valorificat o singura data pentru comenzi cu produse in valoare de peste 500 lei. Voucherul nu este valabil impreuna cu alte reduceri sau alte vouchere. Va puteti dezabona in orice moment.<\/p>",
+            "container_width": 40
+          }
+        },
+        "footer-1": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "informatii",
+            "container_width": 20
+          }
+        },
+        "menu_Ha948J": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": false,
+            "menu": "continut",
+            "container_width": 20
+          }
+        },
+        "custom_E7PMQM": {
+          "type": "custom",
+          "settings": {
+            "show_footer_title": true,
+            "title": "CONTACT",
+            "text": "<p>Intrati in legatura <\/p><p><a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a><\/p><p><em> <\/em><a href=\"tel:+40 726 323 998\">+40 726 323 998<\/a><\/p><p>Municipiul Ploiesti<br\/>Strada Poligonului, Nr.1<br\/>C7 judetul Prahova<br\/>CUI: RO43787676<\/p>",
+            "container_width": 20
+          }
+        }
+      },
+      "block_order": [
+        "footer2",
+        "footer-1",
+        "menu_Ha948J",
+        "custom_E7PMQM"
+      ],
+      "settings": {
+        "show_locale_selector": true,
+        "show_currency_selector": true,
+        "show_currency_flags": true,
+        "show_payment_icons": true,
+        "show_copyright": false,
+        "copyright_text": "PAYMENT MENTHODS"
+      }
+    },
+    "1756375598d4d35faa": {
+      "type": "apps",
+      "blocks": {
+        "seoant_trust_badges_star_rating_pefNWq": {
+          "type": "shopify:\/\/apps\/seoant-trust-badges\/blocks\/star_rating\/f42f2346-5d14-4b41-a8b9-4b6ee352262e",
+          "disabled": true,
+          "settings": {
+            "badge_id": "68b029fea1d73-79208008-531756375550"
+          }
+        }
+      },
+      "block_order": [
+        "seoant_trust_badges_star_rating_pefNWq"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    }
+  },
+  "order": [
+    "footer-promotions",
+    "footer",
+    "1756375598d4d35faa"
+  ]
+}

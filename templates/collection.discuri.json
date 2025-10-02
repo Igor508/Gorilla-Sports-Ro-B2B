@@ -1,0 +1,123 @@
+{
+  "sections": {
+    "17242306147332e429": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "175508576895cecaa0": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "custom_css": [
+        ".collection-content {object-fit: contain;}"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Comandă online de la Gorilla Sports discuri pentru antrenamente de forță și condiționare. Vezi oferta noastră de produse și alege greutățile ideale pentru nivelul condiției tale fizice, suprafața spațiului de antrenamente sau obiectivele pe care le-ai setat. Indiferent de nevoile tale, ești în locul potrivit pentru a le comanda. <\/p><p>Aceste discuri greutăți pot fi utilizate în moduri variate, pentru sesiuni de forță sau antrenamente cardio. Au caracteristici unice, esențiale pentru asigurarea unor niveluri ridicate de siguranță și confort. Pentru o depozitare ce favorizează menținerea unui spațiu aerisit, poți comanda online și un suport de discuri. <\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Tipuri de discuri disponibile în oferta noastră "
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Am inclus în marea categorie de <a href=\"https:\/\/www.gorillasports.ro\/collections\/gantere-si-greutati\"><span style=\"text-decoration:underline\"><strong>gantere și greutăți<\/strong><\/span><\/a> discuri variate pentru exerciții izolate sau compuse, realizate din materiale diferite. Discurile metalice sunt mult mai rezistente, însă nu oferă o priză la fel de bună precum cele din cauciuc. Pentru și mai mult control asupra acestor greutăți, comandă produse cu grip (mâner). <\/p><p>Dacă ai un program variat de antrenamente, cardio sau de forță, este mult mai indicat să comanzi un set, pentru a-ți fi mult mai ușor să ajustezi nivelul de intensitate. În plus, dacă organizezi acasă o sală de exerciții, discurile cu greutăți variabile pot fi utilizate de mai mulți membri ai familiei, pentru diferite obiective. <\/p><p>Spațiul redus de antrenamente poate fi o problemă, atunci când te antrenezi în locuință. De aceea, caracterul ergonomic al produselor, sau modul în care le depozitezi, contează foarte mult. Adaugă în coș un suport de discuri, cu suporturi adaptate la modelul sau numărul greutăților pe care le comanzi de pe site. <\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Cele mai bune discuri greutăți pentru antrenament"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Poți realiza o mulțime de exerciții cu discuri atașate pe bara de gantere, bara olimpică sau bara de tip SZ. Poți executa seriile fie din picioare, fie cu suport pe o bancă de exerciții, din culcat sau din șezut. De aceea, discurile sunt elemente ce n-ar trebui să lipsească din echipamentul pentru antrenamente tale private. <\/p><p>Adaugă <a href=\"https:\/\/www.gorillasports.ro\/collections\/discuri-cauciucate\"><span style=\"text-decoration:underline\"><strong>discuri cauciucate<\/strong><\/span><\/a> pe bara pentru gantere, pentru a executa fluturări, ramat, deadlifts sau ridicări deasupra capului. În funcție de dinamica exercițiului și grupa de mușchi implicată în efort, poți utiliza simultan ambele brațe, sau poți realiza serii de repetări separate. Indiferent de exercițiu, asigură-te că îl execuți corect.<\/p><p>Dacă spațiul de acasă îți permite, comandă online bară și discuri olimpice cu care să lucrezi îndreptări românești pentru spate sau serii de împins pentru piept, din culcat. De altfel, poți utiliza discurile și individual pentru serii de abdomene, fandări sau genuflexiuni, dacă îți dorești să atingi un nivel al intensității mult mai ridicat.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242306147332e429",
+    "collection-header",
+    "175508576895cecaa0",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

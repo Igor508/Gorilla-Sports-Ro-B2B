@@ -1,0 +1,187 @@
+{
+  "sections": {
+    "advanced_content_x9EGGa": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_GDnwdV": {
+          "type": "liquid",
+          "settings": {
+            "code": "<span id=\"antrenamente-exercitii\"><\/span>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_GDnwdV"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "t:sections.advanced-content.presets.custom_content.name",
+      "settings": {
+        "full_width": false,
+        "space_around": false,
+        "lazyload_images": true
+      }
+    },
+    "main": {
+      "type": "blog-template",
+      "disabled": true,
+      "settings": {
+        "blog_show_tag_filter": false,
+        "blog_show_rss": false,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "blog_show_excerpt": true,
+        "blog_image_size": "natural"
+      }
+    },
+    "blog_posts_anQKJX": {
+      "type": "blog-posts",
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "article-category-menu",
+        "title": "Antrenamente și exerciții fizice",
+        "blog": "antrenamente-si-exercitii-fizice",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    },
+    "advanced_content_AWUV4Q": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_iAQX6q": {
+          "type": "liquid",
+          "settings": {
+            "code": "<span id=\"echipamente-accesorii\"><\/span>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_iAQX6q"
+      ],
+      "name": "t:sections.advanced-content.presets.custom_content.name",
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "blog_posts_8yphTJ": {
+      "type": "blog-posts",
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "",
+        "title": "Echipamente si accesorii fitness",
+        "blog": "echipamente-si-accesorii-fitness",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": true
+      }
+    },
+    "advanced_content_gbP8Up": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_WemHAU": {
+          "type": "liquid",
+          "settings": {
+            "code": "<span id=\"ghiduri-inspiratie\"><\/span>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_WemHAU"
+      ],
+      "name": "t:sections.advanced-content.presets.custom_content.name",
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "blog_posts_biCntz": {
+      "type": "blog-posts",
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "",
+        "title": "Ghiduri si inspiratie pentru fitness",
+        "blog": "ghiduri-si-inspiratie-pentru-fitness",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": true
+      }
+    },
+    "advanced_content_4WDyAg": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_4B8rB4": {
+          "type": "liquid",
+          "settings": {
+            "code": "<span id=\"sfaturi-antrenamente-sigure\"><\/span>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_4B8rB4"
+      ],
+      "name": "t:sections.advanced-content.presets.custom_content.name",
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "blog_posts_KUKfYj": {
+      "type": "blog-posts",
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "category_menu": "",
+        "title": "Sfaturi pentru antrenamente sigure",
+        "blog": "sfaturi-pentru-antrenamente-sigure",
+        "post_limit": 12,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": true
+      }
+    }
+  },
+  "order": [
+    "advanced_content_x9EGGa",
+    "main",
+    "blog_posts_anQKJX",
+    "advanced_content_AWUV4Q",
+    "blog_posts_8yphTJ",
+    "advanced_content_gbP8Up",
+    "blog_posts_biCntz",
+    "advanced_content_4WDyAg",
+    "blog_posts_KUKfYj"
+  ]
+}

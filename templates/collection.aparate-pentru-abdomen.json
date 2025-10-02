@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "172423041254721dbf": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "17550848957a0265e6": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Cauți un aparat pentru abdomen la preț bun, cu care să poți lucra eficient mușchii din această zonă? Vezi cele mai noi produse incluse în ofertă, analizează informațiile utile din paginile lor și realizează apoi cea mai bună alegere pentru tine. O comandă online este simplu de realizat la noi pe site, iar acest aparat ajunge la tine în cel mai scurt timp! <\/p><p>O astfel de soluție pentru antrenamentele de forță de acasă asigură niveluri ridicate de confort în utilizare și mobilitate, mai ales dacă alegi un aparat de abdomene cu un design ergonomic. Spațiul poate fi o problemă, atunci când achiziționezi echipamente pentru exerciții fizice într-un loc din locuință, însă avem câte un echipament ideal pentru fiecare!<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile exercițiilor cu aparate de abdomene "
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Utilizarea acestor <a href=\"https:\/\/www.gorillasports.ro\/collections\/aparate-de-forta\"><strong>aparate de forță<\/strong><\/a> izolează mușchii abdominali, în timpul seriilor de repetări. Un abdomen puternic este esențial pentru o postură corectă, stabilitate și performanță atletică. În plus, mușchii dezvoltați ai aceste zone a corpului sunt utili în alte activități zilnice, care implică aplecări sau ridicări ale unor obiecte voluminoase. <\/p><p>În plus, mușchii abdominali puternici ajută la susținerea coloanei vertebrale și la reducerea tensiunii la care aceasta este expusă, ceea ce poate contribui la ameliorarea<br\/>durerilor de spate. Exercițiile cu un aparat fitness abdomen implică stabilizarea trunchiului, ceea ce poate duce la îmbunătățirea echilibrului, pe baza unei coordonări optime a membrelor.<\/p><p>La fel de importantă este și componenta estetică, asociată unui abdomen lucrat intens cu ajutorul unui astfel de echipament. Comandă online de la Gorilla Sports acel aparat cu care poți depune un efort fizic important pentru arderea grăsimilor din jurul taliei.<br\/>Alături de o dietă bună, acest factor este esențial pentru definirea mușchilor abdominali. <\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cel mai bun aparat pentru abdomen? "
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Dacă vrei să faci abdomene acasă, alege un produs cu o formă și dimensiuni optime. Noul tău aparat pentru abdomen nu trebuie să aglomereze o anumită zonă din locuință, așadar, citește cu atenție informațiile din pagina produsului respectiv. Vezi cât măsoară în lățime, lungime și înălțime, pentru a raporta aceste valori la suprafața disponibilă. <\/p><p>La fel ca în cazul unei <a href=\"https:\/\/www.gorillasports.ro\/collections\/bare-de-tractiuni\"><strong>bare de tracțiuni<\/strong><\/a>, un astfel de echipament pentru exerciții cu greutate proprie este realizat din materiale de calitate. Asta înseamnă că utilizarea sa îți va asigura atât confort în utilizare, datorită unor suprafețe acoperite cu texturi moi, ideale pentru contactul cu anumite zone ale corpului, cât și rezistență îndelungată.<\/p><p>Exercițiile cu un aparat de abdomene pot oferi o varietate de beneficii pentru sănătate. Însă pentru a te bucura de acestea, este important să comanzi online aparat de abdomene potrivit pentru condiția ta fizica și starea de sănătate. De asemenea, acest produs trebuie să-ți ofere posibilitatea de a executa corect mișcările exercițiilor specifice. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "172423041254721dbf",
+    "collection-header",
+    "17550848957a0265e6",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

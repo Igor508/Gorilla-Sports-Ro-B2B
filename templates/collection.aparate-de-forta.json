@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "172423031222379f88": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1755084734d4acb233": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 9,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Alege acele aparate de forță cu care poți lucra diferite grupe de mușchi ale organismului, astfel încât să poți atinge obiectivele pe care le-ai setat. Indiferent de specificul planului de antrenament, găsești aici soluțiile de care ai nevoie. Comandă online de la Gorilla Sports echipamente practice și simplu de utilizat, acasă sau într-o sală de forță.<\/p><p>Exercițiile cu greutăți individuale, sau cu greutate proprie, asigură o mulțime de beneficii. Pe cele mai importante dintre acestea le vom analiza puțin mai jos, pentru a înțelege cât de important este acest tip de antrenament pentru condiția ta fizică și starea ta de bine. Află cum alegi corect un aparat de forță și comandă-l apoi de pe site-ul nostru!<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile exercițiilor de forță"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Printre cele mai evidente beneficii fizice ale exercițiilor de forță se numără creșterea masei musculare și dobândirea unui nivel ridicat de rezistență la efort. În timp, această îmbunătățire a condiției fizice generează alte beneficii secundare pentru organism. De exemplu, exercițiile la bancă sau la bara de tracțiuni sporesc nivelul de forță.<\/p><p>În plus, seriile de repetări ce izolează unele grupe musculare cresc nivelul de rezistență, ceea ce ajută la prevenirea pierderii masei osoase. Nici impactul pozitiv asupra sănătății cardiovasculare nu trebuie ignorat. Exercițiile de forță moderate pot îmbunătăți circulația sângelui, iar vascularizarea este esențială pentru creșterea masei musculare. Exercițiile de forță ajută la îmbunătățirea stării de spirit, reducând în același timp nivelurile de stres și anxietate. În plus, includerea în programul de antrenament a seriilor de repetări la aparatele cu greutăți poate contribui la corectarea posturii. Alături de antrenamentele cardio, aceste exerciții sunt ideale pentru menținerea unui stil de viață sănătos.<\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi aparatele de forță?"
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Pentru o alegere corectă a acestor echipamente de forță, trebuie să ții cont de anumite criterii importante. Obiectivele de fitness pe termen lung, bugetul de care dispui, limitările impuse de sănătatea organismului sau suprafața disponibilă pentru amenajare contează foarte mult, dacă vrei să te bucuri de beneficiile amintite mai sus.<\/p><p>De exemplu, dacă vrei să îți dezvolți musculatura, ai nevoie de un aparat de forță cu greutăți ajustabile, cum ar fi halterele. Dacă spațiul îți permite, poți achiziționa un aparat de forță multifuncțional, cu ajutorul căruia să realizezi exerciții pentru toate grupele de mușchi. Descoperă cele mai noi stații de forță din oferta Gorilla Sports și alege inspirat!<\/p><p>Dacă spațiul reprezintă o problemă, poți comanda o bară de tracțiuni cu montare pe ușă, tavan sau perete. Un set de gantere cu greutăți ajustabile, flexorul pentru antebrațe, mânerele pentru push-ups sau o bancă fitness cu design ergonomic sunt alte recomandări pentru nevoia ta. Indiferent de buget, la noi găsești aparatele de forță ideale!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "172423031222379f88",
+    "collection-header",
+    "1755084734d4acb233",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

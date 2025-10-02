@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "1724230726579ac5bc": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_Nntgrk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_YYBhj3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Vezi cele mai noi modele de minge medicinală și alege un produs cu care să poți lucra mult mai<br\/>eficient, fără a pune extrem de multă presiune pe corp. Aceste soluții de antrenament sunt<br\/>ideale pentru sesiuni cardio de intensitate ridicată, sau pentru exerciții gândite alături de<br\/>fizioterapeut, în vederea unei posibile recuperări. <br\/>Avem incluse în ofertă mingi medicinale cu greutăți și dimensiuni variate, ideale pentru sportivi<br\/>aflați la niveluri de experiență diferite. Ești gata să comanzi online de la Gorilla Sports un astfel<br\/>de echipament? Mai întâi, află care sunt cele mai importante criterii pentru o alegere corectă și<br\/>ce beneficii asigură pe termen lung aceste mingi.<\/p>"
+          }
+        },
+        "heading_J9yqVn": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cea mai bună minge medicinală?"
+          }
+        },
+        "text_DPYgQU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Alegerea mingii medicinale potrivite este esențială pentru a obține cele mai bune rezultate din<br\/>antrenament. În primul rând, trebuie să analizezi nevoile tale individuale. Scopul tău poate fi<br\/>creșterea în forță, îmbunătățirea coordonării sau dezvoltarea rezistenței. Pentru fiecare dintre<br\/>aceste obiective, avem pentru tine o minge medicinală potrivită. <br\/>Greutatea optimă depinde de condiția fizică pe care o ai, precum și de exercițiile incluse în<br\/>programul de antrenamente. Alegerea unei mingi medicinale prea grele poate cauza accidentări<br\/>sau aplicarea unei tehnici unei incorecte. Dacă ești începător, comandă o minge cu o greutate<br\/>de 2-3kg, sau greutăți suplimentare, pentru îmbunătățirea forței. <br\/>Spațiul în care te antrenezi reprezintă un alt criteriu de alegere important, ce poate influența<br\/>numărul de mingi medicinale comandate online, sau dimensiunile acestora. Dacă te antrenezi<br\/>acasă, asigură-te că în zona pentru exerciții există suficient loc, pentru a păstra fără probleme<br\/>aceste echipamente, fără a te încurca în vreun fel.<\/p>"
+          }
+        },
+        "heading_gzKehK": {
+          "type": "heading",
+          "settings": {
+            "title": "Beneficiile utilizării unor mingi medicinale"
+          }
+        },
+        "text_ywdNpE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Utilizarea mingii medicinale poate contribui semnificativ la creșterea forței fizice, deoarece<br\/>mișcările specifice izolează în timpul efortului mușchii, ajutând la dezvoltarea lor. De exemplu,<br\/>aruncările de minge medicinală de la piept îmbunătățesc forța pectoralilor, în timp ce rotațiile<br\/>de trunchi cu minge medicinală lucrează musculatura abdominală.<br\/>În plus, mingea medicinală eficientă pentru îmbunătățirea rezistenței. La fel ca în cazul<br\/>antrenamentelor cu gantere și greutăți ușoare, cele cu mingi medicinale de dimensiuni reduse<br\/>stimulează rezistența sistemelor cardiovascular și pulmonar, ducând la o îmbunătățire a<br\/>performanței sportive. Astfel, poți căpăta o rezistență crescută la efortul fizic. <br\/>Mai mult decât atât, exercițiile cu mingi medicinale pot îmbunătăți coordonarea și echilibrul, fiind deosebit de utile pentru persoanele în vârstă, sau pentru cele care se află în etapa de recuperare fizică, după o traumă suferită. Ține cont de aceste informații utile, profită de prețurile bune și comandă online cea mai bună soluție pentru tine!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YYBhj3",
+        "heading_J9yqVn",
+        "text_DPYgQU",
+        "heading_gzKehK",
+        "text_ywdNpE"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "1724230726579ac5bc",
+    "collection-header",
+    "main-collection",
+    "rich_text_Nntgrk"
+  ]
+}

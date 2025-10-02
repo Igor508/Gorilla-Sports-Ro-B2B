@@ -1,0 +1,32 @@
+{% if customer.tags contains "b2b" %}
+  
+<div class="header-free-shippingbar" data-free-shipping-price="2500"
+
+  data-goal-1="{{ settings.col_1_price }}"
+  data-goal-2="{{ settings.col_2_price }}"
+  data-goal-3="{{ settings.col_3_price }}"
+  data-goal-4="{{ settings.col_4_price }}"
+  data-goal-5="{{ settings.col_5_price }}"
+
+  data-goal-per-1="{{ settings.col_1_per }}"
+  data-goal-per-2="{{ settings.col_2_per }}"
+  data-goal-per-3="{{ settings.col_3_per }}"
+  data-goal-per-4="{{ settings.col_4_per }}"
+  data-goal-per-5="{{ settings.col_5_per }}"
+>
+  <div class="header-free-shippingbar__text">
+    <div class="shipping-success__message">
+      Felicitari! Discounturile au devenit mai bune!
+    </div>
+    <div class="shipping-failed__message">
+      Adaugă produse în valoare de <span class="shipping-progress__price"></span> lei și primești o reducere de <span class="shipping-goal__percent"></span>.
+    </div>
+  </div>
+  <div class="header-free-shippingbar__progress-container">
+    <div class="header-free-shippingbar__progress-bar">
+      <div class="header-free-shippingbar__progress"></div>
+    </div>
+  </div>
+</div>
+
+{% endif %}

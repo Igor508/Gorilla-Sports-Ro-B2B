@@ -1,0 +1,745 @@
+{
+  "sections": {
+    "slideshow_schedule_TgjaJW": {
+      "type": "slideshow-schedule",
+      "blocks": {
+        "image_dqBDJ3": {
+          "type": "image",
+          "settings": {
+            "enable_countdown_timer": false,
+            "timer_heading": "",
+            "timer_subheading": "",
+            "year": "",
+            "month": "",
+            "day": "",
+            "hour": "",
+            "minute": "",
+            "timer_bg_color": "#ffffff",
+            "schedule_start_date": "",
+            "schedule_start_time": "00:00",
+            "schedule_end_date": "",
+            "schedule_end_time": "00:00",
+            "enable_scheduling": false,
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "And optional subtext",
+            "link": "#shopify-section-template--26005264138585__1757357827def68004",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/Gorilla-Tiers-2-v3tier-list-banner-1920x600_1_8999678d-302b-4af3-a5d8-955a840dcea2.png",
+            "image_mobile": "shopify:\/\/shop_images\/Gorilla-Tiers-2-v3tier-list-banner-1280x1280-px_1_275175fb-a9a5-4dda-999a-3707e5e9d0dc.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_dqBDJ3"
+      ],
+      "disabled": true,
+      "name": "Slideshow with Schedule",
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "hero_video_qDMGmF": {
+      "type": "hero-video",
+      "custom_css": [],
+      "name": "t:sections.hero-video.presets.video_hero.name",
+      "settings": {
+        "enable_mobile": false,
+        "enable_desktop": true,
+        "title": "",
+        "title_size": 80,
+        "subheading": "",
+        "link_text": "Inregistreaza-te",
+        "link": "#shopify-section-template--26005264138585__1757357827def68004",
+        "color_accent": "#9e1818",
+        "text_align": "vertical-bottom horizontal-right",
+        "video_url": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/04eb039ec06249aab7bc9a761bb8160b.mp4",
+        "overlay_opacity": 0,
+        "section_height": "450px",
+        "mobile_height": "250px"
+      }
+    },
+    "hero_video_qmeJpj": {
+      "type": "hero-video",
+      "name": "t:sections.hero-video.presets.video_hero.name",
+      "settings": {
+        "enable_mobile": true,
+        "enable_desktop": false,
+        "title": "",
+        "title_size": 80,
+        "subheading": "",
+        "link_text": "Inregistreaza-te",
+        "link": "#shopify-section-template--26005264138585__1757357827def68004",
+        "color_accent": "#9e1818",
+        "text_align": "vertical-bottom horizontal-right",
+        "video_url": "https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/c10ed19d11d84c84ba03eb9a675b90b3.mp4",
+        "overlay_opacity": 0,
+        "section_height": "450px",
+        "mobile_height": "400px"
+      }
+    },
+    "rich_text_WHjYhp": {
+      "type": "rich-text",
+      "blocks": {
+        "text_EMmpY9": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h2>Devino Partener Gorilla Sports<\/h2>"
+          }
+        },
+        "text_pa8qA3": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Alatura-te programului nostru<strong> B2B<\/strong> si beneficiaza de<strong> oferte exclusive<\/strong> pentru afacerea ta! Ca partener Gorilla Sports, vei avea acces la preturi speciale si la cele mai bune echipamente de fitness.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_EMmpY9",
+        "text_pa8qA3"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "1757357827def68004": {
+      "type": "apps",
+      "blocks": {
+        "bss_b2b_solution_form_hwRCFt": {
+          "type": "shopify:\/\/apps\/bss-b2b-solution\/blocks\/form\/451233f2-9631-4c49-8b6f-057e4ebcde7f",
+          "settings": {
+            "form_id": "31554"
+          }
+        }
+      },
+      "block_order": [
+        "bss_b2b_solution_form_hwRCFt"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "17573573521e1d4fef": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_50492dc_A4K9dW": {
+          "type": "ai_gen_block_50492dc",
+          "settings": {
+            "section_heading": "Beneficiile programului B2B",
+            "section_padding_top": 50,
+            "section_padding_bottom": 50,
+            "card_1_title": "",
+            "card_1_benefit_1": "Reduceri in functie de valoarea cosului. Cu cat comanzi mai mult, cu atat economisesti",
+            "card_1_benefit_2": "Asistenta prioritara – Raspunsuri rapide si suport dedicat",
+            "card_1_benefit_3": "Recomandari de produse personalizate – In functie de nevoile afacerii tale",
+            "card_1_benefit_4": "Early access la produse noi – Fii mereu cu un pas inainte",
+            "card_1_benefit_5": "",
+            "card_1_bg_color": "#9f1a17",
+            "card_2_title": "",
+            "card_2_benefit_1": "Acces la un newsletter exclusiv B2B – Informatii, tendinte si oferte",
+            "card_2_benefit_2": "Promotii exclusive",
+            "card_2_benefit_3": "Prioritate la restocari – Primesti produsele preferate imediat ce revin in stoc, cu prioritate",
+            "card_2_benefit_4": "Acces prioritar la lichidari de stoc",
+            "card_2_benefit_5": "",
+            "card_2_bg_color": "#9f1a17",
+            "card_border_radius": 12
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_50492dc_A4K9dW"
+      ],
+      "custom_css": [
+        ".ai-two-column-card-benefit-amxhkofdcqmpgowxbeaigenblock50492dca4k9dw {color: white;}",
+        ".ai-two-column-card-benefit-icon-amxhkofdcqmpgowxbeaigenblock50492dca4k9dw {color: white;}"
+      ],
+      "settings": {}
+    },
+    "faq_DxDwHP": {
+      "type": "faq",
+      "blocks": {
+        "question_aAfL8N": {
+          "type": "question",
+          "settings": {
+            "title": "Care sunt optiunile de plata pentru clientii B2B?",
+            "text": "<p>Oferim patru modalitati simple si sigure de plata:<\/p><ol><li><strong>Transfer bancar<\/strong> inainte de livrare.<\/li><li><strong>Plata cu cardul<\/strong> direct la check-out pe site.<\/li><li><strong>Link de plata securizat<\/strong>, generat de noi și trimis pe e-mail, pentru o experienta rapida si comoda.<\/li><li><strong>Plata cash<\/strong>, conform legislatiei in vigoare, in limita a <strong>5.000 RON per tranzactie<\/strong> pentru persoane juridice.<\/li><\/ol><p>In plus, <strong>lucram la implementarea platii in rate<\/strong>, pentru a facilita toate tipurile de tranzactii B2B. Vom anunta imediat ce aceasta optiune devine disponibila.<\/p>"
+          }
+        },
+        "question_NCwbBB": {
+          "type": "question",
+          "settings": {
+            "title": "Ce fel de garantie oferiti pentru echipamentele achizitionate?",
+            "text": "<p>Oferim o garantie legala de 1 an pentru persoanele juridice, astfel incat sa aveti siguranta calitatii echipamentelor noastre pe durata utilizarii.<\/p>"
+          }
+        },
+        "question_hD7qER": {
+          "type": "question",
+          "settings": {
+            "title": "Oferiti servicii de livrare si montaj pentru echipamentele B2B?",
+            "text": "<p>Asigurăm <strong>livrare rapida<\/strong> prin firmele de curierat partenere, de regula in <strong>1–2 zile lucratoare<\/strong>, astfel incat echipamentele sa ajunga la dvs. cat mai repede.<br\/>In prezent, <strong>nu oferim servicii de montaj<\/strong>, dar furnizam instructiuni clare si suport pentru instalarea echipamentelor la locatia dvs.<\/p>"
+          }
+        },
+        "question_wQb46W": {
+          "type": "question",
+          "settings": {
+            "title": "Cum pot beneficia de toate avantajele programului B2B?",
+            "text": "<p>Simplu: primul pas este sa iti <strong>creezi un cont B2B<\/strong> si să te <strong>conectezi<\/strong> pe site. Odata activat contul, vei avea acces la <strong>preturi speciale, discounturi pe volum si suport dedicat<\/strong>.<br\/>Pentru proiecte mai complexe, ne poti suna direct la <a href=\"tel:0040726323998\" title=\"tel:0040726323998\"><strong>+40 726 323 998<\/strong><\/a><strong> <\/strong>sau trimite un e-mail la <a href=\"mailto:suport@gorillasports.ro\" target=\"_blank\"><strong>suport@gorillasports.ro<\/strong><\/a> pentru o oferta personalizata.<\/p>"
+          }
+        },
+        "question_4n7wRx": {
+          "type": "question",
+          "settings": {
+            "title": "Nu stiu exact de ce echipamente am nevoie pentru sala mea. Cum ma puteti ajuta?",
+            "text": "<p>Nicio problema! Dacă nu sunteti siguri ce echipamente vi se potrivesc, fie ca vorbim de o sala de dimensiuni mici sau mari, va oferim consultanta gratuita. Ne puteti suna <a href=\"tel:0040726323998\" title=\"tel:0040726323998\"><strong>+40 726 323 998<\/strong><\/a> sau trimite un e-mail <a href=\"mailto:suport@gorillasports.ro\" target=\"_blank\"><strong>suport@gorillasports.ro,<\/strong><\/a> iar echipa noastra va va ghida pas cu pas pentru a gasi solutia perfecta pentru nevoile dvs.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_aAfL8N",
+        "question_NCwbBB",
+        "question_hD7qER",
+        "question_wQb46W",
+        "question_4n7wRx"
+      ],
+      "name": "t:sections.faq.presets.faq.name",
+      "settings": {
+        "title": "Întrebări frecvente"
+      }
+    },
+    "text_with_icons_iCRHje": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_THHMhT": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "Preturi mici garantate",
+            "text": "<p>Oferim echipamente de gimnastica de <strong>calitate profesionala<\/strong> la preturi incredibil de mici.<\/p>"
+          }
+        },
+        "text_block_kgW38W": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Transport rapid",
+            "text": "<p>Aproximativ<strong> 24-48H<\/strong> .Livram coletele rapid si in siguranta in toata tara prin Fan Curier.<\/p>"
+          }
+        },
+        "text_block_BjFmbE": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "1 an garantie",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o <strong>garantie de 1 an <\/strong>a producatorului.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_THHMhT",
+        "text_block_kgW38W",
+        "text_block_BjFmbE"
+      ],
+      "name": "t:common.text_with_icons.presets.text_with_icons.name",
+      "settings": {
+        "title": "De ce Gorilla Sports?",
+        "align_text": "center",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#9f1a17",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "rich_text_KYgGCy": {
+      "type": "rich-text",
+      "blocks": {
+        "text_KhTNTJ": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Completeaza formularul de mai jos pentru a primi detalii despre discounturile comerciale disponibile pentru partenerii nostri.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_KhTNTJ"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "featured_collection_NgWG7A": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "NOUTATI PENTRU BUSINESS-UL TAU",
+        "home_featured_products": "nou",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "promo_grid_YfkPfa": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner_RqTNEz": {
+          "type": "banner",
+          "disabled": true,
+          "settings": {
+            "heading": "REDUCERI DE TOAMNA",
+            "text": "PANA LA 64% OFF",
+            "link": "shopify:\/\/collections",
+            "label": "VEZI REDUCERILE",
+            "color_tint": "#000000",
+            "color_tint_opacity": 20,
+            "framed": false
+          }
+        },
+        "banner_EM3mjQ": {
+          "type": "banner",
+          "settings": {
+            "heading": "CAUTA APARATURA PERFECTA",
+            "text": "",
+            "link": "shopify:\/\/collections",
+            "label": "",
+            "color_tint": "#000000",
+            "color_tint_opacity": 0,
+            "framed": false
+          }
+        },
+        "advanced_whKpXr": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Vezi discuri",
+            "cta_link1": "shopify:\/\/collections\/discuri",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/musculation.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-bottom horizontal-left",
+            "color_accent": "#ff0000",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_iBxeic": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Vezi statii de forta",
+            "cta_link1": "shopify:\/\/collections\/statii-de-forta",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/100115-00019-0001___P11_HP.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-bottom horizontal-left",
+            "color_accent": "#ff0000",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_4EyjcX": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "vezi gantere",
+            "cta_link1": "shopify:\/\/collections\/gantere",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/Halteres-et-poids_jpg.webp",
+            "video_url": "",
+            "width": "33",
+            "height": 500,
+            "text_size": 120,
+            "text_align": "vertical-bottom horizontal-left",
+            "color_accent": "#ff0000",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_YFfwdW": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "VEZI BANCI",
+            "cta_link1": "shopify:\/\/collections\/banci",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/101178-00019-0001_D50_HP_53a4ee6a-66d1-42eb-b6d3-39863f078ae1.jpg",
+            "video_url": "",
+            "width": "33",
+            "height": 500,
+            "text_size": 120,
+            "text_align": "vertical-bottom horizontal-left",
+            "color_accent": "#ff0000",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_ax9FTz": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Vezi bare",
+            "cta_link1": "shopify:\/\/collections\/bare",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/101163-00049-0001_D50.jpg",
+            "video_url": "",
+            "width": "33",
+            "height": 500,
+            "text_size": 120,
+            "text_align": "vertical-bottom horizontal-left",
+            "color_accent": "#ff0000",
+            "boxed": false,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "banner_RqTNEz",
+        "banner_EM3mjQ",
+        "advanced_whKpXr",
+        "advanced_iBxeic",
+        "advanced_4EyjcX",
+        "advanced_YFfwdW",
+        "advanced_ax9FTz"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": false,
+        "lazyload_images": true
+      }
+    },
+    "1758715770b9ab8964": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_featured_carousel_NwEeXh": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "maxwidth": 1080
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_NwEeXh"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "rich_text_GXBUpr": {
+      "type": "rich-text",
+      "blocks": {
+        "button_ee8tUH": {
+          "type": "button",
+          "settings": {
+            "link": "https:\/\/www.gorillasports.ro\/pages\/testimoniale",
+            "link_text": "Vezi toate recenziile clientilor"
+          }
+        }
+      },
+      "block_order": [
+        "button_ee8tUH"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "logo_list_gfcWYX": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_LVDHk6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Untitled_design_10.avif",
+            "link": ""
+          }
+        },
+        "logo_image_JcihaX": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gorilla_logo_1_55a1826e-f235-48a3-a501-2452ebb33df8.png",
+            "link": ""
+          }
+        },
+        "logo_image_kVCHfE": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Untitled_design_47_de05668b-724d-4788-af56-266043b75200.png",
+            "link": ""
+          }
+        },
+        "logo_image_Q8EdDg": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Untitled_design_46_fcf76dc0-f31b-4bc5-a05f-ac4addc8e7a7.png",
+            "link": ""
+          }
+        },
+        "logo_image_V4xLrR": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Untitled_design_45.png",
+            "link": ""
+          }
+        },
+        "logo_image_XMrcgw": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_69_scsports_480x480_f4897bba-3412-4581-928a-743e7d02612c.webp",
+            "link": ""
+          }
+        },
+        "logo_image_9GK4Me": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/physionics.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_LVDHk6",
+        "logo_image_JcihaX",
+        "logo_image_kVCHfE",
+        "logo_image_Q8EdDg",
+        "logo_image_V4xLrR",
+        "logo_image_XMrcgw",
+        "logo_image_9GK4Me"
+      ],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "BRANDURI",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "logo_list_pmt9kd": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_pPWGTk": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/3.webp",
+            "link": ""
+          }
+        },
+        "logo_image_UeDnDF": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/2.webp",
+            "link": ""
+          }
+        },
+        "logo_image_zcENFY": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1.avif",
+            "link": ""
+          }
+        },
+        "logo_image_Kpb8Ww": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/5.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_pPWGTk",
+        "logo_image_UeDnDF",
+        "logo_image_zcENFY",
+        "logo_image_Kpb8Ww"
+      ],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "faq_YTbNcf": {
+      "type": "faq",
+      "blocks": {
+        "question_3Qzntg": {
+          "type": "question",
+          "settings": {
+            "title": "Ce garantie au produsele?",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o garantie de 2 ani a producătorului. In cazul putin probabil in care un articol pe care l-ati cumparat de la noi are o problema in termen de 2 ani de la data cumpararii, pur si simplu contactati-ne pe <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> spunandu-ne numarul dvs. de confirmare a comenzii si vom organiza o reparatie sau inlocuire.<\/p>"
+          }
+        },
+        "question_FXRcDe": {
+          "type": "question",
+          "settings": {
+            "title": "Oferiti garantia celui mai mic pret?",
+            "text": "<p>Datorita prezentei noastre internationale si a modelului nostru de afaceri direct catre public, putem oferi echipamente de fitness de calitate profesionala la preturi incredibil de mici.<\/p>"
+          }
+        },
+        "question_Kw7TJT": {
+          "type": "question",
+          "settings": {
+            "title": "Pot anula o comanda?",
+            "text": "<p>Cumparatorul are posibilitatea anularii sau modificarii comenzii dar nu mai tarziu daca curierul a ridicat produsul de la depozitul nostru si este deja in transport catre dumneavoastra. Ne puteti anunta cat mai repede la tel. <a href=\"tel:0040726323998\" title=\"tel:0040726323998\">+40 726 323 998<\/a> sau la email: <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a>. Echipa noastra va face tot posibilul sa modifice sau anuleze comanda.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_3Qzntg",
+        "question_FXRcDe",
+        "question_Kw7TJT"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "INTREBARI FRECVENTE"
+      }
+    },
+    "rich_text_HJ3yhx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_aCDP4e": {
+          "type": "heading",
+          "settings": {
+            "title": "Nevoie de ajutor?"
+          }
+        },
+        "text_TG7Ua4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Suna-ne. Echipa noastra de servicii pentru clienti este disponibila.<\/p><p>Luni - Vineri 07:30 - 16:30<\/p>"
+          }
+        },
+        "button_TaAWUT": {
+          "type": "button",
+          "settings": {
+            "link": "tel:0726323998",
+            "link_text": "Sunati acum"
+          }
+        },
+        "text_XG8tWH": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Preferati sa trimiteti un email? <br\/>Trimiteti-ne un email si vom raspunde in termen de o zi lucratoare.<\/p>"
+          }
+        },
+        "button_8c6FYB": {
+          "type": "button",
+          "settings": {
+            "link": "mailto:suport@gorillasports.ro",
+            "link_text": "Trimiteti-ne un email acum"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aCDP4e",
+        "text_TG7Ua4",
+        "button_TaAWUT",
+        "text_XG8tWH",
+        "button_8c6FYB"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Scurta Prezentare"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Bine ai venit la Gorilla Sports – Echipamente fitness si culturism pentru acasa sau sala<br\/>La <strong>Gorilla Sports Romania<\/strong> gasesti tot ce ai nevoie pentru un antrenament complet, indiferent daca te antrenezi acasa sau la sala. Punem la dispozitie o gama extinsa de peste <strong>2.000 de produse fitness<\/strong> – de la <a href=\"https:\/\/www.gorillasports.ro\/collections\/gantere\" title=\"https:\/\/www.gorillasports.ro\/collections\/gantere\"><strong>gantere reglabile sau fixe<\/strong><\/a>, <a href=\"https:\/\/www.gorillasports.ro\/collections\/discuri-olimpice\" title=\"https:\/\/www.gorillasports.ro\/collections\/discuri-olimpice\"><strong>discuri<\/strong><\/a><strong> <\/strong>si<strong> <\/strong><a href=\"https:\/\/www.gorillasports.ro\/collections\/bare\" title=\"https:\/\/www.gorillasports.ro\/collections\/bare\"><strong>bare olimpice<\/strong><\/a>, <a href=\"https:\/\/www.gorillasports.ro\/collections\/banci\" title=\"https:\/\/www.gorillasports.ro\/collections\/banci\"><strong>banci de exercitii<\/strong><\/a> si <a href=\"https:\/\/www.gorillasports.ro\/collections\/statii-de-forta\" title=\"https:\/\/www.gorillasports.ro\/collections\/statii-de-forta\"><strong>statii multifunctionale<\/strong><\/a>, pana la <a href=\"https:\/\/www.gorillasports.ro\/collections\/kettlebell\" title=\"https:\/\/www.gorillasports.ro\/collections\/kettlebell\"><strong>kettlebells<\/strong><\/a>, <a href=\"https:\/\/www.gorillasports.ro\/collections\/stepper\" title=\"https:\/\/www.gorillasports.ro\/collections\/stepper\"><strong>steppere<\/strong><\/a>, <a href=\"https:\/\/www.gorillasports.ro\/collections\/mingi-pentru-exercitii\" title=\"https:\/\/www.gorillasports.ro\/collections\/mingi-pentru-exercitii\"><strong>mingi de antrenament<\/strong><\/a> si alte <strong>accesorii pentru aerobic si antrenament functional<\/strong>.<br\/>Livram <strong>rapid si eficient direct din depozitele noastre interne din Romania<\/strong>, astfel incat comanda ta ajunge in cel mai scurt timp, ambalata atent si pregatita pentru utilizare imediata. Indiferent daca esti incepator sau sportiv avansat, la Gorilla Sports gasesti echipamente durabile, sigure si adaptate tuturor nivelurilor de antrenament.<br\/>Transforma-ti casa intr-un <strong>home gym complet<\/strong> sau echipeaza-ti sala de fitness cu produse profesionale, usor de montat si gata de utilizare. Alege calitatea, alege siguranta, alege performanta – cu Gorilla Sports.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_schedule_TgjaJW",
+    "hero_video_qDMGmF",
+    "hero_video_qmeJpj",
+    "rich_text_WHjYhp",
+    "1757357827def68004",
+    "17573573521e1d4fef",
+    "faq_DxDwHP",
+    "text_with_icons_iCRHje",
+    "rich_text_KYgGCy",
+    "featured_collection_NgWG7A",
+    "promo_grid_YfkPfa",
+    "1758715770b9ab8964",
+    "rich_text_GXBUpr",
+    "logo_list_gfcWYX",
+    "logo_list_pmt9kd",
+    "faq_YTbNcf",
+    "rich_text_HJ3yhx",
+    "rich-text"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "settings": {
+        "category_menu": "article-category-menu",
+        "image_hero": false,
+        "blog_show_tags": true,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "social_sharing_blog": false
+      }
+    },
+    "blog-posts": {
+      "type": "blog-posts",
+      "settings": {
+        "category_menu": "",
+        "title": "Articole recomandate",
+        "blog": "antrenamente-si-exercitii-fizice",
+        "post_limit": 6,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    },
+    "featured_collection_Rmrxjj": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Produse Recomandate",
+        "home_featured_products": "banci",
+        "per_row": 4,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "blog-posts",
+    "featured_collection_Rmrxjj"
+  ]
+}

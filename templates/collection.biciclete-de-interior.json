@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "17242305797ece215c": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "17550855445a38758d": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Îmbunătățește fiecare antrenament cardio cu ajutorul noii tale biciclete de interior. O comanzi online de la Gorilla Sports și echipamentul ajunge rapid acolo unde vrei. Te bucuri de beneficii variate, atunci când faci achiziții inspirate la noi pe site! Prețurile sunt adaptate oricărei dimensiuni de buget, iar echipamentele sunt de cea mai bună calitate.<\/p><p>O bicicletă fitness este ideală pentru sesiuni de mișcare intense, indiferent de nivelul experienței sau sportul pe care îl practici în paralel cu antrenamentul fitness. Dacă vrei să alegi un echipament adaptat nevoilor și preferințelor tale, am pregătit pentru tine o serie de informații, despre mai importante beneficii și criterii pentru o alegere corectă.<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Bicicleta spining profesională: beneficii"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Bicicleta de interior este o soluție excelentă pentru antrenamentul cardio, deoarece efortul fizic depus ajută la creșterea rezistenței. Fiind un echipament fitness foarte versatil, fiecare membru al familiei poate ajusta așa cum își dorește nivelul de dificultate, în funcție de greutate, condiția fizică sau nevoia de a se recupera după o traumă fizică. În ceea ce privește pierderea în greutate, bicicletele de interior pot juca un rol semnificativ. Aproximativ 30 de minute pot asigura arderi de până la 300 de calorii, în funcție de intensitatea antrenamentului. Prin utilizarea regulată, în combinație cu o dietă sănătoasă, acest tip de<\/p><p>mișcare poate contribui la reducerea excesului de kilograme. Beneficiile utilizării bicicletelor de interior nu se limitează la aspectul fizic. Ciclismul indoor este recomandat celor care se confruntă cu niveluri ridicate de stres și anxietate, deoarece este o activitate fizică determinantă pentru producția de endorfine. În plus, acest tip de antrenament cardio este esențial pentru obținerea unui somn mult mai bun.<\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Alege cea mai bună bicicletă de interior"
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>La Gorilla Sports te așteptăm cu o gamă variată de biciclete fitness pentru interior, cu dimensiuni și funcții adaptate oricărei nevoi. Găsești cu ajutorul filtrelor de căutare prețul ideal pentru bugetul tău și afli mai multe informații utile în pagina de produs, despre caracteristicile echipamentul pe care vrei să-l comanzi online de la noi.<\/p><p>Pentru utilizări ocazionale, alege o bicicletă spining profesională cu reglaje simplu de ajutat pentru șa și ghidon. Pentru antrenamente fitness intense, poți comanda online de pe site-ul nostru o bicicletă cu un cadru robust, sistem de rezistență ajustabil pe mai multe niveluri și o roată de inerție grea, pentru senzații mult mai realiste. La fel ca în cazul unei benzi de alergat, dimensiunile echipamentului, conectivitatea pe bază de Bluetooth și funcțiile consolei electronice sunt alte caracteristici esențiale. Te bucuri de mai mult confort, când utilizezi o bicicletă de interior cu forma potrivită și tehnologiile ce îți permit să monitorizezi în timp real progresele pe care le realizezi!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242305797ece215c",
+    "collection-header",
+    "17550855445a38758d",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

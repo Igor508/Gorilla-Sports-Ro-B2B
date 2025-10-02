@@ -1,0 +1,539 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "17524906168c17841f": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_3014973_EnwCic": {
+          "type": "ai_gen_block_3014973",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC00369.png",
+            "text_content": "<h2><br\/><strong>PROUD TO BE FIT – Sloganul nostru este misiunea noastra<\/strong><br\/><br\/><\/h2><p><strong>Gorilla Sports<\/strong> a fost fondată în 2005 cu un obiectiv clar: să ofere echipamente de fitness de calitate profesională, la prețuri accesibile pentru oricine. Înainte de Gorilla Sports, crearea unei săli de sport acasă însemna alegerea între echipamente performante, dar scumpe, sau opțiuni ieftine, cu o calitate modestă. Noi am schimbat această realitate. Prin modelul nostru direct și eficient, reușim să combinăm calitatea profesională cu prețuri competitive.<\/p><p><strong>Vânzare directă – fără intermediari<\/strong><\/p><p>Toate produsele Gorilla Sports sunt vândute exclusiv de către noi, direct către clienți. Nu colaborăm cu revânzători sau platforme externe, ceea ce ne permite să eliminăm costurile intermediare și să vă oferim prețuri corecte și transparente.<\/p>",
+            "content_width": 1200,
+            "image_height": 400,
+            "image_fit": "cover",
+            "spacing": 32,
+            "vertical_padding": 20,
+            "image_border_radius": 0,
+            "text_color": "#333333",
+            "heading_color": "#000000",
+            "link_color": "#000f9f",
+            "link_hover_color": "#000000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_3014973_EnwCic"
+      ],
+      "settings": {}
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Despre noi"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Gorilla Sports<\/strong> a fost înființată în 2005 cu un scop simplu: să ofere echipamente de gimnastică de calitate profesională la prețuri pe care oricine și le poate permite. Înainte să apară Gorilla, dacă ați fi căutat echipament pentru a vă pregăti sala de sport de acasă, ar fi trebuit să alegeți între echipamentele de ultimă generație, cu preturi pe masura , sau kitul ieftin și cu o calitate slabă a construcției . Dar, datorită configurării noastre unice, putem combina calitatea echipamentelor profesionale, cu <strong>prețurile<\/strong> pe care v-ați aștepta să le găsiți la un magazin cu reduceri.<\/p><p>Nu furnizăm produsele noastre către alte site-uri web sau comercianți cu amănuntul - toate produsele Gorilla Sports sunt vândute direct de noi către dvs., clienții noștri. Eliminând intermediarul, facem economii substanțiale și putem să vă transmitem aceste economii direct.<\/p><p> Satisfacția clienților, calitatea și sustenabilitatea au fost obiectivul nostru de la înființarea companiei. Cu acest obiectiv ambițios în combinație cu produsele noastre performante, cucerim sectorul internațional de fitness la domiciliu.<\/p><p> GORILLA SPORTS este reprezentat ca un brand sportiv online în <strong>22 de țări<\/strong> și oferă o gamă largă de produse la nivel Mondial . <\/p>"
+          }
+        },
+        "text_JKK4zV": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Deveniți partener Gorilla Sports<\/strong><\/p><p>Dacă conduceți o sală de gimnastică, un centru de fitness, o afacere de antrenament personal sau orice altă afacere cu clienți interesați de echipamente de fitness, de ce să nu luați legătura pentru a afla cum vă putem ajuta. Indiferent dacă aveți nevoie să vă echipați studioul sau să furnizați un kit clienților dvs., contactați-ne la +40 726 323 998 sau <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> pentru a discuta comisioanele noastre de vânzări și schemele de reduceri comerciale.<\/p><p><strong>De ce să cumpărați de la Gorilla Sports?<\/strong><\/p><p>Prețuri mici garantate<\/p><p>Datorită prezenței noastre internaționale și a modelului nostru de afaceri direct către public, putem oferi echipamente de gimnastică de calitate profesională la prețuri incredibil de mici. În cazul puțin probabil că veți găsi un produs competitiv de calitate comparabilă la un preț mai mic decât al nostru în altă parte pe internet, vom egala acel preț.<\/p><p>Transport Rapid – Aproximativ 24-48H<\/p>"
+          }
+        },
+        "text_DbiALh": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>2 ani garanție<\/strong><\/p><p>Toate produsele Gorilla Sports sunt acoperite de o garanție de 2 ani a producătorului. În cazul puțin probabil în care un articol pe care l-ați cumpărat de la noi are o problema în termen de 2 ani de la data cumpărării, pur și simplu contactați-ne pe <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> spunandu-ne numărul dvs. de confirmare a comenzii și vom organiza o reparație sau înlocuire.<\/p><p><strong>Securitate<\/strong><\/p><p>Puteți face cumpărături la www.gorillasports.ro cu o liniște absolută. Paginile noastre de plată sunt complet sigure dacă alegeți să plătiți cu contul dvs. PayPal, puteți fi siguri că securitatea datelor dvs. de plată este prioritatea noastră principală.<\/p><p><strong>Confidențialitate<\/strong><\/p><p>Nu împărtășim niciodată informațiile dvs. personale cu alte companii, astfel încât să puteți avea încredere că confidențialitatea dvs. va fi protejată atunci când faceți cumpărături cu Gorilla Sports. Pentru mai multe detalii despre politica noastră de confidențialitate.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_JKK4zV",
+        "text_DbiALh"
+      ],
+      "disabled": true,
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_and_image_9BKqpc": {
+      "type": "text-and-image",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/A7304480.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Cine suntem?",
+        "text": "<p><strong>Gorilla Sports<\/strong> a fost înființată în 2005 cu un scop simplu: să ofere echipamente de gimnastică de calitate profesională la prețuri pe care oricine și le poate permite. Înainte să apară Gorilla, dacă ați fi căutat echipament pentru a vă pregăti sala de sport de acasă, ar fi trebuit să alegeți între echipamentele de ultimă generație, cu preturi pe masura , sau kitul ieftin și cu o calitate slabă a construcției . Dar, datorită configurării noastre unice, putem combina calitatea echipamentelor profesionale, cu <strong>prețurile<\/strong> pe care v-ați aștepta să le găsiți la un magazin cu reduceri.<\/p><p>Nu furnizăm produsele noastre către alte site-uri web sau comercianți cu amănuntul - toate produsele Gorilla Sports sunt vândute direct de noi către dvs., clienții noștri. Eliminând intermediarul, facem economii substanțiale și putem să vă transmitem aceste economii direct.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_7AdH6X": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC00635_8c60e24c-dc7f-4545-80fa-c587bf0aab8b.jpg",
+        "image_mask": "rounded",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Valorile noastre: Calitate, Satisfacție, Sustenabilitate",
+        "text": "<p>De la început, ne-am ghidat după aceste trei principii. Cu produse performante și o abordare orientată către client, am devenit un lider de încredere pe piața internațională de fitness pentru acasă.<br\/>Astăzi, <strong>GORILLA SPORTS<\/strong> este prezent în 22 de țări și oferă o gamă diversificată de produse sport la nivel mondial.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_CqRqFa": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC00424_8a4c029e-d385-46e3-8191-3e1340fd0920.jpg",
+        "image_mask": "rounded",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "De ce să ne alegi?",
+        "text": "<p>În fiecare zi lucrăm în strânsă colaborare cu echipa noastră de dezvoltare pentru a crea noi idei de produse și pentru a răspunde cu pasiune solicitărilor clienților noștri. <\/p><p>Extinderea gamei noastre de produse este la fel de importantă pentru noi ca și perfecționarea celor mai bine vândute produse, întotdeauna cu scopul de a dezvolta și vinde cele mai bune produse posibile. <\/p><p>Ne concentrăm pe o combinație echilibrată de design inovator, durabilitate ridicată și ușurință mare de utilizare în timpul antrenamentelor, ajutându-vă să rămâneți în formă și sănătoși prin activitate fizică.<br\/><br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "blocks_zV9PXy": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_14db2e5_hpWty3": {
+          "type": "ai_gen_block_14db2e5",
+          "settings": {
+            "heading": "Echipa noastră",
+            "text": "<p>În inima Europei, în Germania, în Groß-Gerau, se află noul nostru spațiu de depozitare, de unde echipamentele noastre sunt livrate în întreaga lume. Colaborarea strânsă și intensă este rutina noastră zilnică. Depozitul, serviciul de relații cu clienții și diverse departamente de birou lucrează mână în mână în fiecare zi pentru a garanta un serviciu excelent pentru clienți. Pentru noi, experiența de cumpărături și satisfacția clienților sunt priorități. Intern, ne concentrăm pe schimburi rapide și pe canale scurte de comunicare și decizie, care sunt naturale pentru compania noastră în continuă creștere și ne întăresc inovația și spiritul de echipă.<\/p>",
+            "content_width": 1100,
+            "text_alignment": "left",
+            "padding": 60,
+            "space_between": 20,
+            "heading_size": 36,
+            "text_size": 18,
+            "background_color": "#ffffff",
+            "heading_color": "#000000",
+            "text_color": "#000000"
+          },
+          "blocks": {}
+        },
+        "ai_gen_block_14db2e5_EGTWbw": {
+          "type": "ai_gen_block_14db2e5",
+          "settings": {
+            "heading": "Uniți în diversitate",
+            "text": "<p>Fiecare membru al echipei noastre contribuie cu perspective și experiențe unice, într-un mediu creativ și dinamic. Diversitatea ne inspiră și ne face mai puternici. Ne unește o viziune comună:<br\/><strong>„Să aducem pasiunea pentru fitness în viața fiecăruia.\"<\/strong><br\/>Ne dorim să facem fitnessul accesibil pentru toți – indiferent de vârstă, origine sau nivel de pregătire fizică. Scopul nostru este să inspirăm oameni din toate colțurile lumii să adopte un stil de viață activ.<\/p>",
+            "content_width": 1100,
+            "text_alignment": "left",
+            "padding": 60,
+            "space_between": 20,
+            "heading_size": 36,
+            "text_size": 18,
+            "background_color": "#ffffff",
+            "heading_color": "#000000",
+            "text_color": "#000000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_14db2e5_hpWty3",
+        "ai_gen_block_14db2e5_EGTWbw"
+      ],
+      "settings": {}
+    },
+    "featured_video_czFUtK": {
+      "type": "featured-video",
+      "name": "t:sections.featured-video.presets.video.name",
+      "settings": {
+        "title": "",
+        "video_url": "https:\/\/youtu.be\/cgvxAyubNPw?feature=shared",
+        "divider": false
+      }
+    },
+    "blocks_g8kkeq": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_14db2e5_ajP3WY": {
+          "type": "ai_gen_block_14db2e5",
+          "settings": {
+            "heading": "Livrare rapidă, din România",
+            "text": "<p>Toate comenzile sunt expediate direct din <strong>depozitul nostru din România prin curierat rapid<\/strong>, iar pentru că lucrăm <strong>doar cu stocuri proprii<\/strong>, ne asigurăm că produsele ajung la tine rapid, în cel mai scurt timp posibil. Fără așteptări inutile, fără surprize neplăcute.<\/p>",
+            "content_width": 1100,
+            "text_alignment": "left",
+            "padding": 60,
+            "space_between": 20,
+            "heading_size": 36,
+            "text_size": 18,
+            "background_color": "#ffffff",
+            "heading_color": "#000000",
+            "text_color": "#000000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_14db2e5_ajP3WY"
+      ],
+      "settings": {}
+    },
+    "text_with_icons_qT7eAE": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_HJmY64": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "Prețuri mici garantate",
+            "text": "<p>Datorită prezenței noastre internaționale și a modelului nostru de afaceri direct către public, putem oferi echipamente de gimnastică de calitate profesională la prețuri incredibil de mici. <\/p>"
+          }
+        },
+        "text_block_G67nwQ": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Transport Rapid",
+            "text": "<p>Aproximativ 24-48H<\/p><p>Livram coletele rapid și în siguranță în toată țara prin DPD.<\/p>"
+          }
+        },
+        "text_block_Phj9B9": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "2 ani garanție",
+            "text": "<p>Toate produsele Gorilla Sports sunt acoperite de o garanție de 2 ani a producătorului. În cazul puțin probabil în care un articol pe care l-ați cumpărat de la noi are o problema în termen de 2 ani de la data cumpărării, pur și simplu contactați-ne pe <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> spunandu-ne numărul dvs. de confirmare a comenzii și vom organiza o reparație sau înlocuire.<\/p>"
+          }
+        },
+        "text_block_yJFXEH": {
+          "type": "text_block",
+          "settings": {
+            "icon": "wallet",
+            "title": "Securitate",
+            "text": "<p>Puteți face cumpărături la www.gorillasports.ro cu o liniște absolută. Paginile noastre de plată sunt complet sigure, puteți fi siguri că securitatea datelor dvs. de plată este prioritatea noastră principală.<\/p>"
+          }
+        },
+        "text_block_XYUrWm": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "Confidențialitate",
+            "text": "<p>Nu împărtășim niciodată informațiile dvs. personale cu alte companii, astfel încât să puteți avea încredere că confidențialitatea dvs. va fi protejată atunci când faceți cumpărături cu Gorilla Sports. Pentru mai multe detalii despre politica noastră de confidențialitate.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_HJmY64",
+        "text_block_G67nwQ",
+        "text_block_Phj9B9",
+        "text_block_yJFXEH",
+        "text_block_XYUrWm"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "De ce să cumpărați de la Gorilla Sports?",
+        "align_text": "center",
+        "desktop_columns_per_row": 4,
+        "icon_color": "#000000",
+        "button_label": "CUMPARA ACUM",
+        "button_link": "shopify:\/\/collections",
+        "divider": false
+      }
+    },
+    "rich_text_CGnnwD": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TBjLMg": {
+          "type": "heading",
+          "settings": {
+            "title": "Brandurile noastre"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TBjLMg"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": true
+      }
+    },
+    "logo_list_PhnTiN": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_Pg9e6f": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_82_logo.png",
+            "link": ""
+          }
+        },
+        "logo_image_CH3eJC": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_67_maxxus_480x480_730ad6b2-7bc3-49d1-ab74-87725947da3c.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_MenVJU": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_68_mgyronetics_480x480_ec21af05-baf2-4984-a94c-fb49bb9f15d4.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_nYB48X": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_69_scsports_480x480_f4897bba-3412-4581-928a-743e7d02612c.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_Qm3hNp": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_70_trym_480x480_1d85087e-213c-48d4-bb4d-129e0b9b0016.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_ftEVdx": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_71_movit_480x480_dcbdf568-1bd6-4cce-ac03-184bebbfaa25.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_pHDmBQ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_72_physionics_480x480_392a5805-847b-41dc-8ce4-673c95bb3d38.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_bcEkfh": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/imgi_66_CHRISTOPEITCMYK_480x480_bc9c437d-b21a-4f0b-92ac-26022ba31850.jpg",
+            "link": ""
+          }
+        },
+        "logo_image_UWJTyk": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Untitled_design_10.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_Pg9e6f",
+        "logo_image_CH3eJC",
+        "logo_image_MenVJU",
+        "logo_image_nYB48X",
+        "logo_image_Qm3hNp",
+        "logo_image_ftEVdx",
+        "logo_image_pHDmBQ",
+        "logo_image_bcEkfh",
+        "logo_image_UWJTyk"
+      ],
+      "custom_css": [],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "advanced_content_X4X4Px": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_KfPamj": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script type=\"application\/ld+json\">\n{\n\"@context\": \"https:\/\/schema.org\",\n\"@type\": \"Organization\",\n\"name\": \"Gorilla Sports Romania\", \"url\": \"https:\/\/www.gorillasports.ro\/\", \"logo\": \"https:\/\/www.gorillasports.ro\/cdn\/shop\/files\/gorilla_logo.svg?v=1707822862&width=400\",\n\"contactPoint\": {\n\"@type\": \"ContactPoint\",\n\"telephone\": \" +40726323998\",\n\"contactType\": \"Customer Service\"\n}\n}\n<\/script>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_KfPamj"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "1752053144aa4cd19a": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "text_and_image_6axJNY": {
+      "type": "text-and-image",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/A7304475.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Deveniți partener Gorilla Sports",
+        "text": "<p>Dacă conduceți o sală de gimnastică, un centru de fitness, o afacere de antrenament personal sau orice altă afacere cu clienți interesați de echipamente de fitness, de ce să nu luați legătura pentru a afla cum vă putem ajuta. Indiferent dacă aveți nevoie să vă echipați studioul sau să furnizați un kit clienților dvs., contactați-ne la +40 726 323 998 sau <a href=\"mailto:suport@gorillasports.ro\">suport@gorillasports.ro<\/a> pentru a discuta comisioanele noastre de vânzări și schemele de reduceri comerciale.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_4fkcKy": {
+      "type": "text-and-image",
+      "disabled": true,
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Program de loialitate și aplicația Gorilla Sports",
+        "text": "<ul><li>Alăturați-vă programului nostru de loialitate și câștigați recompense pentru realizarea diferitelor acțiuni în magazinul nostru!<\/li><li>Descoperiți o experiență de cumpărături de neegalat cu Gorilla Sports Ro, destinația supremă pentru pasionații de sport din România. Aplicația noastră ușor de utilizat vă permite să răsfoiți o gamă largă de echipamente și accesorii sportive de înaltă calitate, adaptate pentru a satisface toate nevoile dvs. de fitness. Bucurați-vă de navigare perfectă și de o interfață intuitivă care face cumpărăturile o briză. Cu opțiunile de plată sigure oferite de Shopify Payments, puteți face cumpărături cu încredere, știind că tranzacțiile sunt protejate.<br\/><br\/><br\/><\/li><\/ul>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_4AqiGL": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_XUEAPF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC00057.jpg",
+            "image_mask": "rounded",
+            "image_width": 310,
+            "title": "Devino partener Gorilla Sports – Program B2B",
+            "text": "<p>Dacă administrezi o sală de sport, un studio de antrenamente personale sau orice afacere din domeniul fitnessului, te invităm să descoperi beneficiile programului nostru B2B:<\/p><p><strong>Discount-uri progresive<\/strong>, în funcție de valoarea coșului de cumpărături<\/p><p><strong>Acces exclusiv la produse noi<\/strong>, înainte de lansarea oficială<\/p><p><strong>Ofertă personalizată și consultanță dedicată<\/strong><\/p><p><strong>Parteneriate flexibile<\/strong>, adaptate nevoilor afacerii tale<\/p><p>Contactează-ne și hai să construim împreună succesul tău în lumea fitnessului!<\/p>",
+            "button_label": "Parteneri b2b",
+            "button_link": "shopify:\/\/pages\/b2b"
+          }
+        },
+        "text_block_9fyDTi": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/download_45.jpg",
+            "image_mask": "rounded",
+            "image_width": 310,
+            "title": "Aplicația Gorila Sports",
+            "text": "<p>Descoperă o experiență de cumpărături modernă și intuitivă cu aplicația <strong>Gorilla Sports România<\/strong> nou lansata– destinația ideală pentru pasionații de sport.<\/p><p>Găsești rapid echipamente și accesorii de calitate superioară.<\/p><p>Ușor de utilizat, optimizată pentru orice dispozitiv. <\/p><p><strong>La prima comandă prin aplicație primești 10% reducere!<\/strong><\/p>",
+            "button_label": "Descarcă aplicația",
+            "button_link": "https:\/\/apps.apple.com\/ro\/app\/gorilla-sports\/id6743422062"
+          }
+        },
+        "text_block_LiMfmY": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC00499.jpg",
+            "image_mask": "rounded",
+            "image_width": 310,
+            "title": "Programul de loialitate",
+            "text": "<p>Alătură-te programului nostru de loialitate și bucură-te de recompense atractive pentru fiecare interacțiune cu magazinul nostru.<\/p><p>Câștigi puncte de fidelitate pentru fiecare achiziție sau acțiune efectuată în platforma noastră.<\/p><p>Odată ce ai acumulat un anumit prag de puncte, <strong>beneficiezi de discount-uri exclusive la următoarea comandă.<\/strong><\/p><p>Cu cât ești mai activ, cu atât economisești mai mult!<\/p>",
+            "button_label": "Program Loialitate",
+            "button_link": "shopify:\/\/pages\/program-loialitate"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_XUEAPF",
+        "text_block_9fyDTi",
+        "text_block_LiMfmY"
+      ],
+      "disabled": true,
+      "name": "t:sections.text-columns.presets.text_columns_with_images.name",
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "17524906168c17841f",
+    "rich-text",
+    "text_and_image_9BKqpc",
+    "text_and_image_7AdH6X",
+    "text_and_image_CqRqFa",
+    "blocks_zV9PXy",
+    "featured_video_czFUtK",
+    "blocks_g8kkeq",
+    "text_with_icons_qT7eAE",
+    "rich_text_CGnnwD",
+    "logo_list_PhnTiN",
+    "advanced_content_X4X4Px",
+    "1752053144aa4cd19a",
+    "text_and_image_6axJNY",
+    "text_and_image_4fkcKy",
+    "text_columns_4AqiGL"
+  ]
+}

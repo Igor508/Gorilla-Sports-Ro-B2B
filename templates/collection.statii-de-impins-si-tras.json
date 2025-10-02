@@ -1,0 +1,112 @@
+{
+  "sections": {
+    "17242307537ecc401e": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description_xfHeVy": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 8,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description_xfHeVy",
+        "subcollections",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_4P6tHe": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iXAh3E": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Cauți stații de împins și tras pentru amenajarea unei săli de fitness? Vrei să te antrenezi acasă, dar spațiul de care dispui este de doar câțiva metri pătrați? Te afli unde trebuie, pentru că echipamentele din această categorie rezolvă multe probleme ce țin de logistică. Tot ce trebuie să faci este să știi cum să le alegi, pentru a te bucura de beneficiile lor.<\/p><p>La Gorilla Sports găsești stații pentru diferite exerciții de brațe, spate, umeri, pentru abdomene și mușchii picioarelor, realizate fie cu greutate proprie, fie cu greutăți suplimentare atașate de corp. Designul ergonomic al acestora reprezintă o caracteristică esențială, daca vrei să profiți la maximum de suprafața pe care vrei să o amenajezi.<\/p>"
+          }
+        },
+        "heading_dW6wdN": {
+          "type": "heading",
+          "settings": {
+            "title": "Avantajele exercițiilor de forță cu greutate proprie"
+          }
+        },
+        "text_F96fR4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Alege aceste aparate de forță, dacă îți place să faci exerciții cu greutate proprie. Acest tip de antrenament este special conceput pentru a rămâne în formă, sau pentru a lucra în etapa de recuperare cu o greutate ce nu te expune unui risc de traumă suplimentar. Pentru creșterea nivelului de intensitate, vezi gama noastră de greutăți suplimentare.<\/p><p>Comandă online un dip station de la Gorilla Sports, aparatul cu design ideal pentru un spațiu redus al zonei de antrenamente. Cu o dispunere a designului pe verticală, îți permite să testezi acasă un program de antrenamente diferit, pentru brațe, abdomen sau spate. Nivelul de intensitate al exercițiilor realizate la dip station este moderat-ridicat.<\/p><p>De asemenea, un dip station multifuncțional cu suporturi pe brațe te ajută să lucrezi cu propria greutate corporală grupe de mușchi inferioare. Exercițiile specifice sunt extrem de eficiente, în ceea ce privește dobândirea forței, îmbunătățirea rezistenței și definirea mușchilor. Executate corect, prezintă un risc minim de accidentare a sportivului.<\/p>"
+          }
+        },
+        "heading_4RzKJW": {
+          "type": "heading",
+          "settings": {
+            "title": "Cum alegi cea mai bună stație de împins și tras?"
+          }
+        },
+        "text_gCqHWj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Bugetul reprezintă pentru tine unul dintre cei mai importanți factori de alegere? Te afli în locul potrivit pentru sesiuni de comandă online practice și economice. Salvezi timp și bani, dacă identifici în pagină stațiile de împins și tras cu ajutorul filtrelor de căutare. Selectând prețul dorit, rămân afișate doar acele echipamente adaptate bugetului tău.<\/p><p>Forma și dimensiunile acestora ar trebui să te intereseze la fel de mult. Dacă nu dispui de mulți metri pătrați, este mai bine să optezi pentru stații de împins și tras ce valorifică spațiul unui perete vertical, sau care au dispunere verticală de pe sol. Tot pentru încăperi mici, mai poți comanda online bare de tracțiuni și mânere de push ups.<\/p><p>Dacă ești începător, alege o stație de împins și tras cu asistență pentru brațe și o înălțime reglabilă, pentru a reduce intensitatea unui anumit tip de exercițiu. Dacă te afli la un nivel intermediar, sau ai deja suficient de multă experiență cu acest tip de aparat, poți opta pentru un echipament ce permite realizarea unui număr variat de prize.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_iXAh3E",
+        "heading_dW6wdN",
+        "text_F96fR4",
+        "heading_4RzKJW",
+        "text_gCqHWj"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "17242307537ecc401e",
+    "collection-header",
+    "main-collection",
+    "rich_text_4P6tHe"
+  ]
+}

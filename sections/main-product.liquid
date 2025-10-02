@@ -1,0 +1,1705 @@
+{%- comment %}BSS Login{% endcomment -%}{%- assign bss_product__has_only_default_variant = false %} {% assign _variants_count = 0 %} {% assign bss_product__first_available_variant = nil %} {% assign bss_product__selected_variant = nil %} {% assign bss_product__selected_or_first_available_variant = nil %} {% assign use_variant = true %} {% for variant in product.variants %} {% capture var %} {% render 'bss-lock-condition', scope: 'subject', subject: variant, subject_parent: product, bss_lock_action: 'handle-variant-default' %} {% endcapture %} {% if var contains "true" %} {% continue %} {% endif %} {% assign _variants_count = _variants_count | plus: 1 %} {% if bss_product__first_available_variant == nil and variant.available %} {% assign bss_product__first_available_variant = variant %} {% endif %} {% if bss_product__selected_variant == nil and variant.selected %} {% assign bss_product__selected_variant = variant %} {% endif %} {% if variant == product.selected_or_first_available_variant %} {% assign bss_product__selected_or_first_available_variant = product.selected_or_first_available_variant %} {% endif %} {% endfor %} {% if _variants_count == 1 %} {% assign bss_product__has_only_default_variant = true %} {% endif %} {% if bss_product__selected_or_first_available_variant == nil %} {% assign bss_product__selected_or_first_available_variant = bss_product__first_available_variant %} {% endif -%}{%- comment %}BSS-Login{% endcomment -%}
+{%- liquid
+  assign isModal = false
+  if template == 'product.modal'
+    assign isModal = true
+  endif
+-%}
+
+
+{%- render 'product-template',
+  product: product,
+  section_id: section.id,
+  blocks: section.blocks,
+  image_position: section.settings.image_position,
+  image_container_width: section.settings.image_size,
+  product_zoom_enable: section.settings.product_zoom_enable,
+  sku_enable: section.settings.sku_enable,
+  isModal: isModal,
+  thumbnail_position: section.settings.thumbnail_position,
+  thumbnail_height: section.settings.thumbnail_height,
+  thumbnail_arrows: section.settings.thumbnail_arrows,
+  mobile_layout: section.settings.mobile_layout,
+  video_looping: section.settings.enable_video_looping,
+  video_style: section.settings.product_video_style,
+  context: 'main-product',
+-%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Acasa",
+      "item": "{{ shop.url }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "{{ collection.title }}",
+      "item": "{{ shop.url }}{{ collection.url }}"
+    },
+  {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "{{ product.title }}",
+      "item": "{{ shop.url }}{{ collection.url }}{{ product.url }}"
+    }
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org/",
+  "@type": "Product",
+  "name": {{ product.title | json }},
+  "url": "{{ request.origin }}{{ product.url }}",
+  {%- if seo_media != blank -%}
+    "image": [
+      "https:{{ seo_media | image_url: width: seo_media.preview_image.width }}"
+    ],
+  {%- endif -%}
+  "description": {{ product.description | strip_html | escape | strip_newlines | json }},
+  "sku": "{{ current_variant.sku | default: current_variant.id }}",
+  "mpn": "{{ current_variant.barcode }}",
+  "productID": "{{ product.id }}",
+  "brand": {
+    "@type": "Brand",
+    "name": "{{ product.vendor | escape }}"
+  },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "RON",
+    "price": {{ product.price | divided_by: 100 | json }},
+    "shippingDetails": { "@id": "#shipping_policy" },
+    "hasMerchantReturnPolicy": { "@id": "#return_policy" },
+    {% if product.available %}
+      "availability": "http://schema.org/InStock"
+    {% else %}
+      "availability": "http://schema.org/OutOfStock"
+    {% endif %}
+  },
+
+  {%- capture ratingValue -%}
+    {{ product.metafields.reviews.rating.value.rating }}
+    {{ product.metafields.ryviu.product_reviews_info | split: ";" | last }}
+    {{ product.metafields.ali.reviews_average }}
+    {{ product.metafields.loox.avg_rating }}
+    {{ product.metafields.stamped.reviews_average }}
+  {%- endcapture -%}
+  {%- capture ratingCount -%}
+    {{ product.metafields.reviews.rating_count }}
+    {{ product.metafields.ryviu.product_reviews_info | split: ";" | first }}
+    {{ product.metafields.ali.reviews_count }}
+    {{ product.metafields.loox.num_reviews }}
+    {{ product.metafields.stamped.reviews_count }}
+  {%- endcapture -%}
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": {{ ratingValue | strip_newlines | split: " " | uniq | first | default: 0 }},
+    "ratingCount": {{ ratingCount | strip_newlines | split: " " | uniq | first | default: 0 }}
+  }
+}
+</script>
+
+
+
+{% schema %}
+{
+  "name": "t:sections.main-product.name",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "sku_enable",
+      "label": "t:sections.main-product.settings.sku_enable.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main-product.settings.header_media"
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.main-product.settings.content"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "t:sections.main-product.settings.image_position.label",
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.main-product.settings.image_position.options.left.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.main-product.settings.image_position.options.right.label"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "image_size",
+      "label": "t:sections.main-product.settings.image_size.label",
+      "default": "medium",
+      "options": [
+        {
+          "value": "small",
+          "label": "t:sections.main-product.settings.image_size.options.small.label"
+        },
+        {
+          "value": "medium",
+          "label": "t:sections.main-product.settings.image_size.options.medium.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.main-product.settings.image_size.options.large.label"
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "product_zoom_enable",
+      "label": "t:sections.main-product.settings.product_zoom_enable.label",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "thumbnail_position",
+      "label": "t:sections.main-product.settings.thumbnail_position.label",
+      "default": "beside",
+      "options": [
+        {
+          "value": "beside",
+          "label": "t:sections.main-product.settings.thumbnail_position.options.beside.label"
+        },
+        {
+          "value": "below",
+          "label": "t:sections.main-product.settings.thumbnail_position.options.below.label"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "thumbnail_height",
+      "label": "t:sections.main-product.settings.thumbnail_height.label",
+      "info": "t:sections.main-product.settings.thumbnail_height.info",
+      "default": "flexible",
+      "options": [
+        {
+          "value": "fixed",
+          "label": "t:sections.main-product.settings.thumbnail_height.options.fixed.label"
+        },
+        {
+          "value": "flexible",
+          "label": "t:sections.main-product.settings.thumbnail_height.options.flexible.label"
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "thumbnail_arrows",
+      "label": "t:sections.main-product.settings.thumbnail_arrows.label"
+    },
+    {
+      "type": "select",
+      "id": "mobile_layout",
+      "label": "t:sections.main-product.settings.mobile_layout.label",
+      "default": "partial",
+      "options": [
+        {
+          "value": "partial",
+          "label": "t:sections.main-product.settings.mobile_layout.options.partial.label"
+        },
+        {
+          "value": "full",
+          "label": "t:sections.main-product.settings.mobile_layout.options.full.label"
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_video_looping",
+      "label": "t:sections.main-product.settings.enable_video_looping.label",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "product_video_style",
+      "label": "t:sections.main-product.settings.product_video_style.label",
+      "default": "muted",
+      "options": [
+        {
+          "value": "muted",
+          "label": "t:sections.main-product.settings.product_video_style.options.muted.label"
+        },
+        {
+          "value": "unmuted",
+          "label": "t:sections.main-product.settings.product_video_style.options.unmuted.label"
+        }
+      ],
+      "info": "t:sections.main-product.settings.product_video_style.info"
+    }
+  ],
+  "blocks": [{
+  "type": "@app"
+},
+{
+  "type": "price",
+  "name": "t:product_block.price.name",
+  "limit": 1
+},
+{
+  "type": "quantity_selector",
+  "name": "t:product_block.quantity_selector.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Quantity error message."
+    }
+  ]
+},
+{
+  "type": "complementary_products",
+  "name": "Complementary products",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "t:sections.product-complementary.settings.paragraph.content"
+    },
+    {
+      "type": "text",
+      "id": "product_complementary_heading",
+      "label": "t:sections.product-complementary.settings.product_complementary_heading.label",
+      "default": "Pairs well with"
+    },
+    {
+      "type": "range",
+      "id": "complementary_count",
+      "label": "t:sections.product-complementary.settings.complementary_count.label",
+      "default": 4,
+      "min": 2,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "type": "range",
+      "id": "per_slide",
+      "label": "t:sections.product-complementary.settings.per_slide.label",
+      "default": 2,
+      "min": 2,
+      "max": 4,
+      "step": 1
+    },
+    {
+      "type": "select",
+      "id": "control_type",
+      "label": "t:sections.product-complementary.settings.control_type.label",
+      "options": [
+        {
+          "value": "dots",
+          "label": "t:sections.product-complementary.settings.control_type.options.dots.label"
+        },
+        {
+          "value": "arrows",
+          "label": "t:sections.product-complementary.settings.control_type.options.arrows.label"
+        }
+      ],
+      "default": "dots"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.product-complementary.settings.header.content"
+    },
+    {
+      "type": "select",
+      "id": "image_style",
+      "label": "t:sections.product-complementary.settings.image_style.label",
+      "options": [
+        {
+          "value": "default",
+          "label": "t:sections.product-complementary.settings.image_style.options.default.label"
+        },
+        {
+          "value": "circle",
+          "label": "t:sections.product-complementary.settings.image_style.options.circle.label"
+        }
+      ],
+      "default": "default"
+    }
+  ]
+},
+{
+  "type": "size_chart",
+  "name": "t:product_block.size_chart.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "page",
+      "id": "size_chart",
+      "label": "t:product_block.size_chart.settings.page.label"
+    }
+  ]
+},
+{
+  "type": "variant_picker",
+  "name": "Variant picker",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "variant_labels",
+      "label": "t:product_block.variant_picker.settings.variant_labels.label",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "picker_type",
+      "label": "t:product_block.variant_picker.settings.picker_type.label",
+      "options": [
+        {
+          "value": "button",
+          "label": "t:product_block.variant_picker.settings.picker_type.options.button.label"
+        },
+        {
+          "value": "dropdown",
+          "label": "t:product_block.variant_picker.settings.picker_type.options.dropdown.label"
+        }
+      ],
+      "default": "button"
+    },
+    {
+      "type": "checkbox",
+      "id": "product_dynamic_variants_enable",
+      "label": "t:product_block.variant_picker.settings.product_dynamic_variants_enable.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "color_swatches",
+      "label": "Enable color swatches",
+      "info": "Requires type to be set to 'Buttons'. [Learn how to set up swatches](https://archetypethemes.co/blogs/impulse/how-do-i-set-up-color-swatches)"
+    }
+  ]
+},
+{
+  "type": "description",
+  "name": "t:product_block.description.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "is_tab",
+      "label": "t:product_block.description.settings.is_tab.label"
+    }
+  ]
+},
+{
+  "type": "buy_buttons",
+  "name": "t:product_block.buy_buttons.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_dynamic_checkout",
+      "label": "t:product_block.buy_buttons.settings.show_dynamic_checkout.label",
+      "info": "t:product_block.buy_buttons.settings.show_dynamic_checkout.info",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "surface_pickup_enable",
+      "label": "t:product_block.buy_buttons.settings.surface_pickup_enable.label",
+      "info": "t:product_block.buy_buttons.settings.surface_pickup_enable.info",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_gift_card_recipient",
+      "default": false,
+      "label": "t:common.gift_card.show_gift_card_recipient.label",
+      "info": "t:common.gift_card.show_gift_card_recipient.info"
+    }
+  ]
+},
+{
+  "type": "inventory_status",
+  "name": "t:product_block.inventory_status.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "range",
+      "id": "inventory_threshold",
+      "label": "t:product_block.inventory_status.settings.inventory_threshold.label",
+      "default": 10,
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "type": "checkbox",
+      "id": "inventory_transfers_enable",
+      "label": "t:product_block.inventory_status.settings.inventory_transfers_enable.label",
+      "info": "t:product_block.inventory_status.settings.inventory_transfers_enable.info",
+      "default": true
+    }
+  ]
+},
+{
+  "type": "sales_point",
+  "name": "t:product_block.sales_point.name",
+  "settings": [
+    {
+      "type": "select",
+      "id": "icon",
+      "label": "t:product_block.sales_point.settings.icon.label",
+      "default": "globe",
+      "options": [
+        {
+          "value": "checkmark",
+          "label": "t:product_block.sales_point.settings.icon.options.checkmark.label"
+        },
+        {
+          "value": "gift",
+          "label": "t:product_block.sales_point.settings.icon.options.gift.label"
+        },
+        {
+          "value": "globe",
+          "label": "t:product_block.sales_point.settings.icon.options.globe.label"
+        },
+        {
+          "value": "heart",
+          "label": "t:product_block.sales_point.settings.icon.options.heart.label"
+        },
+        {
+          "value": "leaf",
+          "label": "t:product_block.sales_point.settings.icon.options.leaf.label"
+        },
+        {
+          "value": "lock",
+          "label": "t:product_block.sales_point.settings.icon.options.lock.label"
+        },
+        {
+          "value": "package",
+          "label": "t:product_block.sales_point.settings.icon.options.package.label"
+        },
+        {
+          "value": "phone",
+          "label": "t:product_block.sales_point.settings.icon.options.phone.label"
+        },
+        {
+          "value": "ribbon",
+          "label": "t:product_block.sales_point.settings.icon.options.ribbon.label"
+        },
+        {
+          "value": "shield",
+          "label": "t:product_block.sales_point.settings.icon.options.shield.label"
+        },
+        {
+          "value": "tag",
+          "label": "t:product_block.sales_point.settings.icon.options.tag.label"
+        },
+        {
+          "value": "truck",
+          "label": "t:product_block.sales_point.settings.icon.options.truck.label"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "t:product_block.sales_point.settings.text.label",
+      "default": "Free worldwide shipping"
+    }
+  ]
+},
+{
+  "type": "text",
+  "name": "t:product_block.text.name",
+  "settings": [
+    {
+      "type": "text",
+      "id": "text",
+      "default": "Text block",
+      "label": "t:product_block.text.settings.text.label"
+    }
+  ]
+},
+{
+  "type": "trust_badge",
+  "name": "t:product_block.trust_badge.name",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "trust_image",
+      "label": "t:product_block.trust_badge.settings.trust_image.label"
+    }
+  ]
+},
+{
+  "type": "tab",
+  "name": "t:product_block.tab.name",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:product_block.tab.settings.title.label",
+      "default": "Shipping information"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "t:product_block.tab.settings.content.label",
+      "default": "<p>Use collapsible tabs for more detailed information that will help customers make a purchasing decision.</p><p>Ex: Shipping and return policies, size guides, and other common questions.</p>"
+    },
+    {
+      "type": "page",
+      "id": "page",
+      "label": "t:product_block.tab.settings.page.label"
+    }
+  ]
+},
+{
+  "type": "share",
+  "name": "t:product_block.share_on_social.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "t:product_block.share_on_social.settings.content"
+    }
+  ]
+},
+{
+  "type": "separator",
+  "name": "t:product_block.separator.name"
+},
+{
+  "type": "contact",
+  "name": "t:product_block.contact_form.name",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "t:product_block.contact_form.settings.content"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:product_block.contact_form.settings.title.label",
+      "default": "Ask a question"
+    },
+    {
+      "type": "checkbox",
+      "id": "phone",
+      "label": "t:product_block.contact_form.settings.phone.label"
+    }
+  ]
+},
+{
+  "type": "custom",
+  "name": "t:product_block.html.name",
+  "settings": [
+    {
+      "type": "liquid",
+      "id": "code",
+      "label": "t:product_block.html.settings.code.label",
+      "default": "<h4>Custom code block</h4><p>Use this advanced section to add custom HTML, app scripts, or liquid.</p>",
+      "info": "t:product_block.html.settings.code.info"
+    }
+  ]
+}
+]
+}
+{% endschema %}
+
+{% liquid 
+  assign selected_variant = bss_product__selected_or_first_available_variant
+%}
+
+<div class="page-width">
+  <div class="product-additional-info-container">
+    <div class="product-additional-info__title">
+      Detalii produs și siguranță
+    </div>
+    <div class="product-additional-info__groups">
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Informații generale</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.sku %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">SKU</div>
+              <div class="adt-info__content">{{ selected_variant.sku }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.barcode %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Barcode</div>
+              <div class="adt-info__content">{{ selected_variant.barcode }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.ean or product.metafields.custom.ean %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">EAN</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.ean | default: product.metafields.custom.ean }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.articole_per_unitate_de_vanzare or product.metafields.custom.articole_per_unitate_de_vanzare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Articole per unitate de vânzare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.articole_per_unitate_de_vanzare | default: product.metafields.custom.articole_per_unitate_de_vanzare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.tip_produs or product.metafields.custom.tip_produs %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Tip produs</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.tip_produs | default: product.metafields.custom.tip_produs }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.diametrul_gaurii or product.metafields.custom.diametrul_gaurii %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Diametrul gaurii</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.diametrul_gaurii | default: product.metafields.custom.diametrul_gaurii }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.culoare or product.metafields.custom.culoare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Culoare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.culoare | default: product.metafields.custom.culoare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.material or product.metafields.custom.material %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Material</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.material | default: product.metafields.custom.material }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.inchideri or product.metafields.custom.inchideri %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Închideri</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.inchideri | default: product.metafields.custom.inchideri }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.pliabil or product.metafields.custom.pliabil %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Pliabil</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.pliabil | default: product.metafields.custom.pliabil }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.roti_pentru_transport or product.metafields.custom.roti_pentru_transport %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Roti pentru transport</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.roti_pentru_transport | default: product.metafields.custom.roti_pentru_transport }}</div>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Informații despre livrare</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.metafields.custom.numar_pachete or product.metafields.custom.numar_pachete %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Numar Pachete</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.numar_pachete | default: product.metafields.custom.numar_pachete }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_colet or product.metafields.custom.dimensiuni_colet %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni colet</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_colet | default: product.metafields.custom.dimensiuni_colet }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_colet_1 or product.metafields.custom.dimensiuni_colet_carton_1 %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni colet 1</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_colet_1 | default: product.metafields.custom.dimensiuni_colet_carton_1 }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate_de_expediere_colet_1 or product.metafields.custom.greutate_de_expediere_colet_carton_1 %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate de expediere colet 1</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate_de_expediere_colet_1 | default: product.metafields.custom.greutate_de_expediere_colet_carton_1 }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_colet_2 or product.metafields.custom.dimensiuni_colet_carton_2 %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni colet 2</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_colet_2 | default: product.metafields.custom.dimensiuni_colet_carton_2 }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate_de_expediere_colet_2 or product.metafields.custom.greutate_de_expediere_colet_2 %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate de expediere colet 2</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate_de_expediere_colet_2 | default: product.metafields.custom.greutate_de_expediere_colet_2 }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.metoda_de_livrare or product.metafields.custom.metoda_de_livrare_ %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Metoda de livrare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.metoda_de_livrare | default: product.metafields.custom.metoda_de_livrare_ }}</div>
+            </div>
+          {% endif %}
+            </div>
+            </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Cabină și afișaj</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.metafields.custom.numar_programe_de_masaj or product.metafields.custom.numar_programe_de_masaj %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Număr programe de masaj</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.numar_programe_de_masaj | default: product.metafields.custom.numar_programe_de_masaj }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.spatiu_de_depozitare_pentru_tableta_smartphone or product.metafields.custom.spatiu_de_depozitare_pentru_tableta_smartphone %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Spațiu de depozitare pentru tabletă/smartphone</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.spatiu_de_depozitare_pentru_tableta_smartphone | default: product.metafields.custom.spatiu_de_depozitare_pentru_tableta_smartphone }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.reglare_viteza or product.metafields.custom.reglare_viteza %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Reglare viteză</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.reglare_viteza | default: product.metafields.custom.reglare_viteza }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.display or product.metafields.custom.display %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Display</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.display | default: product.metafields.custom.display }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.programe_manuale or product.metafields.custom.programe_manuale %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Programe manuale</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.programe_manuale | default: product.metafields.custom.programe_manuale }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.compartiment_de_depozitare or product.metafields.custom.compartiment_de_depozitare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Compartiment de depozitare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.compartiment_de_depozitare | default: product.metafields.custom.compartiment_de_depozitare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.afisaj_viteza or product.metafields.custom.afisaj_viteza %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Afișaj viteză</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.afisaj_viteza | default: product.metafields.custom.afisaj_viteza }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.spatii_de_stocare or product.metafields.custom.spatii_de_stocare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Spații de stocare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.spatii_de_stocare | default: product.metafields.custom.spatii_de_stocare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.volum or product.metafields.custom.volum %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Volum</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.volum | default: product.metafields.custom.volum }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.temporizator or product.metafields.custom.temporizator %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Temporizator</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.temporizator | default: product.metafields.custom.temporizator }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.priza_de_incarcare_usb or product.metafields.custom.priza_de_incarcare_usb %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Priză de încărcare USB</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.priza_de_incarcare_usb | default: product.metafields.custom.priza_de_incarcare_usb }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.suport_pentru_sticla or product.metafields.custom.suport_pentru_sticla %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Suport pentru sticla</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.suport_pentru_sticla | default: product.metafields.custom.suport_pentru_sticla }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.programe_ritm_cardiac or product.metafields.custom.programe_ritm_cardiac %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Programe ritm cardiac</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.programe_ritm_cardiac | default: product.metafields.custom.programe_ritm_cardiac }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.programul_watt or product.metafields.custom.programul_watt %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Programul Watt</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.programul_watt | default: product.metafields.custom.programul_watt }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.consum_calorii or product.metafields.custom.consum_calorii %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Consum calorii</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.consum_calorii | default: product.metafields.custom.consum_calorii }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.aplicatii_compatibile or product.metafields.custom.aplicatii_compatibile %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Aplicații compatibile</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.aplicatii_compatibile | default: product.metafields.custom.aplicatii_compatibile }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.receptor_de_frecventa_cardiaca_polar or product.metafields.custom.receptor_de_frecventa_cardiaca_polar %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Receptor de frecvență cardiacă Polar</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.receptor_de_frecventa_cardiaca_polar | default: product.metafields.custom.receptor_de_frecventa_cardiaca_polar }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.pornire_rapida or product.metafields.custom.pornire_rapida %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Pornire rapidă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.pornire_rapida | default: product.metafields.custom.pornire_rapida }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.butoane_pentru_viteza or product.metafields.custom.butoane_pentru_viteza %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Butoane pentru viteză</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.butoane_pentru_viteza | default: product.metafields.custom.butoane_pentru_viteza }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.butoane_pentru_inclinare or product.metafields.custom.butoane_pentru_inclinare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Butoane pentru înclinare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.butoane_pentru_inclinare | default: product.metafields.custom.butoane_pentru_inclinare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.butoane_rapide_pentru_inclinare or product.metafields.custom.butoane_rapide_pentru_inclinare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Butoane rapide pentru înclinare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.butoane_rapide_pentru_inclinare | default: product.metafields.custom.butoane_rapide_pentru_inclinare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.moduri_de_antrenament or product.metafields.custom.moduri_de_antrenament %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Moduri de antrenament</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.moduri_de_antrenament | default: product.metafields.custom.moduri_de_antrenament }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.nivel_de_rezistenta or product.metafields.custom.nivel_de_rezistenta %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Nivel de rezistență</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.nivel_de_rezistenta | default: product.metafields.custom.nivel_de_rezistenta }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.iluminare_din_spate %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Iluminare din spate</div>
+              <div class="adt-info__content">{{ product.metafields.custom.iluminare_din_spate }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.receptor_de_ritm_cardiac %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Receptor de ritm cardiac</div>
+              <div class="adt-info__content">{{ product.metafields.custom.receptor_de_ritm_cardiac }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.tava_pentru_tableta_si_smartphone %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Tavă pentru tabletă și smartphone</div>
+              <div class="adt-info__content">{{ product.metafields.custom.tava_pentru_tableta_si_smartphone }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.intensitate_sonora %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Intensitate sonoră</div>
+              <div class="adt-info__content">{{ product.metafields.custom.intensitate_sonora }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.cronometraj %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Cronometraj</div>
+              <div class="adt-info__content">{{ product.metafields.custom.cronometraj }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.ritmul_cardiac_al_pulsului %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Ritmul cardiac al pulsului</div>
+              <div class="adt-info__content">{{ product.metafields.custom.ritmul_cardiac_al_pulsului }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.curs_de_antrenament %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Curs de antrenament</div>
+              <div class="adt-info__content">{{ product.metafields.custom.curs_de_antrenament }}</div>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Dimensiuni și greutăți</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.metafields.custom.dimensiuni_pliat_l_l_i or product.metafields.custom.dimensiuni_pliat_l_l_i %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni pliat L/l/Î</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_pliat_l_l_i | default: product.metafields.custom.dimensiuni_pliat_l_l_i }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.lungime_de_prindere %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lungime de prindere</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.lungime_de_prindere }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.lungime_latime_inaltime %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lungime/Latime/Inaltime</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.lungime_latime_inaltime }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiunile_bancii_de_antrenament %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiunile bancii de antrenament</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiunile_bancii_de_antrenament }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.potrivit_pentru_discuri_de_greutati_cu or product.metafields.custom.potrivit_pentru_discuri_de_greutati_cu %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Potrivit pentru discuri de greutăți cu</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.potrivit_pentru_discuri_de_greutati_cu | default: product.metafields.custom.potrivit_pentru_discuri_de_greutati_cu }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.distanta_fata_de_pedala_de_podea or product.metafields.custom.distanta_fata_de_pedala_de_podea %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Distanța față de pedala de podea</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.distanta_fata_de_pedala_de_podea | default: product.metafields.custom.distanta_fata_de_pedala_de_podea }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_sezut or product.metafields.custom.dimensiuni_sezut %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni șezut</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_sezut | default: product.metafields.custom.dimensiuni_sezut }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_extins or product.metafields.custom.dimensiuni_extins %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni extins</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_extins | default: product.metafields.custom.dimensiuni_extins }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate_volanta or product.metafields.custom.greutate_volanta %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate volantă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate_volanta | default: product.metafields.custom.greutate_volanta }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masa_volanta or product.metafields.custom.masa_volanta %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masă volantă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masa_volanta | default: product.metafields.custom.masa_volanta }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.distanta_fata_de_podea or product.metafields.custom.distanta_fata_de_podea %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masă volantă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.distanta_fata_de_podea | default: product.metafields.custom.distanta_fata_de_podea }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.distanta_de_la_suprafata_de_alergare_pana_la_marginea_superioara or product.metafields.custom.distanta_de_la_suprafata_de_alergare_pana_la_marginea_superioara %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Distanță de la suprafața de alergare până la marginea superioară a mânerului</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.distanta_de_la_suprafata_de_alergare_pana_la_marginea_superioara | default: product.metafields.custom.distanta_de_la_suprafata_de_alergare_pana_la_marginea_superioara }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.grosimea_benzii_de_alergare or product.metafields.custom.grosimea_benzii_de_alergare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Grosimea benzii de alergare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.grosimea_benzii_de_alergare | default: product.metafields.custom.grosimea_benzii_de_alergare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiune_display or product.metafields.custom.dimensiune_display %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiune display</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiune_display | default: product.metafields.custom.dimensiune_display }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_de_amplasare_orizontale or product.metafields.custom.dimensiuni_de_amplasare_orizontale %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni de amplasare orizontale</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_de_amplasare_orizontale | default: product.metafields.custom.dimensiuni_de_amplasare_orizontale }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.grosime or product.metafields.custom.grosime %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Grosime</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.grosime | default: product.metafields.custom.grosime }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.inaltime_reglabila or product.metafields.custom.inaltime_reglabila %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Înălțime reglabilă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.inaltime_reglabila | default: product.metafields.custom.inaltime_reglabila }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.sarcina_maxima_pentru_exercitiul_butterfly or product.metafields.custom.sarcina_maxima_pentru_exercitiul_butterfly %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Sarcină maximă pentru exercițiul Butterfly</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.sarcina_maxima_pentru_exercitiul_butterfly | default: product.metafields.custom.sarcina_maxima_pentru_exercitiul_butterfly }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.sarcina_maxima_pentru_flexorul_de_picioare or product.metafields.custom.sarcina_maxima_pentru_flexorul_de_picioare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Sarcină maximă pentru flexorul de picioare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.sarcina_maxima_pentru_flexorul_de_picioare | default: product.metafields.custom.sarcina_maxima_pentru_flexorul_de_picioare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_in_pozitie_sezand or product.metafields.custom.dimensiuni_in_pozitie_sezand %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni în poziție șezând</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_in_pozitie_sezand | default: product.metafields.custom.dimensiuni_in_pozitie_sezand }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.lungimea_suportului_pentru_picioare_reglabila or product.metafields.custom.lungimea_suportului_pentru_picioare_reglabila %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lungimea suportului pentru picioare reglabilă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.lungimea_suportului_pentru_picioare_reglabila | default: product.metafields.custom.lungimea_suportului_pentru_picioare_reglabila }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.sarcina_maxima_bara_de_tractiuni or product.metafields.custom.sarcina_maxima_bara_de_tractiuni %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Sarcină maximă bară de tracțiuni</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.sarcina_maxima_bara_de_tractiuni | default: product.metafields.custom.sarcina_maxima_bara_de_tractiuni }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.max_greutate_pupitru_flexii or product.metafields.custom.max_greutate_pupitru_flexii %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Max. greutate pupitru flexii</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.max_greutate_pupitru_flexii | default: product.metafields.custom.max_greutate_pupitru_flexii }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.incarcare_maxima_la_tractiunile_laterale or product.metafields.custom.incarcare_maxima_la_tractiunile_laterale %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Încărcare maximă la tracțiunile laterale</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.incarcare_maxima_la_tractiunile_laterale | default: product.metafields.custom.incarcare_maxima_la_tractiunile_laterale }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.potrivit_pana_la_marimea_pantofului or product.metafields.custom.potrivit_pana_la_marimea_pantofului %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Potrivit până la mărimea pantofului</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.potrivit_pana_la_marimea_pantofului | default: product.metafields.custom.potrivit_pana_la_marimea_pantofului }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate_max_utilizator or product.metafields.custom.greutate_max_utilizator %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate max. utilizator</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate_max_utilizator | default: product.metafields.custom.greutate_max_utilizator }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.inaltime_maxima_a_utilizatorului or product.metafields.custom.inaltime_maxima_a_utilizatorului %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Înălțime maximă a utilizatorului</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.inaltime_maxima_a_utilizatorului | default: product.metafields.custom.inaltime_maxima_a_utilizatorului }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate_admisa_utilizator or product.metafields.custom.greutate_admisa_utilizator_ %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate admisa utilizator</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate_admisa_utilizator | default: product.metafields.custom.greutate_admisa_utilizator_ }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.lungime_latime_banda or product.metafields.custom.lungime_latime_banda %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lungime/latime bandă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.lungime_latime_banda | default: product.metafields.custom.lungime_latime_banda }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.diametru or product.metafields.custom.diametru %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Diametru</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.diametru | default: product.metafields.custom.diametru }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.latime or product.metafields.custom.latime %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lăţime</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.latime | default: product.metafields.custom.latime }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.adancime or product.metafields.custom.adancime %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Adâncime</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.adancime | default: product.metafields.custom.adancime }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate or product.metafields.custom.greutate %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate | default: product.metafields.custom.greutate }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni or product.metafields.custom.dimensiuni %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni | default: product.metafields.custom.dimensiuni }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.lungime or product.metafields.custom.lungime %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lungime</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.lungime | default: product.metafields.custom.lungime }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.dimensiuni_de_instalare_pliat or product.metafields.custom.dimensiuni_de_instalare_pliat %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni de instalare pliat</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.dimensiuni_de_instalare_pliat | default: product.metafields.custom.dimensiuni_de_instalare_pliat }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.inaltime or product.metafields.custom.inaltime %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Înălţime</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.inaltime | default: product.metafields.custom.inaltime }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.grosimea_manerului or product.metafields.custom.grosimea_manerului %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Grosimea mânerului</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.grosimea_manerului | default: product.metafields.custom.grosimea_manerului }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.greutate_maxima or product.metafields.custom.greutate_maxima %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Greutate maxima</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.greutate_maxima | default: product.metafields.custom.greutate_maxima }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.rezistenta or product.metafields.custom.rezistenta %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Rezistenţă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.rezistenta | default: product.metafields.custom.rezistenta }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.distanta_de_pedalare or product.metafields.custom.distanta_de_pedalare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Distanța de pedalare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.distanta_de_pedalare | default: product.metafields.custom.distanta_de_pedalare }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.capacitatea_maxima_de_incarcare_a_barei %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Capacitatea maximă de încărcare a barei</div>
+              <div class="adt-info__content">{{ product.metafields.custom.capacitatea_maxima_de_incarcare_a_barei }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.capacitatea_maxima_a_bancii_de_greutati %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Capacitatea maximă a băncii de greutăți</div>
+              <div class="adt-info__content">{{ product.metafields.custom.capacitatea_maxima_a_bancii_de_greutati }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.capacitate_maxima_suport_gantere %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Capacitate maximă suport gantere</div>
+              <div class="adt-info__content">{{ product.metafields.custom.capacitate_maxima_suport_gantere }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.lungimea_pasilor_cm %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Lungimea pașilor (cm)</div>
+              <div class="adt-info__content">{{ product.metafields.custom.lungimea_pasilor_cm }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.distanta_pedalei %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Distanța pedalei</div>
+              <div class="adt-info__content">{{ product.metafields.custom.distanta_pedalei }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.inaltimea_podelei_egala %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Înălțimea podelei egală</div>
+              <div class="adt-info__content">{{ product.metafields.custom.inaltimea_podelei_egala }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.suprafata_de_alergare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Suprafață de alergare</div>
+              <div class="adt-info__content">{{ product.metafields.custom.suprafata_de_alergare }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.dimensiuni_manerului_l_l_h %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Dimensiuni mânerului (L, l, H)</div>
+              <div class="adt-info__content">{{ product.metafields.custom.dimensiuni_manerului_l_l_h }}</div>
+            </div>
+          {% endif %}
+          
+          
+        </div>
+      </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Conducere și tehnologie</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.metafields.custom.airbag_uri or product.metafields.custom.airbag_uri %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Airbag-uri</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.airbag_uri | default: product.metafields.custom.airbag_uri }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.putere or product.metafields.custom.putere %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Putere</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.putere | default: product.metafields.custom.putere }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.sistem_de_transmisie or product.metafields.custom.sistem_de_transmisie %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Sistem de transmisie</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.sistem_de_transmisie | default: product.metafields.custom.sistem_de_transmisie }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.scanare_corporala or product.metafields.custom.scanare_corporala %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Scanare corporală</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.scanare_corporala | default: product.metafields.custom.scanare_corporala }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.interfata_bluetooth or product.metafields.custom.interfata_bluetooth %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Interfață Bluetooth</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.interfata_bluetooth | default: product.metafields.custom.interfata_bluetooth }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.stabilizare_pe_podea or product.metafields.custom.stabilizare_pe_podea %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Stabilizare pe podea</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.stabilizare_pe_podea | default: product.metafields.custom.stabilizare_pe_podea }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masurare_imc or product.metafields.custom.masurare_imc %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Măsurare IMC</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masurare_imc | default: product.metafields.custom.masurare_imc }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.boxe_bluetooth or product.metafields.custom.boxe_bluetooth %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Boxe Bluetooth</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.boxe_bluetooth | default: product.metafields.custom.boxe_bluetooth }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.receptor_bluetooth or product.metafields.custom.receptor_bluetooth %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Receptor Bluetooth</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.receptor_bluetooth | default: product.metafields.custom.receptor_bluetooth }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.niveluri_de_inclinare or product.metafields.custom.niveluri_de_inclinare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Niveluri de înclinare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.niveluri_de_inclinare | default: product.metafields.custom.niveluri_de_inclinare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.alimentare or product.metafields.custom.alimentare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Alimentare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.alimentare | default: product.metafields.custom.alimentare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.incalzire_spate_cu_carbon_si_infrarosu or product.metafields.custom.incalzire_spate_cu_carbon_si_infrarosu %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Încălzire spate cu carbon și infraroșu</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.incalzire_spate_cu_carbon_si_infrarosu | default: product.metafields.custom.incalzire_spate_cu_carbon_si_infrarosu }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.telecomanda or product.metafields.custom.telecomanda %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Telecomandă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.telecomanda | default: product.metafields.custom.telecomanda }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.control_de_la_distanta or product.metafields.custom.control_de_la_distanta %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Control de la distanță</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.control_de_la_distanta | default: product.metafields.custom.control_de_la_distanta }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.intensitate_masaj_picioare or product.metafields.custom.intensitate_masaj_picioare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Intensitate masaj picioare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.intensitate_masaj_picioare | default: product.metafields.custom.intensitate_masaj_picioare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.intensitate_masaj_cu_presiune_aer or product.metafields.custom.intensitate_masaj_cu_presiune_aer %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Intensitate masaj cu presiune aer</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.intensitate_masaj_cu_presiune_aer | default: product.metafields.custom.intensitate_masaj_cu_presiune_aer }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.senzori_puls_palmar or product.metafields.custom.senzori_puls_palmar %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Senzori puls palmar</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.senzori_puls_palmar | default: product.metafields.custom.senzori_puls_palmar }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.difuzor or product.metafields.custom.difuzor %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Difuzor</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.difuzor | default: product.metafields.custom.difuzor }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.sistem_de_franare or product.metafields.custom.sistem_de_franare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Sistem de frânare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.sistem_de_franare | default: product.metafields.custom.sistem_de_franare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.pedometru or product.metafields.custom.pedometru %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Pedometru</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.pedometru | default: product.metafields.custom.pedometru }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.functie_oprire_de_siguranta or product.metafields.custom.functie_oprire_de_siguranta %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Funcție oprire de siguranță</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.functie_oprire_de_siguranta | default: product.metafields.custom.functie_oprire_de_siguranta }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.pozitie_gat_si_umeri_reglabila_individual or product.metafields.custom.pozitie_gat_si_umeri_reglabila_individual %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Poziție gât și umeri reglabilă individual</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.pozitie_gat_si_umeri_reglabila_individual | default: product.metafields.custom.pozitie_gat_si_umeri_reglabila_individual }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.terapie_magnetica or product.metafields.custom.terapie_magnetica %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Terapie magnetică</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.terapie_magnetica | default: product.metafields.custom.terapie_magnetica }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.tehnologie_l_line or product.metafields.custom.tehnologie_l_line %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Tehnologie L-Line</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.tehnologie_l_line | default: product.metafields.custom.tehnologie_l_line }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.reglare_viteza or product.metafields.custom.reglare_viteza %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Reglare viteză</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.reglare_viteza | default: product.metafields.custom.reglare_viteza }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.memorie_telecomanda or product.metafields.custom.memorie_telecomanda %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Memorie telecomandă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.memorie_telecomanda | default: product.metafields.custom.memorie_telecomanda }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.inclinare_elipsa or product.metafields.custom.inclinare_elipsa %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Înclinare elipsă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.inclinare_elipsa | default: product.metafields.custom.inclinare_elipsa }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.perna_reglabila or product.metafields.custom.perna_reglabila %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Perna reglabilă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.perna_reglabila | default: product.metafields.custom.perna_reglabila }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.rotatia_rotilor or product.metafields.custom.rotatia_rotilor %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Rotația roților</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.rotatia_rotilor | default: product.metafields.custom.rotatia_rotilor }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.functia_zero_g or product.metafields.custom.functia_zero_g %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Funcția Zero G</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.functia_zero_g | default: product.metafields.custom.functia_zero_g }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.functia_zero_wall or product.metafields.custom.functia_zero_wall %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Funcția Zero Wall</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.functia_zero_wall | default: product.metafields.custom.functia_zero_wall }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.tip_motor or product.metafields.custom.tip_motor %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Tip motor</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.tip_motor | default: product.metafields.custom.tip_motor }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.port_usb or product.metafields.custom.port_usb %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Port USB</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.port_usb | default: product.metafields.custom.port_usb }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.depozitare_telecomanda %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Depozitare telecomandă</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.depozitare_telecomanda }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.reglarea_rezistentei %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Reglarea rezistenței</div>
+              <div class="adt-info__content">{{ product.metafields.custom.reglarea_rezistentei }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.limita_de_puls_cu_functie_de_avertizare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Limită de puls cu funcție de avertizare</div>
+              <div class="adt-info__content">{{ product.metafields.custom.limita_de_puls_cu_functie_de_avertizare }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.sistem_de_propulsie %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Sistem de propulsie</div>
+              <div class="adt-info__content">{{ product.metafields.custom.sistem_de_propulsie }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.elipsa_de_urcare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Elipsă de urcare</div>
+              <div class="adt-info__content">{{ product.metafields.custom.elipsa_de_urcare }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.inclinatie %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Inclinație</div>
+              <div class="adt-info__content">{{ product.metafields.custom.inclinatie }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.putere_continua_cp %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Putere continuă (CP)</div>
+              <div class="adt-info__content">{{ product.metafields.custom.putere_continua_cp }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.numarul_total_de_airbaguri %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Numărul total de airbaguri</div>
+              <div class="adt-info__content">{{ product.metafields.custom.numarul_total_de_airbaguri }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.incalzire_cu_infrarosu_din_carbon_pe_spate %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Încălzire cu infraroșu din carbon pe spate</div>
+              <div class="adt-info__content">{{ product.metafields.custom.incalzire_cu_infrarosu_din_carbon_pe_spate }}</div>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Tipul de masaj</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.metafields.custom['2d'] or product.metafields.custom['2d'] %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">2D</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom['2d'] | default: product.metafields.custom['2d'] }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.tip_masaj_picioare or product.metafields.custom.tip_masaj_picioare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Tip masaj picioare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.tip_masaj_picioare | default: product.metafields.custom.tip_masaj_picioare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.picioare or product.metafields.custom.picioare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Picioare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.picioare | default: product.metafields.custom.picioare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masaj_shiatsu or product.metafields.custom.masaj_shiatsu %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masaj Shiatsu</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masaj_shiatsu | default: product.metafields.custom.masaj_shiatsu }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masaj_usor_prin_lovire or product.metafields.custom.masaj_usor_prin_lovire %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masaj ușor prin lovire</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masaj_usor_prin_lovire | default: product.metafields.custom.masaj_usor_prin_lovire }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masaj_combinat_cu_role_moi or product.metafields.custom.masaj_combinat_cu_role_moi %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masaj combinat cu role moi</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masaj_combinat_cu_role_moi | default: product.metafields.custom.masaj_combinat_cu_role_moi }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masaj_prin_lovire or product.metafields.custom.masaj_prin_lovire %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masaj prin lovire</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masaj_prin_lovire | default: product.metafields.custom.masaj_prin_lovire }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.masaj_de_framantare or product.metafields.custom.masaj_de_framantare %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Masaj de frământare</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.masaj_de_framantare | default: product.metafields.custom.masaj_de_framantare }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.saltea_masaj_combinat_framantare_delicata or product.metafields.custom.saltea_masaj_combinat_framantare_delicata %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Saltea masaj combinat frământare delicată</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.saltea_masaj_combinat_framantare_delicata | default: product.metafields.custom.saltea_masaj_combinat_framantare_delicata }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.umar or product.metafields.custom.umar %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Umăr</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.umar | default: product.metafields.custom.umar }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.gambe or product.metafields.custom.gambe %}
+            <div class="product-additional-info--item">
+              <div class="adt-info__title">Gambe</div>
+              <div class="adt-info__content">{{ selected_variant.metafields.custom.gambe | default: product.metafields.custom.gambe }}</div>
+            </div>
+          {% endif %}
+            </div>
+            </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Garanție</div>
+        <div class="product-additional__group--info">
+          {% if selected_variant.metafields.custom.garantie_individuala or product.metafields.custom.garantie_individuala %}
+            <div class="product-additional-info--item">
+                <div class="adt-info__title">Garanție individuală</div>
+                <div class="adt-info__content">{{ selected_variant.metafields.custom.garantie_individuala | default: product.metafields.custom.garantie_individuala }}</div>
+            </div>
+          {% endif %}
+          {% if selected_variant.metafields.custom.garantie_producator or product.metafields.custom.garantie %}
+            <div class="product-additional-info--item">
+                <div class="adt-info__title">Garanție producător</div>
+                <div class="adt-info__content">{{ selected_variant.metafields.custom.garantie_producator | default: product.metafields.custom.garantie }}</div>
+            </div>
+          {% endif %}
+          {% if product.metafields.custom.producator_privat %}
+            <div class="product-additional-info--item">
+                <div class="adt-info__title">Producător Privat</div>
+                <div class="adt-info__content">{{ product.metafields.custom.producator_privat }}</div>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="product-additional-info__group">
+        <div class="product-additional__group--title">Siguranța produsului</div>
+        <div class="product-additional__group--info">
+            {% if selected_variant.metafields.custom.producatori or product.metafields.custom.producatori %}
+            <div class="product-additional-info--item">
+                <div class="adt-info__title">Producatori</div>
+                <div class="adt-info__content">{{ selected_variant.metafields.custom.producatori | default: product.metafields.custom.producatori }}</div>
+            </div>
+          {% endif %}
+            {% if selected_variant.metafields.custom.entitate_responsabila or product.metafields.custom.entitate_responsabila %}
+            <div class="product-additional-info--item">
+                <div class="adt-info__title">Entitate responsabila</div>
+                <div class="adt-info__content">{{ selected_variant.metafields.custom.entitate_responsabila | default: product.metafields.custom.entitate_responsabila }}</div>
+            </div>
+          {% endif %}
+            </div>
+            </div>
+            </div>
+            </div>
+            </div>
+
+<style>
+
+  .product-additional-info-container {
+    padding: 40px;
+  }
+
+  .product-additional-info__title {
+    font-weight: 700;
+    font-size: 30px;
+  }
+
+  .product-additional__group--title {
+    padding-left: 6px;
+    padding-right: 6px;
+    border: none;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.4em;
+    color: #000000ff;
+    text-align: left;
+    background-color: #ffffff00;
+  }
+
+  .product-additional-info--item {
+    position: relative;
+    display: flex;
+    flex: 1 1 100%;
+    page-break-inside: avoid;
+  }
+
+  .product-additional__group--info {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2em;
+  }
+
+  .product-additional-info__group {
+    padding-top: 40px;
+  }
+
+  .product-additional-info--item .adt-info__title {
+    flex: 0 0 15em;
+    width: 15sem;
+    background-color: #F3F3F387;
+    text-align: left;
+    font-weight: 400;
+    font-size: 14px;
+    color: #000000ff;
+    line-height: 1.4em;
+  }
+
+  .product-additional-info--item .adt-info__content {
+    flex: 1 1 auto;
+    background-color: #ffffff00;
+    text-align: left;
+    font-weight: 400;
+    font-size: 14px;
+    color: #000000ff;
+    line-height: 1.4em;
+    margin-right: 0px;
+  }
+
+  .product-additional-info--item .adt-info__title, .product-additional-info--item .adt-info__content {
+    box-shadow: 0px 0 0 0 #DADADAFF, 0 1px 0 0 #DADADAFF, 0px 1px 0 0 #DADADAFF, 0px 0 0 0 #DADADAFF inset, 0 1px 0 0 #DADADAFF inset;
+    padding-top: 8px;
+    padding-right: 7px;
+    padding-bottom: 7px;
+    padding-left: 7px;
+    overflow-wrap: anywhere;
+  }
+
+  .product-additional-info__group:not(:has(.product-additional-info--item)) {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .product-additional-info-container {
+      padding: 20px 0;
+    }
+
+    .product-additional-info__title {
+      font-size: 20px;
+    }
+
+    .product-additional-info__group {
+      padding-top: 20px;
+    }
+  }
+</style>

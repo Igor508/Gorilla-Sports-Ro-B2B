@@ -1,0 +1,73 @@
+{
+  "sections": {
+    "rich_text_zbHJm6": {
+      "type": "rich-text",
+      "blocks": {
+        "text_gHJjLL": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h5>Categorii<\/h5><h6><a href=\"https:\/\/www.gorillasports.ro\/blogs\/articole#antrenamente-exercitii\" title=\"https:\/\/www.gorillasports.ro\/blogs\/articole#antrenamente-exercitii\">Antrenamente și exerciții fizice <\/a><\/h6><h6><a href=\"https:\/\/www.gorillasports.ro\/blogs\/articole#echipamente-accesorii\" title=\"https:\/\/www.gorillasports.ro\/blogs\/articole#echipamente-accesorii\">Echipamente și accesorii fitness<\/a><\/h6><h6><a href=\"https:\/\/www.gorillasports.ro\/blogs\/articole#ghiduri-inspiratie\" title=\"https:\/\/www.gorillasports.ro\/blogs\/articole#ghiduri-inspiratie\">Ghiduri si inspiratie pentru fitness<\/a><\/h6><h6><a href=\"https:\/\/www.gorillasports.ro\/blogs\/articole#sfaturi-antrenamente-sigure\" title=\"https:\/\/www.gorillasports.ro\/blogs\/articole#sfaturi-antrenamente-sigure\">Sfaturi pentru antrenamente sigure<\/a><\/h6>"
+          }
+        }
+      },
+      "block_order": [
+        "text_gHJjLL"
+      ],
+      "custom_css": [
+        "h6 {line-height: 1.4; text-align: left; margin: 0; padding: 0;}",
+        " \/* Stiluri pentru ecrane mici (mobile) *\/@media (max-width: 768px) {h6 {font-size: 10px; }}"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "main": {
+      "type": "article-template",
+      "settings": {
+        "image_hero": false,
+        "blog_show_tags": true,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "social_sharing_blog": false
+      }
+    },
+    "blog-posts": {
+      "type": "blog-posts",
+      "settings": {
+        "title": "Articole recomandate",
+        "blog": "articole",
+        "post_limit": 6,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    },
+    "featured_collection_Rmrxjj": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "",
+        "home_featured_products": "nou",
+        "per_row": 4,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "rich_text_zbHJm6",
+    "main",
+    "blog-posts",
+    "featured_collection_Rmrxjj"
+  ]
+}

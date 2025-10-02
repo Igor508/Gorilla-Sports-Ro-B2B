@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "advanced_content_ryHFhb": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_C4VdrX": {
+          "type": "liquid",
+          "settings": {
+            "code": "<div class=\"klaviyo-form-YqCDwj\"><\/div>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_C4VdrX"
+      ],
+      "name": "t:sections.advanced-content.presets.custom_content.name",
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "advanced_content_ryHFhb"
+  ]
+}
