@@ -278,6 +278,20 @@
                           <span data-unit-price>{{ current_variant.unit_price | money }}</span>/{{ unit_price_base_unit }}
                         </div>
                       </div>
+                    {% else %}
+                      <div class="product-non-user-block"
+                        style="
+                          display: flex;
+                          justify-content: space-between;
+                          align-items: center;
+                        "
+                      >
+                        Custom text here!
+                        <div class="button-wrapper">
+                          <a class="btn" href="{{ routes.account_login_url }}">Login</a>
+                          <a class="btn" href="{{ routes.account_register_url }}" style="background: #FFF; color: #000; border: 1px solid #000;">Register</a>
+                        </div>
+                      </div>
                     {% endif %}
                   {%- when 'quantity_selector' -%}
                     <div class="product-block" {{ block.shopify_attributes }}>
